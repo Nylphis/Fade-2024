@@ -387,7 +387,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1529143578}
   - component: {fileID: 1529143579}
-  - component: {fileID: 1529143580}
   m_Layer: 0
   m_Name: Character
   m_TagString: Untagged
@@ -422,7 +421,32 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e719c2a5608306843892abe8d84d615f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  characterIdentity: {fileID: 1529143580}
+  species: 0
+  possibleSpecies:
+  - {fileID: 11400000, guid: ba56348fe66c72d4090638809dbabeef, type: 2}
+  - {fileID: 11400000, guid: 1c6d1a1993985364b8da367f3590a9be, type: 2}
+  - {fileID: 11400000, guid: 48cc057ca95865045bbf3c81d9a7ef37, type: 2}
+  - {fileID: 11400000, guid: 98d85d150022e464586d4bdcb9564a03, type: 2}
+  - {fileID: 11400000, guid: 446b9b9c8ae396d48a587828a458266a, type: 2}
+  actualSpecies: {fileID: 0}
+  characterFamily: []
+  characterParents: []
+  age: 0
+  level: 0
+  physicalAppearance: {fileID: 0}
+  identityPrimaryColor: []
+  identitySecondaryColor: []
+  identityPatern: []
+  eyes: {fileID: 0}
+  ears: {fileID: 0}
+  body: {fileID: 0}
+  thigh: {fileID: 0}
+  calf: {fileID: 0}
+  feet: {fileID: 0}
+  arms: {fileID: 0}
+  forearms: {fileID: 0}
+  hands: {fileID: 0}
+  tail: {fileID: 0}
   endurance: 0
   strength: 0
   agility: 0
@@ -435,27 +459,6 @@ MonoBehaviour:
   hunger: 0
   carryCapacity: 0
   money: 0
---- !u!114 &1529143580
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1529143577}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8ca23f5ad1c8e3b439f6d180422eb02b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  characterName: 
-  species: 0
-  characterFamily: []
-  characterParents: []
-  age: 0
-  level: 0
-  identityPrimaryColor: []
-  identitySecondaryColor: []
-  identityPatern: []
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

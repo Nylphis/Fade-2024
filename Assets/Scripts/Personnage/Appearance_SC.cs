@@ -1,17 +1,18 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public class Appearance_SC
+[CreateAssetMenu(menuName = "Character/Appearance")]
+public class Appearance_SC : ScriptableObject
 {
-    [SerializeField] private List<Sprite> head;
-    [SerializeField] private List<Sprite> eyes;
-    [SerializeField] private List<Sprite> ears;
-    [SerializeField] private List<Sprite> body;
-    [SerializeField] private List<Sprite> thigh;
-    [SerializeField] private List<Sprite> calf;
-    [SerializeField] private List<Sprite> feet;
-    [SerializeField] private List<Sprite> arms;
-    [SerializeField] private List<Sprite> forearms;
-    [SerializeField] private List<Sprite> hands;
-    [SerializeField] private List<Sprite> tail;
+    public List<GameObject> head;
+    public List<GameObject> eyes;
+    public List<GameObject> ears;
+    public List<GameObject> body;
+    public List<GameObject> thigh;
+    public List<GameObject> calf;
+    public List<GameObject> feet;
+    public List<GameObject> arms;
+    public List<GameObject> forearms;
+    public List<GameObject> hands;
+    public List<GameObject> tail;
 }
