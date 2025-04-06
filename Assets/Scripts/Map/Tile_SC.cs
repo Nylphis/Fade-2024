@@ -1,25 +1,43 @@
 using NUnit.Framework;
 using UnityEngine;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 
 
 public class Tile_SC : MonoBehaviour
 {
     public Tile_C tileInfo;
     [SerializeField] public List<Tile_SC> adjacentTiles = new List<Tile_SC>();
+    public Deplacement_SC moveManager;
+    bool over = false;
 
     private void Start()
     {
+        moveManager = GetComponentInParent<Deplacement_SC>();
         GetAdjacent();
     }
 
+    void OnMouseOver()
+    {
+        if(moveManager != null && !over)
+        {
+            over = true;
+            moveManager.Pathfinding(this, moveManager.currentTile);
+        }
+    }
 
+    private void OnMouseExit()
+    {
+        over = false;
+    }
+    
     void GetAdjacent()
     {
+        Debug.Log("get adjacent");
         //récupère les tuiles adjacentes et les ajoute dans la liste adjacentTiles
-        Collider[] hit = Physics.OverlapSphere(transform.position, 1.1f);
+        Collider2D[] hit = Physics2D.OverlapCircleAll(transform.position, 0.8f);
 
-        foreach (Collider col in hit)
+        foreach (Collider2D col in hit)
         {
             if(col.gameObject != gameObject)
             {
