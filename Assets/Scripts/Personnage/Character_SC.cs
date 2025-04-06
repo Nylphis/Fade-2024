@@ -52,28 +52,28 @@ public class Identity_SC : MonoBehaviour
 public class Character_SC : Identity_SC
 {
     [Header("Caractéristiques")]
-    [SerializeField] private string characterName;
-    [SerializeField] private List<Dice_SC> characterDices;
-    [SerializeField] private Job_SC characterJob;
-    [SerializeField] private int characterLevel;
-    [SerializeField] private List<Feat_SC> characterFeat;
+    public string characterName;
+    public List<Dice_SC> characterDices;
+    public Job_SC characterJob;
+    public int characterLevel;
+    public List<Feat_SC> characterFeat;
     
     [Header("Statistiques")]
-    [SerializeField] private int hp;
-    [SerializeField] private int armor;
-    [SerializeField] private int endurance;
-    [SerializeField] private int speed;
-    [SerializeField] private int strength;
-    [SerializeField] private int agility;
-    [SerializeField] private int constitution;
-    [SerializeField] private int perception;
-    [SerializeField] private int knowledge;
-    [SerializeField] private int willpower;
-    [SerializeField] private int luck;
-    [SerializeField] private int initiative;
-    [SerializeField] private int hunger;
-    [SerializeField] private int carryCapacity;
-    [SerializeField] private int money;
+    public int hp;
+    public int armor;
+    public int endurance;
+    public int speed;
+    public int strength;
+    public int agility;
+    public int constitution;
+    public int perception;
+    public int knowledge;
+    public int willpower;
+    public int luck;
+    public int money;
+    public int initiative;
+    public int hunger;
+    public int carryCapacity;
     
     #endregion
 
@@ -158,12 +158,10 @@ public class Character_SC : Identity_SC
     }
     private void DefineStartingDices()
     {
-        throw new NotImplementedException();
     }
 
     private void DefineFeats()
     {
-        throw new NotImplementedException();
     }
 
     #endregion
