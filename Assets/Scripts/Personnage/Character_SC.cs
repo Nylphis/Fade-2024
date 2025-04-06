@@ -62,6 +62,7 @@ public class Character_SC : Identity_SC
     [SerializeField] private int hp;
     [SerializeField] private int armor;
     [SerializeField] private int endurance;
+    [SerializeField] private int speed;
     [SerializeField] private int strength;
     [SerializeField] private int agility;
     [SerializeField] private int constitution;

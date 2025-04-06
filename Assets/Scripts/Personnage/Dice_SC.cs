@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Rendering;
 
 public class Dice_SC
 {
@@ -14,5 +15,5 @@ public class Dice_SC
         Willpower
     }
     
-    public Dictionary<int, FaceType> faces;
+    public SerializedDictionary<int, FaceType> faces;
 }
