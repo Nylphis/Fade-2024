@@ -23,6 +23,7 @@ public class Identity_SC : MonoBehaviour
     public Species_SO actualSpecies;
     
     [Header("Background")]
+    public int characterAge;
     public List<Character_SC> characterFamily;
     public List<Character_SC> characterParents;
     
@@ -54,7 +55,6 @@ public class Character_SC : Identity_SC
     [SerializeField] private string characterName;
     [SerializeField] private List<Dice_SC> characterDices;
     [SerializeField] private Job_SC characterJob;
-    [SerializeField] private int characterAge;
     [SerializeField] private int characterLevel;
     [SerializeField] private List<Feat_SC> characterFeat;
     
@@ -141,6 +141,8 @@ public class Character_SC : Identity_SC
     private void PrimaryCaracteristicSetup()
     {
         DefineCaracteristics();
+        DefineStartingDices();
+        DefineFeats();
     }
     private void DefineCaracteristics()
     {
@@ -152,6 +154,15 @@ public class Character_SC : Identity_SC
                 characterDices.Add(dice);
             }
         }
+    }
+    private void DefineStartingDices()
+    {
+        throw new NotImplementedException();
+    }
+
+    private void DefineFeats()
+    {
+        throw new NotImplementedException();
     }
 
     #endregion
