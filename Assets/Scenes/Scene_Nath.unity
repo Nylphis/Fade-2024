@@ -525,6 +525,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &52859002
 GameObject:
   m_ObjectHideFlags: 0
@@ -757,6 +758,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &53632728
 GameObject:
   m_ObjectHideFlags: 0
@@ -989,6 +991,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &71593707
 GameObject:
   m_ObjectHideFlags: 0
@@ -1221,6 +1224,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &79420371
 GameObject:
   m_ObjectHideFlags: 0
@@ -1453,6 +1457,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &83351269
 GameObject:
   m_ObjectHideFlags: 0
@@ -1685,6 +1690,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &93655687
 GameObject:
   m_ObjectHideFlags: 0
@@ -1917,6 +1923,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &97655205
 GameObject:
   m_ObjectHideFlags: 0
@@ -2149,6 +2156,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &138085646
 GameObject:
   m_ObjectHideFlags: 0
@@ -2381,6 +2389,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &146162257
 GameObject:
   m_ObjectHideFlags: 0
@@ -2700,6 +2709,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &153013141
 GameObject:
   m_ObjectHideFlags: 0
@@ -3106,6 +3116,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &180033555
 GameObject:
   m_ObjectHideFlags: 0
@@ -3425,6 +3436,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &193693439
 GameObject:
   m_ObjectHideFlags: 0
@@ -3744,6 +3756,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &199409394
 GameObject:
   m_ObjectHideFlags: 0
@@ -3976,6 +3989,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &210736129
 GameObject:
   m_ObjectHideFlags: 0
@@ -4347,6 +4361,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &240260255
 GameObject:
   m_ObjectHideFlags: 0
@@ -4753,6 +4768,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &255436327
 GameObject:
   m_ObjectHideFlags: 0
@@ -5072,6 +5088,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &292931731
 GameObject:
   m_ObjectHideFlags: 0
@@ -5394,6 +5411,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &361704429
 GameObject:
   m_ObjectHideFlags: 0
@@ -5626,6 +5644,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &365708967
 GameObject:
   m_ObjectHideFlags: 0
@@ -6206,6 +6225,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &394514394
 GameObject:
   m_ObjectHideFlags: 0
@@ -6525,6 +6545,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &408533456
 GameObject:
   m_ObjectHideFlags: 0
@@ -6757,6 +6778,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &423834422
 GameObject:
   m_ObjectHideFlags: 0
@@ -6989,6 +7011,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &437831733
 GameObject:
   m_ObjectHideFlags: 0
@@ -7221,6 +7244,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &449766463
 GameObject:
   m_ObjectHideFlags: 0
@@ -7764,6 +7788,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &457194599
 GameObject:
   m_ObjectHideFlags: 0
@@ -8170,6 +8195,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &473862465
 GameObject:
   m_ObjectHideFlags: 0
@@ -8402,6 +8428,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &474727459
 GameObject:
   m_ObjectHideFlags: 0
@@ -8929,6 +8956,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &499917255
 GameObject:
   m_ObjectHideFlags: 0
@@ -9161,6 +9189,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &506036026
 GameObject:
   m_ObjectHideFlags: 0
@@ -9393,6 +9422,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &514896271
 GameObject:
   m_ObjectHideFlags: 0
@@ -9625,6 +9655,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &517645448
 GameObject:
   m_ObjectHideFlags: 0
@@ -9857,6 +9888,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &523265929
 GameObject:
   m_ObjectHideFlags: 0
@@ -10089,6 +10121,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &549392928
 GameObject:
   m_ObjectHideFlags: 0
@@ -10321,6 +10354,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &553122008
 GameObject:
   m_ObjectHideFlags: 0
@@ -10553,6 +10587,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &590466904
 GameObject:
   m_ObjectHideFlags: 0
@@ -10785,6 +10820,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &609518914
 GameObject:
   m_ObjectHideFlags: 0
@@ -11017,6 +11053,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &640635928
 GameObject:
   m_ObjectHideFlags: 0
@@ -11423,6 +11460,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &678960261
 GameObject:
   m_ObjectHideFlags: 0
@@ -11950,6 +11988,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &717309709
 GameObject:
   m_ObjectHideFlags: 0
@@ -12269,6 +12308,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &721327192
 GameObject:
   m_ObjectHideFlags: 0
@@ -12849,6 +12889,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &736000209
 GameObject:
   m_ObjectHideFlags: 0
@@ -13168,6 +13209,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &754075224
 GameObject:
   m_ObjectHideFlags: 0
@@ -13400,6 +13442,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &754590836
 GameObject:
   m_ObjectHideFlags: 0
@@ -13635,7 +13678,7 @@ Transform:
   m_GameObject: {fileID: 844526735}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.5, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.6, y: 0.6, z: 0.6}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -13980,6 +14023,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &873594024
 GameObject:
   m_ObjectHideFlags: 0
@@ -14734,6 +14778,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &902053546
 GameObject:
   m_ObjectHideFlags: 0
@@ -15053,6 +15098,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &923330460
 GameObject:
   m_ObjectHideFlags: 0
@@ -15372,6 +15418,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &964841937
 GameObject:
   m_ObjectHideFlags: 0
@@ -15952,6 +15999,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1058154233
 GameObject:
   m_ObjectHideFlags: 0
@@ -16358,6 +16406,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1113841152
 GameObject:
   m_ObjectHideFlags: 0
@@ -16764,6 +16813,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1126632306
 GameObject:
   m_ObjectHideFlags: 0
@@ -17257,6 +17307,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1151548966
 GameObject:
   m_ObjectHideFlags: 0
@@ -17489,6 +17540,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1155307550
 GameObject:
   m_ObjectHideFlags: 0
@@ -17895,6 +17947,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1166111605
 GameObject:
   m_ObjectHideFlags: 0
@@ -18127,6 +18180,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1179731099
 GameObject:
   m_ObjectHideFlags: 0
@@ -18359,6 +18413,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1195027742
 GameObject:
   m_ObjectHideFlags: 0
@@ -18591,6 +18646,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1201033948
 GameObject:
   m_ObjectHideFlags: 0
@@ -18823,6 +18879,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1224632856
 GameObject:
   m_ObjectHideFlags: 0
@@ -19055,6 +19112,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1228867715
 GameObject:
   m_ObjectHideFlags: 0
@@ -19374,6 +19432,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1230098847
 GameObject:
   m_ObjectHideFlags: 0
@@ -19606,6 +19665,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1243936949
 GameObject:
   m_ObjectHideFlags: 0
@@ -19804,8 +19864,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1266857197}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -4.3599024, y: 7.385725, z: -3.3257244}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -19930,7 +19990,7 @@ Transform:
   - {fileID: 2105819631}
   - {fileID: 870530710}
   - {fileID: 488929080}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1301635391}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1268649070
 GameObject:
@@ -20164,6 +20224,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1271738786
 GameObject:
   m_ObjectHideFlags: 0
@@ -20396,6 +20457,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1277334691
 GameObject:
   m_ObjectHideFlags: 0
@@ -20628,6 +20690,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1280400170
 GameObject:
   m_ObjectHideFlags: 0
@@ -20860,6 +20923,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1280448022
 GameObject:
   m_ObjectHideFlags: 0
@@ -21092,6 +21156,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1282220668
 GameObject:
   m_ObjectHideFlags: 0
@@ -21411,6 +21476,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1286539961
 GameObject:
   m_ObjectHideFlags: 0
@@ -21531,18 +21597,18 @@ MonoBehaviour:
   - {fileID: 1896476895}
   - {fileID: 1917259798}
   - {fileID: 292931733}
-  partySpeed: 0
+  partySpeed: 16
   pathCost: 0
-  currentTile: {fileID: 0}
+  currentTile: {fileID: 517645451}
   totalPath: []
   validPath: []
   invalidPath: []
   start: {fileID: 517645451}
   end: {fileID: 1532455619}
-  colorInvalid: {r: 1, g: 0, b: 0, a: 0}
-  colorValid: {r: 0.087417364, g: 1, b: 0, a: 0}
-  colorDepart: {r: 0.98564017, g: 1, b: 0, a: 0}
-  colorDefaut: {r: 1, g: 1, b: 1, a: 0}
+  colorInvalid: {r: 1, g: 0, b: 0, a: 1}
+  colorValid: {r: 0.087417364, g: 1, b: 0, a: 1}
+  colorDepart: {r: 0.98564017, g: 1, b: 0, a: 1}
+  colorDefaut: {r: 1, g: 1, b: 1, a: 1}
 --- !u!4 &1301635391
 Transform:
   m_ObjectHideFlags: 0
@@ -21555,7 +21621,8 @@ Transform:
   m_LocalPosition: {x: 4.3599024, y: -7.385725, z: 3.3257244}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1266857198}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1304079249
@@ -21964,6 +22031,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1322262311
 GameObject:
   m_ObjectHideFlags: 0
@@ -22283,6 +22351,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1332067961
 GameObject:
   m_ObjectHideFlags: 0
@@ -22689,6 +22758,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1346697499
 GameObject:
   m_ObjectHideFlags: 0
@@ -22921,6 +22991,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1352575677
 GameObject:
   m_ObjectHideFlags: 0
@@ -23240,6 +23311,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1362663782
 GameObject:
   m_ObjectHideFlags: 0
@@ -23559,6 +23631,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1383476887
 GameObject:
   m_ObjectHideFlags: 0
@@ -23878,6 +23951,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1429360615
 GameObject:
   m_ObjectHideFlags: 0
@@ -24197,6 +24271,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1433242963
 GameObject:
   m_ObjectHideFlags: 0
@@ -24429,6 +24504,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1435102175
 GameObject:
   m_ObjectHideFlags: 0
@@ -24661,6 +24737,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1453013572
 GameObject:
   m_ObjectHideFlags: 0
@@ -24980,6 +25057,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1467569385
 GameObject:
   m_ObjectHideFlags: 0
@@ -25212,6 +25290,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1482315054
 GameObject:
   m_ObjectHideFlags: 0
@@ -25444,6 +25523,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1501440431
 GameObject:
   m_ObjectHideFlags: 0
@@ -25763,6 +25843,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1521366374
 GameObject:
   m_ObjectHideFlags: 0
@@ -25995,6 +26076,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1525144738
 GameObject:
   m_ObjectHideFlags: 0
@@ -26227,6 +26309,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1532082450
 GameObject:
   m_ObjectHideFlags: 0
@@ -26459,6 +26542,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1532455616
 GameObject:
   m_ObjectHideFlags: 0
@@ -26691,6 +26775,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1534579745
 GameObject:
   m_ObjectHideFlags: 0
@@ -27323,6 +27408,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1583228071
 GameObject:
   m_ObjectHideFlags: 0
@@ -27555,6 +27641,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1596055643
 GameObject:
   m_ObjectHideFlags: 0
@@ -27961,6 +28048,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1609298904
 GameObject:
   m_ObjectHideFlags: 0
@@ -28193,6 +28281,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1622900215
 GameObject:
   m_ObjectHideFlags: 0
@@ -28425,6 +28514,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1628103058
 GameObject:
   m_ObjectHideFlags: 0
@@ -28657,6 +28747,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1631297241
 GameObject:
   m_ObjectHideFlags: 0
@@ -28889,6 +28980,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1632763957
 GameObject:
   m_ObjectHideFlags: 0
@@ -29121,6 +29213,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1639731656
 GameObject:
   m_ObjectHideFlags: 0
@@ -29353,6 +29446,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1642551538
 GameObject:
   m_ObjectHideFlags: 0
@@ -29585,6 +29679,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1642856046
 GameObject:
   m_ObjectHideFlags: 0
@@ -29817,6 +29912,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1643151767
 GameObject:
   m_ObjectHideFlags: 0
@@ -30310,6 +30406,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1658507756
 GameObject:
   m_ObjectHideFlags: 0
@@ -30629,6 +30726,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1710828310
 GameObject:
   m_ObjectHideFlags: 0
@@ -30948,6 +31046,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1720608913
 GameObject:
   m_ObjectHideFlags: 0
@@ -31144,6 +31243,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!58 &1720608919
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -31586,6 +31686,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1758147432
 GameObject:
   m_ObjectHideFlags: 0
@@ -32079,6 +32180,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1799851680
 GameObject:
   m_ObjectHideFlags: 0
@@ -32311,6 +32413,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1800045400
 GameObject:
   m_ObjectHideFlags: 0
@@ -32543,6 +32646,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1808080537
 GameObject:
   m_ObjectHideFlags: 0
@@ -32862,6 +32966,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1821759757
 GameObject:
   m_ObjectHideFlags: 0
@@ -33442,6 +33547,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1870422101
 GameObject:
   m_ObjectHideFlags: 0
@@ -33848,6 +33954,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1886309010
 GameObject:
   m_ObjectHideFlags: 0
@@ -34521,6 +34628,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1928404744
 GameObject:
   m_ObjectHideFlags: 0
@@ -34753,6 +34861,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1934716546
 GameObject:
   m_ObjectHideFlags: 0
@@ -34985,6 +35094,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1946822311
 GameObject:
   m_ObjectHideFlags: 0
@@ -35217,6 +35327,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1947223519
 GameObject:
   m_ObjectHideFlags: 0
@@ -35536,6 +35647,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &1949088295
 GameObject:
   m_ObjectHideFlags: 0
@@ -36290,6 +36402,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &2021556277
 GameObject:
   m_ObjectHideFlags: 0
@@ -36574,6 +36687,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &2025175383
 GameObject:
   m_ObjectHideFlags: 0
@@ -37328,6 +37442,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &2083083397
 GameObject:
   m_ObjectHideFlags: 0
@@ -37560,6 +37675,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &2090283958
 GameObject:
   m_ObjectHideFlags: 0
@@ -37879,6 +37995,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &2098774562
 GameObject:
   m_ObjectHideFlags: 0
@@ -38198,6 +38315,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &2105819630
 GameObject:
   m_ObjectHideFlags: 0
@@ -38430,6 +38548,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &2110289127
 GameObject:
   m_ObjectHideFlags: 0
@@ -39097,6 +39216,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &2133672178
 GameObject:
   m_ObjectHideFlags: 0
@@ -39124,7 +39244,7 @@ Transform:
   m_GameObject: {fileID: 2133672178}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 12, y: 0.8, z: 0}
+  m_LocalPosition: {x: 12.5, y: 0.8, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -39329,6 +39449,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &2139818936
 GameObject:
   m_ObjectHideFlags: 0
@@ -39648,6 +39769,7 @@ MonoBehaviour:
       biomeType: 0
       terrainType: 0
   adjacentTiles: []
+  moveManager: {fileID: 0}
 --- !u!1 &2143336396
 GameObject:
   m_ObjectHideFlags: 0
@@ -39744,4 +39866,3 @@ SceneRoots:
   - {fileID: 1301635391}
   - {fileID: 789710142}
   - {fileID: 477536082}
-  - {fileID: 1266857198}
