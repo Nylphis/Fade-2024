@@ -12,5 +12,49 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0dbba91926c9b2342a66ae66693236e2, type: 3}
   m_Name: Blaireau_Species
   m_EditorClassIdentifier: 
-  characterNames: []
+  speciesGender: 0
+  characterNames:
+  - genre: Male
+    names:
+    - "Andre\xEF"
+    - Boris
+    - Dimitri
+    - Vassili
+    - Vladimir
+  - genre: Female
+    names:
+    - Aleksandra
+    - Elsa
+    - Masha
+    - Svetlana
+    - Tatiana
+  speciesDices:
+  - diceID: 
+    diceFaces:
+    - faceID: 1
+      faceType: 0
+    - faceID: 2
+      faceType: 1
+    - faceID: 3
+      faceType: 2
+    - faceID: 4
+      faceType: 3
+    - faceID: 5
+      faceType: 4
+    - faceID: 6
+      faceType: 5
+  - diceID: 
+    diceFaces:
+    - faceID: 1
+      faceType: 0
+    - faceID: 2
+      faceType: 1
+    - faceID: 3
+      faceType: 2
+    - faceID: 4
+      faceType: 3
+    - faceID: 5
+      faceType: 4
+    - faceID: 6
+      faceType: 5
   speciesAppearances: {fileID: 11400000, guid: 860f2b428371b9044a27ec64f553cfe6, type: 2}

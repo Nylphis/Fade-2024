@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4f9f920bdd3d1c45baaa993ce222678, type: 3}
+  m_Name: Rogue_Job
+  m_EditorClassIdentifier: 
+  jobName: Rogue
+  craftableObjects: []
+  jobDices:
+  - diceID: 
+    diceFaces:
+    - faceID: 1
+      faceType: 1
+    - faceID: 2
+      faceType: 1
+    - faceID: 3
+      faceType: 1
+    - faceID: 4
+      faceType: 3
+    - faceID: 5
+      faceType: 2
+    - faceID: 6
+      faceType: 5
+  - diceID: 
+    diceFaces:
+    - faceID: 1
+      faceType: 1
+    - faceID: 2
+      faceType: 1
+    - faceID: 3
+      faceType: 1
+    - faceID: 4
+      faceType: 3
+    - faceID: 5
+      faceType: 2
+    - faceID: 6
+      faceType: 5

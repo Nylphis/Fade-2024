@@ -1,8 +1,10 @@
 using System;
 using System.Collections.Generic;
 using JetBrains.Annotations;
+using Unity.VisualScripting;
 using UnityEditor;
 using UnityEngine;
+using UnityEngine.Rendering;
 using Random = UnityEngine.Random;
 
 public class Identity_SC : MonoBehaviour
@@ -52,8 +54,10 @@ public class Identity_SC : MonoBehaviour
 public class Character_SC : Identity_SC
 {
     [Header("Caractéristiques")]
+    public string characterGender;
     public string characterName;
     public List<Dice_SC> characterDices;
+    public List<Job_SC> possibleJobs;
     public Job_SC characterJob;
     public int characterLevel;
     public List<Feat_SC> characterFeat;
@@ -141,28 +145,101 @@ public class Character_SC : Identity_SC
     #region Primary caracteristics setup
     private void PrimaryCaracteristicSetup()
     {
-        DefineCaracteristics();
+        DefineGenderAndName();
+        DefineJob();
         DefineStartingDices();
         DefineFeats();
     }
-    private void DefineCaracteristics()
+
+    private void DefineGenderAndName()
     {
-        characterName = actualSpecies.characterNames.Count > 0 ? actualSpecies.characterNames[Random.Range(0, actualSpecies.characterNames.Count)] : null;
-        if (actualSpecies.speciesDices != null && actualSpecies.speciesDices.Count > 0)
+        characterGender = ((Species_SO.gender)Random.Range(0, 2)).ToString();
+        List<string> genderNames = new List<string>();
+        switch (characterGender)
         {
-            foreach (var dice in actualSpecies.speciesDices)
-            {
-                characterDices.Add(dice);
-            }
+            case "Male":
+                foreach (var pairGender in actualSpecies.characterNames)
+                {
+                    if (pairGender.genre == "Male")
+                    {
+                        foreach (string names in pairGender.names)
+                        {
+                            genderNames.Add(names);
+                        }
+                    }
+                }
+                break;
+            case "Female":
+                foreach (var pairGender in actualSpecies.characterNames)
+                {
+                    if (pairGender.genre == "Female")
+                    {
+                        foreach (string names in pairGender.names)
+                        {
+                            genderNames.Add(names);
+                        }
+                    }
+                }
+                break;
         }
-    }
-    private void DefineStartingDices()
-    {
+        characterName = genderNames.Count > 0 ? genderNames[Random.Range(0, genderNames.Count)] : null;
     }
 
+    private void DefineJob()
+    {
+        characterJob = possibleJobs[Random.Range(0, possibleJobs.Count)];
+    }
+    
+    #region NewCharacterDice
+        private void DefineStartingDices()
+        {
+            characterDices.Clear();
+
+            DefineBaseDice();
+            DefineSpeciesDices();
+            DefineJobDices();
+        }
+        private void DefineBaseDice()
+        {
+            Dice_SC baseDice = new Dice_SC();
+            baseDice.diceID = "BaseDice";
+            characterDices.Add(baseDice);
+        }
+        private void DefineSpeciesDices()
+        {
+            if (actualSpecies.speciesDices != null && actualSpecies.speciesDices.Count > 0)
+            {
+                foreach (var dice in actualSpecies.speciesDices)
+                {
+                    Dice_SC newDice;
+                    newDice = dice;
+                    newDice.diceID = "speciesDices" + actualSpecies.speciesDices.IndexOf(dice);
+                    characterDices.Add(newDice);
+                }
+            }
+        }
+        private void DefineJobDices()
+        {
+            if (characterJob.jobDices != null && characterJob.jobDices.Count > 0)
+            {
+                foreach (var dice in characterJob.jobDices)
+                {
+                    Dice_SC newDice;
+                    newDice = dice;
+                    newDice.diceID = "jobDices" + characterJob.jobDices.IndexOf(dice);
+                    characterDices.Add(newDice);
+                }
+            }
+        }
+        
+    #endregion
+    
     private void DefineFeats()
     {
+        //ajouter la répartition des traits de base
     }
 
     #endregion
+    
+    //Détermine les dés de départs du personnage en fonction de son espèce et son métier (et ajoute un dé standard)
 }
