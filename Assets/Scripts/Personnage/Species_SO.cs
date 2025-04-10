@@ -1,9 +1,10 @@
+using System;
 using System.Collections.Generic;
 using Sirenix.OdinInspector;
 using UnityEngine;
 using UnityEngine.Rendering;
 
-[System.Serializable]
+[Serializable]
 public class GenreNoms
 {
     public string genre;
