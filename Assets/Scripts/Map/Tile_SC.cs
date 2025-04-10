@@ -17,20 +17,25 @@ public class Tile_SC : MonoBehaviour
         GetAdjacent();
     }
 
+    #region Lifetime
+
+
     void OnMouseOver()
     {
-        if(moveManager != null && !over)
+        if(moveManager != null && !moveManager.moving && !over)
         {
             over = true;
-            moveManager.Pathfinding(this, moveManager.currentTile);
+            moveManager.Pathfinding(this);
         }
+        if (Input.GetMouseButtonDown(0)) { moveManager.CheckForWaypoints(this); }
     }
 
     private void OnMouseExit()
     {
         over = false;
     }
-    
+
+    #endregion
     void GetAdjacent()
     {
         Debug.Log("get adjacent");
