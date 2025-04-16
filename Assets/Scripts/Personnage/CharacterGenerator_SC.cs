@@ -23,12 +23,10 @@ public class CharacterGenerator_SC : MonoBehaviour
     }
     
     [Header("CharacterReferences")]
-    public GameObject undefinCharacter;
-    private Character_SC characterSheet;
+    public GameObject undefinedCharacter;
+    private Character_SC newCharacterSheet;
     
     [Header("PrimaryStats")]
-    public speciesType species;
-    public jobType jobs;
     public List<Species_SO> possibleSpecies;
     public List<Job_SC> possibleJobs;
     
@@ -37,121 +35,249 @@ public class CharacterGenerator_SC : MonoBehaviour
     public List<Color> identitySecondaryColorsList;
     public List<Sprite> identityPatternsList;
     
-    #endregion
-
-    [Button(ButtonSizes.Large)]
-    private void GenerateRandomCharacter()
-    {
-        characterSheet = null;
-        characterSheet = Instantiate(undefinCharacter.GetComponent<Character_SC>());
-        RandomIdentitySetup();
-        RandomCaracteristicSetup();
-        DiceSetup();
-        DefineFeats();
-        characterSheet = null;
-    }
-
-    // Définit de façon aléatoire les paramètres généraux d'espèce, d'apparence et de fiche de personnage
-    #region Random Identity setup 
-    private void RandomIdentitySetup()
-    {
-        DefineRandomSpecies();
-        DefineRandomAppearance();
-        DefineRandomCharacterSheetColors();
-    }
-
-    private void DefineRandomSpecies() //détermine l'espèce du personnage de façon aléatoire parmi les possibilitées de l'enum "speciesType"
-    {
-        int randomIndex = Random.Range(0, possibleSpecies.Count);
-        switch (randomIndex)
-        {
-            case 0:
-                characterSheet.actualSpecies = possibleSpecies.Find(x => x.name.ToString() == "Blaireau_Species");
-                break;
-            case 1:
-                characterSheet.actualSpecies = possibleSpecies.Find(x => x.name.ToString() == "Ecureuil_Species");
-                break;
-            case 2:
-                characterSheet.actualSpecies = possibleSpecies.Find(x => x.name.ToString() == "Herisson_Species");
-                break;
-            case 3:
-                characterSheet.actualSpecies = possibleSpecies.Find(x => x.name.ToString() == "Hermine_Species");
-                break;
-            case 4:
-                characterSheet.actualSpecies = possibleSpecies.Find(x => x.name.ToString() == "Souris_Species");
-                break;
-        }
-    }
-
-    private void DefineRandomAppearance() //détermine l'apparence du personnage en prennant des éléments aléatoires parmi les listes de parties de corps associées à l'espèce
-    {
-        characterSheet.eyes = characterSheet.actualSpecies.speciesAppearances.eyes.Count > 0 ? characterSheet.actualSpecies.speciesAppearances.eyes[Random.Range(0, characterSheet.actualSpecies.speciesAppearances.eyes.Count)] : null;
-        characterSheet.ears = characterSheet.actualSpecies.speciesAppearances.ears.Count > 0 ? characterSheet.actualSpecies.speciesAppearances.ears[Random.Range(0, characterSheet.actualSpecies.speciesAppearances.ears.Count)] : null;
-        characterSheet.body = characterSheet.actualSpecies.speciesAppearances.body.Count > 0 ? characterSheet.actualSpecies.speciesAppearances.body[Random.Range(0, characterSheet.actualSpecies.speciesAppearances.body.Count)] : null;
-        characterSheet.thigh = characterSheet.actualSpecies.speciesAppearances.thigh.Count > 0 ? characterSheet.actualSpecies.speciesAppearances.thigh[Random.Range(0, characterSheet.actualSpecies.speciesAppearances.thigh.Count)] : null;
-        characterSheet.calf = characterSheet.actualSpecies.speciesAppearances.calf.Count > 0 ? characterSheet.actualSpecies.speciesAppearances.calf[Random.Range(0, characterSheet.actualSpecies.speciesAppearances.calf.Count)] : null;
-        characterSheet.feet = characterSheet.actualSpecies.speciesAppearances.feet.Count > 0 ? characterSheet.actualSpecies.speciesAppearances.feet[Random.Range(0, characterSheet.actualSpecies.speciesAppearances.feet.Count)] : null;
-        characterSheet.arms = characterSheet.actualSpecies.speciesAppearances.arms.Count > 0 ? characterSheet.actualSpecies.speciesAppearances.arms[Random.Range(0, characterSheet.actualSpecies.speciesAppearances.arms.Count)] : null;
-        characterSheet.forearms = characterSheet.actualSpecies.speciesAppearances.forearms.Count > 0 ? characterSheet.actualSpecies.speciesAppearances.forearms[Random.Range(0, characterSheet.actualSpecies.speciesAppearances.forearms.Count)] : null;
-        characterSheet.hands = characterSheet.actualSpecies.speciesAppearances.hands.Count > 0 ? characterSheet.actualSpecies.speciesAppearances.hands[Random.Range(0, characterSheet.actualSpecies.speciesAppearances.hands.Count)] : null;
-        characterSheet.tail = characterSheet.actualSpecies.speciesAppearances.tail.Count > 0 ? characterSheet.actualSpecies.speciesAppearances.tail[Random.Range(0, characterSheet.actualSpecies.speciesAppearances.tail.Count)] : null;
-    }
-
-    private void DefineRandomCharacterSheetColors() //détermine aléatoirement les éléments graphiques de la fiche de personnage (couleurs 1 et 2 + motifs)
-    {
-        characterSheet.identityPrimaryColor = identityPrimaryColorsList.Count > 0 ? identityPrimaryColorsList[Random.Range(0, identityPrimaryColorsList.Count)] : Color.clear;
-        characterSheet.identitySecondaryColor = identitySecondaryColorsList.Count > 0 ? identitySecondaryColorsList[Random.Range(0, identitySecondaryColorsList.Count)] : Color.clear;
-        characterSheet.identityPattern = identityPatternsList.Count > 0 ? identityPatternsList[Random.Range(0, identityPatternsList.Count)] : null;
-    }
+    [Header("Defined character generation")]
+    public speciesType definedSpecies;
+    public jobType definedJob;
+    public Color definedPrimaryColor;
+    public Color definedSecondaryColor;
+    public Sprite definedPattern;
+    public string definedGender;
+    public string definedName;
     
     #endregion
-
-    // Définit de façon aléatoire les caractéristiques du personnage suivante : son nom, son genre et son métier
-    #region Random name and job setup
-    private void RandomCaracteristicSetup()
-    {
-        DefineRandomGenderAndName();
-        DefineRandomJob();
-    }
-
-    private void DefineRandomGenderAndName() // détermine aléatoirement un genre et un nom parmis le groupe de nom du genre de l'espèce
-    {
-        characterSheet.characterGender = ((Species_SO.gender)Random.Range(0, 2)).ToString();
-        List<string> genderNames = new List<string>();
-        switch (characterSheet.characterGender)
+    
+    #region Random genration
+    
+        [Button(ButtonSizes.Large)]
+        private void GenerateRandomCharacter()
         {
-            case "Male":
-                foreach (var pairGender in characterSheet.actualSpecies.characterNames)
-                {
-                    if (pairGender.genre == "Male")
-                    {
-                        foreach (string names in pairGender.names)
-                        {
-                            genderNames.Add(names);
-                        }
-                    }
-                }
-                break;
-            case "Female":
-                foreach (var pairGender in characterSheet.actualSpecies.characterNames)
-                {
-                    if (pairGender.genre == "Female")
-                    {
-                        foreach (string names in pairGender.names)
-                        {
-                            genderNames.Add(names);
-                        }
-                    }
-                }
-                break;
+            newCharacterSheet = null;
+            newCharacterSheet = Instantiate(undefinedCharacter.GetComponent<Character_SC>());
+            RandomIdentitySetup();
+            RandomCaracteristicSetup();
+            DiceSetup();
+            DefineFeats();
+            newCharacterSheet.RefreshPotentials();
+            newCharacterSheet = null;
         }
-        characterSheet.characterName = genderNames.Count > 0 ? genderNames[Random.Range(0, genderNames.Count)] : null;
-    }
+        // Définit de façon aléatoire les paramètres généraux d'espèce, d'apparence et de fiche de personnage
+        #region Random Identity setup 
+        private void RandomIdentitySetup()
+        {
+            RandomSpecies();
+            RandomAppearance();
+            RandomCharacterSheetColors();
+        }
 
-    private void DefineRandomJob() // détermine aléatoirement un métier en fonction de ceux disponibles dans la liste "possibleJobs"
-    {
-        characterSheet.characterJob = possibleJobs[Random.Range(0, possibleJobs.Count)];
-    }
+        private void RandomSpecies() //détermine l'espèce du personnage de façon aléatoire parmi les possibilitées de l'enum "speciesType"
+        {
+            int randomIndex = Random.Range(0, possibleSpecies.Count);
+            switch (randomIndex)
+            {
+                case 0:
+                    newCharacterSheet.actualSpecies = possibleSpecies.Find(x => x.name.ToString() == "Blaireau_Species");
+                    newCharacterSheet.actualSpeciesType = speciesType.Blaireau;
+                    break;
+                case 1:
+                    newCharacterSheet.actualSpecies = possibleSpecies.Find(x => x.name.ToString() == "Ecureuil_Species");
+                    newCharacterSheet.actualSpeciesType = speciesType.Ecureuil;
+                    break;
+                case 2:
+                    newCharacterSheet.actualSpecies = possibleSpecies.Find(x => x.name.ToString() == "Herisson_Species");
+                    newCharacterSheet.actualSpeciesType = speciesType.Herisson;
+                    break;
+                case 3:
+                    newCharacterSheet.actualSpecies = possibleSpecies.Find(x => x.name.ToString() == "Hermine_Species");
+                    newCharacterSheet.actualSpeciesType = speciesType.Hermine;
+                    break;
+                case 4:
+                    newCharacterSheet.actualSpecies = possibleSpecies.Find(x => x.name.ToString() == "Souris_Species");
+                    newCharacterSheet.actualSpeciesType = speciesType.Souris;
+                    break;
+            }
+        }
+
+        private void RandomAppearance() //détermine l'apparence du personnage en prennant des éléments aléatoires parmi les listes de parties de corps associées à l'espèce
+        {
+            newCharacterSheet.eyes = newCharacterSheet.actualSpecies.speciesAppearances.eyes.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.eyes[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.eyes.Count)] : null;
+            newCharacterSheet.ears = newCharacterSheet.actualSpecies.speciesAppearances.ears.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.ears[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.ears.Count)] : null;
+            newCharacterSheet.body = newCharacterSheet.actualSpecies.speciesAppearances.body.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.body[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.body.Count)] : null;
+            newCharacterSheet.thigh = newCharacterSheet.actualSpecies.speciesAppearances.thigh.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.thigh[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.thigh.Count)] : null;
+            newCharacterSheet.calf = newCharacterSheet.actualSpecies.speciesAppearances.calf.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.calf[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.calf.Count)] : null;
+            newCharacterSheet.feet = newCharacterSheet.actualSpecies.speciesAppearances.feet.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.feet[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.feet.Count)] : null;
+            newCharacterSheet.arms = newCharacterSheet.actualSpecies.speciesAppearances.arms.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.arms[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.arms.Count)] : null;
+            newCharacterSheet.forearms = newCharacterSheet.actualSpecies.speciesAppearances.forearms.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.forearms[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.forearms.Count)] : null;
+            newCharacterSheet.hands = newCharacterSheet.actualSpecies.speciesAppearances.hands.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.hands[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.hands.Count)] : null;
+            newCharacterSheet.tail = newCharacterSheet.actualSpecies.speciesAppearances.tail.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.tail[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.tail.Count)] : null;
+        }
+
+        private void RandomCharacterSheetColors() //détermine aléatoirement les éléments graphiques de la fiche de personnage (couleurs 1 et 2 + motifs)
+        {
+            newCharacterSheet.identityPrimaryColor = identityPrimaryColorsList.Count > 0 ? identityPrimaryColorsList[Random.Range(0, identityPrimaryColorsList.Count)] : Color.clear;
+            newCharacterSheet.identitySecondaryColor = identitySecondaryColorsList.Count > 0 ? identitySecondaryColorsList[Random.Range(0, identitySecondaryColorsList.Count)] : Color.clear;
+            newCharacterSheet.identityPattern = identityPatternsList.Count > 0 ? identityPatternsList[Random.Range(0, identityPatternsList.Count)] : null;
+        }
+        
+        #endregion
+
+        // Définit de façon aléatoire les caractéristiques du personnage suivante : son nom, son genre et son métier
+        #region Random name and job setup
+        private void RandomCaracteristicSetup()
+        {
+            RandomGenderAndName();
+            RandomJob();
+        }
+
+        private void RandomGenderAndName() // détermine aléatoirement un genre et un nom parmis le groupe de nom du genre de l'espèce
+        {
+            newCharacterSheet.characterGender = ((Species_SO.gender)Random.Range(0, 2)).ToString();
+            List<string> genderNames = new List<string>();
+            switch (newCharacterSheet.characterGender)
+            {
+                case "Male":
+                    foreach (var pairGender in newCharacterSheet.actualSpecies.characterNames)
+                    {
+                        if (pairGender.genre == "Male")
+                        {
+                            foreach (string names in pairGender.names)
+                            {
+                                genderNames.Add(names);
+                            }
+                        }
+                    }
+                    break;
+                case "Female":
+                    foreach (var pairGender in newCharacterSheet.actualSpecies.characterNames)
+                    {
+                        if (pairGender.genre == "Female")
+                        {
+                            foreach (string names in pairGender.names)
+                            {
+                                genderNames.Add(names);
+                            }
+                        }
+                    }
+                    break;
+            }
+            newCharacterSheet.characterName = genderNames.Count > 0 ? genderNames[Random.Range(0, genderNames.Count)] : null;
+        }
+
+        private void RandomJob() // détermine aléatoirement un métier en fonction de ceux disponibles dans la liste "possibleJobs"
+        {
+            newCharacterSheet.characterJob = possibleJobs[Random.Range(0, possibleJobs.Count)];
+            
+            newCharacterSheet.jobLevel = 1;
+            int rng = Random.Range(1,101);
+            while (rng <= 40 && newCharacterSheet.jobLevel < 5)
+            {
+                rng = Random.Range(1,101);
+                newCharacterSheet.jobLevel++;
+            }
+        }
+        
+        #endregion
+        
+    #endregion
+    
+    // génère un personnage avec certaines de ses caractéristiques déjà définies (espèce, métier, couleurs et motifs de fiche, genre et nom)
+    #region Defined generation
+    
+        [Button(ButtonSizes.Large)]
+        private void GenerateDefinedCharacter()
+        {
+            newCharacterSheet = null;
+            newCharacterSheet = Instantiate(undefinedCharacter.GetComponent<Character_SC>());
+            DefinedIdentitySetup();
+            DefinedCaracteristicSetup();
+            DiceSetup();
+            DefineFeats();
+            newCharacterSheet.RefreshPotentials();
+            newCharacterSheet = null;
+        }
+
+        // détermine l'espèce et les couleur et le motif de la fiche de personnage du personnage
+        #region Defined Identity Setup
+        private void DefinedIdentitySetup()
+        {
+            DefineSpecies();
+            RandomAppearance();
+            DefinedCharacterSheetColors();
+        }
+        private void DefineSpecies() // détermine l'espèce du personnage en fonction de la valeur de l'enum "definedSpecies"
+        {
+            switch (definedSpecies)
+            {
+                case speciesType.Blaireau:
+                    newCharacterSheet.actualSpecies = possibleSpecies.Find(x => x.name.ToString() == "Blaireau_Species");
+                    newCharacterSheet.actualSpeciesType = speciesType.Blaireau;
+                    break;
+                case speciesType.Ecureuil:
+                    newCharacterSheet.actualSpecies = possibleSpecies.Find(x => x.name.ToString() == "Ecureuil_Species");
+                    newCharacterSheet.actualSpeciesType = speciesType.Ecureuil;
+                    break;
+                case speciesType.Herisson:
+                    newCharacterSheet.actualSpecies = possibleSpecies.Find(x => x.name.ToString() == "Herisson_Species");
+                    newCharacterSheet.actualSpeciesType = speciesType.Herisson;
+                    break;
+                case speciesType.Hermine:
+                    newCharacterSheet.actualSpecies = possibleSpecies.Find(x => x.name.ToString() == "Hermine_Species");
+                    newCharacterSheet.actualSpeciesType = speciesType.Hermine;
+                    break;
+                case speciesType.Souris:
+                    newCharacterSheet.actualSpecies = possibleSpecies.Find(x => x.name.ToString() == "Souris_Species");
+                    newCharacterSheet.actualSpeciesType = speciesType.Souris;
+                    break;
+            }
+        }
+        private void DefinedCharacterSheetColors() // détermine les couleurs et le motif de la fiche de personnage
+        {
+            newCharacterSheet.identityPrimaryColor = definedPrimaryColor;
+            newCharacterSheet.identitySecondaryColor = definedSecondaryColor;
+            newCharacterSheet.identityPattern = definedPattern;
+        }
+        
+        #endregion 
+        
+        // détermine le nom, le genre et le métier du personnage
+        #region Defined name and job setup
+        private void DefinedCaracteristicSetup()
+        {
+            DefinedGenderAndName();
+            DefinedJob();
+        }
+        private void DefinedGenderAndName() // détermine le nom et le genre du personnage
+        {
+            newCharacterSheet.characterGender = definedGender;
+            newCharacterSheet.characterName = definedName;
+        }
+        private void DefinedJob() // détermine le métier du personnage en fonction de la valeur de l'enum "definedJob"
+        {
+            switch (definedJob)
+            {
+                case jobType.Mage:
+                    newCharacterSheet.characterJob = possibleJobs.Find(x => x.name.ToString() == "Mage_Job");
+                    break;
+                case jobType.Ranger:
+                    newCharacterSheet.characterJob = possibleJobs.Find(x => x.name.ToString() == "Ranger_Job");
+                    break;
+                case jobType.Rogue:
+                    newCharacterSheet.characterJob = possibleJobs.Find(x => x.name.ToString() == "Rogue_Job");
+                    break;
+                case jobType.Warrior:
+                    newCharacterSheet.characterJob = possibleJobs.Find(x => x.name.ToString() == "Warrior_Job");
+                    break;
+            }
+            
+            newCharacterSheet.jobLevel = 1;
+            int rng = Random.Range(1,101);
+            while (rng <= 40 && newCharacterSheet.jobLevel < 5)
+            {
+                rng = Random.Range(1,101);
+                newCharacterSheet.jobLevel++;
+            }
+        }
+        
+        #endregion
     
     #endregion
     
@@ -160,7 +286,7 @@ public class CharacterGenerator_SC : MonoBehaviour
     
     private void DiceSetup()
     {
-        characterSheet.characterDices.Clear();
+        newCharacterSheet.characterDices.Clear();
 
         DefineBaseDice();
         DefineSpeciesDices();
@@ -170,63 +296,39 @@ public class CharacterGenerator_SC : MonoBehaviour
     {
         Dice_SC baseDice = new Dice_SC();
         baseDice.diceID = "BaseDice";
-        characterSheet.characterDices.Add(baseDice);
+        newCharacterSheet.characterDices.Add(baseDice);
     }
     private void DefineSpeciesDices() // ajoute les dés liés à l'espèce du personnage
     {
-        if (characterSheet.actualSpecies.speciesDices != null && characterSheet.actualSpecies.speciesDices.Count > 0)
+        if (newCharacterSheet.actualSpecies.speciesDices != null && newCharacterSheet.actualSpecies.speciesDices.Count > 0)
         {
-            foreach (var dice in characterSheet.actualSpecies.speciesDices)
+            foreach (var dice in newCharacterSheet.actualSpecies.speciesDices)
             {
                 Dice_SC newDice;
                 newDice = dice;
-                newDice.diceID = "speciesDices" + characterSheet.actualSpecies.speciesDices.IndexOf(dice);
-                characterSheet.characterDices.Add(newDice);
+                newDice.diceID = "speciesDices" + newCharacterSheet.actualSpecies.speciesDices.IndexOf(dice);
+                newCharacterSheet.characterDices.Add(newDice);
             }
         }
     }
     private void DefineJobDices() // ajoute les dés liés au métier du personnage
     {
-        if (characterSheet.characterJob.jobDices != null && characterSheet.characterJob.jobDices.Count > 0)
+        if (newCharacterSheet.characterJob.jobDices != null && newCharacterSheet.characterJob.jobDices.Count > 0)
         {
-            foreach (var dice in characterSheet.characterJob.jobDices)
+            foreach (var dice in newCharacterSheet.characterJob.jobDices)
             {
                 Dice_SC newDice;
                 newDice = dice;
-                newDice.diceID = "jobDices" + characterSheet.characterJob.jobDices.IndexOf(dice);
-                characterSheet.characterDices.Add(newDice);
+                newDice.diceID = "jobDices" + newCharacterSheet.characterJob.jobDices.IndexOf(dice);
+                newCharacterSheet.characterDices.Add(newDice);
             }
         }
     }
         
     #endregion
-    
-    private void DefineSpecies() //détermine l'espèce du personnage en fonction de la valeur de l'enum "speciesType"
-    {
-        switch (species)
-        {
-            case speciesType.Blaireau:
-                characterSheet.actualSpecies = possibleSpecies.Find(x => x.name.ToString() == "Blaireau_Species");
-                break;
-            case speciesType.Ecureuil:
-                characterSheet.actualSpecies = possibleSpecies.Find(x => x.name.ToString() == "Ecureuil_Species");
-                break;
-            case speciesType.Herisson:
-                characterSheet.actualSpecies = possibleSpecies.Find(x => x.name.ToString() == "Herisson_Species");
-                break;
-            case speciesType.Hermine:
-                characterSheet.actualSpecies = possibleSpecies.Find(x => x.name.ToString() == "Hermine_Species");
-                break;
-            case speciesType.Souris:
-                characterSheet.actualSpecies = possibleSpecies.Find(x => x.name.ToString() == "Souris_Species");
-                break;
-        }
-    }
+
     private void DefineFeats()
     {
         //ajouter la répartition des traits de base
     }
-    
-    
-    //Détermine les dés de départs du personnage en fonction de son espèce et son métier (et ajoute un dé standard)
 }
