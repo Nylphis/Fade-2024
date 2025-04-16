@@ -31,10 +31,10 @@ public class Region_C
 [Serializable]
 public class Zone_C
 {
-    public Tile_C origintile;
-    public List<Tile_C> tilesList = new List<Tile_C>();
-    public Biome_C.biomeType_enum biomeType;
     public int zoneID;
+    public Tile_SC origintile;
+    public List<Tile_SC> tilesList = new List<Tile_SC>();
+    public Biome_C.biomeType_enum biomeType;
     public Region_C parentRegion;
 }
 

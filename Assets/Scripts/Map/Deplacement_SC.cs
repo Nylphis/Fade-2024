@@ -51,7 +51,7 @@ public class Deplacement_SC : MonoBehaviour
         initialStart = currentTile;
         PathValidity(path);
         pathToFollow.Clear();
-        foreach (Tile_SC item in path)
+        foreach (Tile_SC item in validPath)
         {
             pathToFollow.Add(item);
         }
@@ -80,7 +80,10 @@ public class Deplacement_SC : MonoBehaviour
         moving = false;
         currentTile = pathToFollow[pathToFollow.Count - 1];
         Debug.Log("Déplacement terminé");
+        initialStart.gameObject.GetComponentInChildren<SpriteRenderer>().color = colorDefaut;
+        waypointsList.Clear();
         PathClear(finalPath);
+        BuildStoredPath();
     }
 
     public void MovementCalcs()
@@ -254,25 +257,25 @@ public class Deplacement_SC : MonoBehaviour
     {
         if (waypointsList.Contains(waypoint))
         {
-            RemoveWaypoint(waypoint);
-            BuildStoredPath();
-            PathHighlight(storedPaths);
+            RemoveWaypoint(waypoint);            
             return;
         }
-        PlaceWaypoint(waypoint);
-        BuildStoredPath();
-        PathHighlight(storedPaths);
+        PlaceWaypoint(waypoint);        
     }
 
     public void PlaceWaypoint(Tile_SC waypoint)
     {
         waypointsList.Add(waypoint);        
         waypoint.gameObject.GetComponentInChildren<SpriteRenderer>().color = colorDepart;
+        BuildStoredPath();
+        PathHighlight(storedPaths);
     }
 
     public void RemoveWaypoint(Tile_SC waypoint)
     {
         waypointsList.Remove(waypoint);
+        BuildStoredPath();
+        PathHighlight(storedPaths);
     }
     #endregion
 

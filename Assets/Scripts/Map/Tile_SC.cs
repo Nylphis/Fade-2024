@@ -9,16 +9,21 @@ public class Tile_SC : MonoBehaviour
     public Tile_C tileInfo;
     [SerializeField] public List<Tile_SC> adjacentTiles = new List<Tile_SC>();
     public Deplacement_SC moveManager;
+    public MapGeneration_SC mapGeneration;
     bool over = false;
 
-    private void Start()
-    {
-        moveManager = GetComponentInParent<Deplacement_SC>();
-        GetAdjacent();
-    }
+    public bool isSliced = false;    
 
     #region Lifetime
 
+    private void Awake()
+    {
+        moveManager = GetComponentInParent<Deplacement_SC>();
+        mapGeneration = moveManager.GetComponentInChildren<MapGeneration_SC>();
+        mapGeneration.reloadTile.AddListener(Reload);
+        GetAdjacent();
+        SetAsNonSliced();
+    }
 
     void OnMouseOver()
     {
@@ -36,6 +41,7 @@ public class Tile_SC : MonoBehaviour
     }
 
     #endregion
+
     void GetAdjacent()
     {
         Debug.Log("get adjacent");
@@ -50,4 +56,19 @@ public class Tile_SC : MonoBehaviour
             }
         }
     }
+
+    void SetAsNonSliced()
+    {
+        MapGeneration_SC mapGeneration = moveManager.GetComponentInChildren<MapGeneration_SC>();
+        mapGeneration.nonSlicedTiles.Add(this);
+    }
+
+    #region Test
+    void Reload()
+    {
+        isSliced = false;
+        mapGeneration.nonSlicedTiles.Add(this);
+    }
+
+    #endregion
 }
