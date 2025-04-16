@@ -148,8 +148,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4718692247f01f4c8bcf486b7ce81f1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  undefinCharacter: {fileID: 7408974182216399692, guid: 622c1e9b17f0c0146917f31f9d6f631d, type: 3}
-  species: 0
+  undefinedCharacter: {fileID: 7408974182216399692, guid: 622c1e9b17f0c0146917f31f9d6f631d, type: 3}
   possibleSpecies:
   - {fileID: 11400000, guid: ba56348fe66c72d4090638809dbabeef, type: 2}
   - {fileID: 11400000, guid: 1c6d1a1993985364b8da367f3590a9be, type: 2}
@@ -170,6 +169,13 @@ MonoBehaviour:
   - {r: 0.5, g: 1, b: 0.8174511, a: 0}
   - {r: 0.8327186, g: 0.5, b: 1, a: 0}
   identityPatternsList: []
+  definedSpecies: 4
+  definedJob: 0
+  definedPrimaryColor: {r: 0, g: 0, b: 0, a: 0}
+  definedSecondaryColor: {r: 1, g: 1, b: 1, a: 0}
+  definedPattern: {fileID: 0}
+  definedGender: cc
+  definedName: gg
 --- !u!4 &302047737
 Transform:
   m_ObjectHideFlags: 0
