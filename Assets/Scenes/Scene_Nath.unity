@@ -21679,11 +21679,15 @@ MonoBehaviour:
   - {fileID: 292931733}
   partySpeed: 16
   pathCost: 0
-  currentTile: {fileID: 517645451}
-  totalPath: []
+  currentTile: {fileID: 1720608918}
+  currentPath: []
   validPath: []
   invalidPath: []
+  totalPath: []
   pathToFollow: []
+  finalPath: []
+  storedPaths: []
+  waypointsList: []
   moving: 0
   partyObject: {fileID: 339642041}
   start: {fileID: 517645451}

@@ -25,7 +25,7 @@ public class Tile_SC : MonoBehaviour
         if(moveManager != null && !moveManager.moving && !over)
         {
             over = true;
-            moveManager.Pathfinding(this);
+            moveManager.BuildFinalPath(this);
         }
         if (Input.GetMouseButtonDown(0)) { moveManager.CheckForWaypoints(this); }
     }
