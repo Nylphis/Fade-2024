@@ -4,7 +4,7 @@ using UnityEngine;
 using Sirenix.OdinInspector;
 using UnityEngine.Rendering;
 
-[System.Serializable]
+[Serializable]
 public class JobCraftableList
 {
     public int jobLevel;

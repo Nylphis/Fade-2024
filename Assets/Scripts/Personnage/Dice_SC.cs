@@ -5,7 +5,7 @@ using Sirenix.OdinInspector;
 using UnityEngine;
 using UnityEngine.Rendering;
 
-[System.Serializable]
+[Serializable]
 public class Dice_SC
 {
     public string diceID;
@@ -26,7 +26,7 @@ public class Dice_SC
         }
     }
     
-    [System.Serializable]
+    [Serializable]
     public class DiceFace
     {
         public enum FaceType
