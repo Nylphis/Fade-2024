@@ -10,14 +10,15 @@ public class Deplacement_SC : MonoBehaviour
     public float partySpeed;
     public float pathCost;
     public Tile_SC currentTile;
-    public List<Tile_SC> currentPath = new List<Tile_SC>();
     public List<Tile_SC> validPath = new List<Tile_SC>();
     public List<Tile_SC> invalidPath = new List<Tile_SC>();
 
-    public List<Tile_SC> totalPath = new List<Tile_SC>();
     public List<Tile_SC> pathToFollow = new List<Tile_SC>();
-
     
+    public List<Tile_SC> foundPath = new List<Tile_SC>();       
+
+    List<Tile_SC> overedPath = new List<Tile_SC>();
+
     public List<Tile_SC> finalPath= new List<Tile_SC>();
     public List<Tile_SC> storedPaths= new List<Tile_SC>();
     public List<Tile_SC> waypointsList= new List<Tile_SC>();
@@ -39,9 +40,8 @@ public class Deplacement_SC : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.C)) { MovementCalcs(); }
         if (Input.GetKeyDown(KeyCode.V) && !moving)
-        {
-            var path = (waypointsList.Count>0) ? totalPath: currentPath;
-            Move(path);
+        {            
+            Move(finalPath);
         }
     }
 
@@ -79,9 +79,8 @@ public class Deplacement_SC : MonoBehaviour
     {
         moving = false;
         currentTile = pathToFollow[pathToFollow.Count - 1];
-        PathClearOld();
         Debug.Log("Déplacement terminé");
-        totalPath.Clear();
+        PathClear(finalPath);
     }
 
     public void MovementCalcs()
@@ -103,7 +102,7 @@ public class Deplacement_SC : MonoBehaviour
     }
 
     //pathfinding reçoit une tuile de départ et une tuile d'arrivée elle retourne ensuite une liste de tuile constituant le chemin calculé
-    public List<Tile_SC> Pathfinding(Tile_SC start, Tile_SC destination)
+    public void Pathfinding(Tile_SC start, Tile_SC destination)
     {
         int failsafe = 100;
         Tile_SC testedTile = start;
@@ -123,7 +122,7 @@ public class Deplacement_SC : MonoBehaviour
             testedTile = closestTile;
         }
         //arrivé à destination on retourne le chemin
-        return testedPath;
+        foundPath = testedPath;
     }
 
     //récupère la tuile la plus proche de la tuile destination dans une liste de tuile donné 
@@ -154,11 +153,12 @@ public class Deplacement_SC : MonoBehaviour
         Tile_SC lastWaypoint = currentTile;
         foreach (Tile_SC waypoint in waypointsList)
         {
-            List<Tile_SC> newPath = Pathfinding(lastWaypoint, waypoint);
-            for(int i = 0; i < newPath.Count; i++)
+            Pathfinding(lastWaypoint, waypoint);
+            for(int i = 0; i < foundPath.Count; i++)
             {
-                storedPaths.Add(newPath[i]);
+                storedPaths.Add(foundPath[i]);
             }
+            lastWaypoint = waypoint;
         }
     }
 
@@ -172,7 +172,14 @@ public class Deplacement_SC : MonoBehaviour
         {
             lastWaypoint = waypointsList[waypointsList.Count - 1];
         }
-        List<Tile_SC> overedPath = Pathfinding(lastWaypoint, overedTile);
+        
+        Pathfinding(lastWaypoint, overedTile);
+        PathClear(overedPath);
+        
+        for(int i=0; i < foundPath.Count; i++)
+        {
+            overedPath.Add(foundPath[i]);
+        }        
 
         for(int i = 0;i< storedPaths.Count;i++)//ajoute les tuiles liés au chemin des waypoints
         {
@@ -181,16 +188,17 @@ public class Deplacement_SC : MonoBehaviour
 
         for(int i = 0;i< overedPath.Count; i++)//ajoute le morceaux de chemin entre le dernier waypoint et la overed tile
         {
-            finalPath[i] = overedPath[i];
+            finalPath.Add(overedPath[i]);
         }
 
         PathValidity(finalPath);
     }
 
-    void PathValidity(List<Tile_SC> pathToValidate= null)
+    void PathValidity(List<Tile_SC> pathToValidate)
     {
         PathClear(invalidPath);
         PathClear(validPath);
+        pathCost = 0;
 
         //calcul le cout de déplacement et la validité du deplacement, ajoute la tuile testé dans les liste valide ou invalide en fonction
         foreach (var tile in pathToValidate)
@@ -210,18 +218,6 @@ public class Deplacement_SC : MonoBehaviour
         PathHighlight(finalPath);
     }
 
-    private void PathClearOld()
-    {
-        if (initialStart != null)
-        {
-            initialStart.gameObject.GetComponentInChildren<SpriteRenderer>().color = colorDefaut;
-        }        
-        SwitchColor(currentPath, colorDefaut);
-        validPath.Clear();
-        invalidPath.Clear();
-        currentPath.Clear();
-        pathCost = 0;
-    }
 
     void PathClear(List<Tile_SC> pathToClear)
     {
@@ -260,19 +256,17 @@ public class Deplacement_SC : MonoBehaviour
         {
             RemoveWaypoint(waypoint);
             BuildStoredPath();
+            PathHighlight(storedPaths);
             return;
         }
         PlaceWaypoint(waypoint);
         BuildStoredPath();
+        PathHighlight(storedPaths);
     }
 
     public void PlaceWaypoint(Tile_SC waypoint)
     {
-        waypointsList.Add(waypoint);
-        foreach(var tile in currentPath)
-        {
-            totalPath.Add(tile);
-        }
+        waypointsList.Add(waypoint);        
         waypoint.gameObject.GetComponentInChildren<SpriteRenderer>().color = colorDepart;
     }
 
