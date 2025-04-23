@@ -1,9 +1,8 @@
-using System;
 using Sirenix.OdinInspector;
 using UnityEngine;
 using Random = UnityEngine.Random;
 
-public class DiceThrower_SC : MonoBehaviour
+public class DiceManager_SC : MonoBehaviour
 {
     #region Variables
     
@@ -22,7 +21,7 @@ public class DiceThrower_SC : MonoBehaviour
 
     private void Update()
     {
-        if (CheckIfObjectStopped() == true)
+        if (CheckIfObjectStopped())
         {
             
         }
