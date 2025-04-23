@@ -1033,6 +1033,34 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3718943448157070124, guid: 8e05ec9d182b0e74bae9f8e55d943f7b, type: 3}
+      propertyPath: faceDetectors.Array.size
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3718943448157070124, guid: 8e05ec9d182b0e74bae9f8e55d943f7b, type: 3}
+      propertyPath: 'faceDetectors.Array.data[0]'
+      value: 
+      objectReference: {fileID: 521931247240712158}
+    - target: {fileID: 3718943448157070124, guid: 8e05ec9d182b0e74bae9f8e55d943f7b, type: 3}
+      propertyPath: 'faceDetectors.Array.data[1]'
+      value: 
+      objectReference: {fileID: 521931247240712157}
+    - target: {fileID: 3718943448157070124, guid: 8e05ec9d182b0e74bae9f8e55d943f7b, type: 3}
+      propertyPath: 'faceDetectors.Array.data[2]'
+      value: 
+      objectReference: {fileID: 521931247240712156}
+    - target: {fileID: 3718943448157070124, guid: 8e05ec9d182b0e74bae9f8e55d943f7b, type: 3}
+      propertyPath: 'faceDetectors.Array.data[3]'
+      value: 
+      objectReference: {fileID: 521931247240712155}
+    - target: {fileID: 3718943448157070124, guid: 8e05ec9d182b0e74bae9f8e55d943f7b, type: 3}
+      propertyPath: 'faceDetectors.Array.data[4]'
+      value: 
+      objectReference: {fileID: 521931247240712154}
+    - target: {fileID: 3718943448157070124, guid: 8e05ec9d182b0e74bae9f8e55d943f7b, type: 3}
+      propertyPath: 'faceDetectors.Array.data[5]'
+      value: 
+      objectReference: {fileID: 521931247240712153}
     - target: {fileID: 4130657389292808961, guid: 8e05ec9d182b0e74bae9f8e55d943f7b, type: 3}
       propertyPath: m_Name
       value: Dice3D
@@ -1086,6 +1114,36 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8e05ec9d182b0e74bae9f8e55d943f7b, type: 3}
+--- !u!1 &521931247240712153 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3159070334108003647, guid: 8e05ec9d182b0e74bae9f8e55d943f7b, type: 3}
+  m_PrefabInstance: {fileID: 521931247240712152}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &521931247240712154 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8585683058995775096, guid: 8e05ec9d182b0e74bae9f8e55d943f7b, type: 3}
+  m_PrefabInstance: {fileID: 521931247240712152}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &521931247240712155 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 9157968999573829089, guid: 8e05ec9d182b0e74bae9f8e55d943f7b, type: 3}
+  m_PrefabInstance: {fileID: 521931247240712152}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &521931247240712156 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8170596681071580725, guid: 8e05ec9d182b0e74bae9f8e55d943f7b, type: 3}
+  m_PrefabInstance: {fileID: 521931247240712152}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &521931247240712157 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2819026576065346422, guid: 8e05ec9d182b0e74bae9f8e55d943f7b, type: 3}
+  m_PrefabInstance: {fileID: 521931247240712152}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &521931247240712158 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3503710013384544995, guid: 8e05ec9d182b0e74bae9f8e55d943f7b, type: 3}
+  m_PrefabInstance: {fileID: 521931247240712152}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

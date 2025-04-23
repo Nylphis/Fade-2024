@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using Sirenix.OdinInspector;
 using UnityEngine;
 using Random = UnityEngine.Random;
@@ -5,6 +6,8 @@ using Random = UnityEngine.Random;
 public class DiceManager_SC : MonoBehaviour
 {
     #region Variables
+    
+    public GameObject[] faceDetectors;
     
     public int throwForce = 25;
     public int throwTorque = 50;
@@ -23,7 +26,7 @@ public class DiceManager_SC : MonoBehaviour
     {
         if (CheckIfObjectStopped())
         {
-            
+            int indexResult = FindFaceResult();
         }
     }
 
@@ -36,9 +39,17 @@ public class DiceManager_SC : MonoBehaviour
         return false;
     }
 
-    private void FindFaceResult()
+    private int FindFaceResult()
     {
-        
+        int maxIndex = 0;
+        for (int i = 0; i < faceDetectors.Length; i++)
+        {
+            if (faceDetectors[maxIndex].transform.position.y < faceDetectors[i].transform.position.y)
+            {
+                maxIndex = i;
+            }
+        }
+        return maxIndex;
     } 
 
     [Button(ButtonSizes.Large)]
