@@ -123,7 +123,7 @@ Transform:
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 5.96, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 1
+  m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4604546024232400064}
   - {fileID: 6973019046599452403}
@@ -136,7 +136,7 @@ BoxCollider:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4130657389292808961}
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 13400000, guid: 75827e6be43d1e54ea77af06b9ca0ec1, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -159,7 +159,7 @@ Rigidbody:
   m_GameObject: {fileID: 4130657389292808961}
   serializedVersion: 4
   m_Mass: 1
-  m_Drag: 0
+  m_Drag: 1
   m_AngularDrag: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
@@ -189,9 +189,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ba54841ae602a3a4897416a44bd2505b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  throwForce: 25
-  throwTorque: 50
-  maxVelocity: 1000
+  faceDetectors:
+  - {fileID: 3503710013384544995}
+  - {fileID: 2819026576065346422}
+  - {fileID: 8170596681071580725}
+  - {fileID: 9157968999573829089}
+  - {fileID: 8585683058995775096}
+  - {fileID: 3159070334108003647}
+  throwForce: 5
+  throwTorque: 5
+  maxVelocity: 20
 --- !u!1 &6835362930833070787
 GameObject:
   m_ObjectHideFlags: 0

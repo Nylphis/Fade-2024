@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Collections.Generic;
 using Sirenix.OdinInspector;
 using UnityEngine;
@@ -9,10 +10,12 @@ public class DiceManager_SC : MonoBehaviour
     
     public GameObject[] faceDetectors;
     
-    public int throwForce = 25;
-    public int throwTorque = 50;
-    public float maxVelocity = 1000f;
-    
+    [SerializeField] private int throwForce = 5;
+    [SerializeField] private int throwTorque = 5;
+    [SerializeField] private float maxVelocity = 20f;
+
+    private bool hasLanded;
+    private bool canCheckLanding;
     private Rigidbody rb;
 
     #endregion
@@ -24,21 +27,27 @@ public class DiceManager_SC : MonoBehaviour
 
     private void Update()
     {
-        if (CheckIfObjectStopped())
+        if (!hasLanded && canCheckLanding && CheckIfObjectStopped())
         {
+            hasLanded = true;
+            canCheckLanding = false;
             int indexResult = FindFaceResult();
+            Debug.Log(faceDetectors[indexResult].ToString());
         }
     }
 
+    //regarde si l'objet est à l'arrêt (avec une légère marge d'erreur au cas où)
     private bool CheckIfObjectStopped()
     {
-        if (rb.linearVelocity == Vector3.zero && rb.angularVelocity == Vector3.zero)
+        float velocityThreshold = 0.01f;
+        if (rb.linearVelocity.magnitude < velocityThreshold && rb.angularVelocity.magnitude < velocityThreshold)
         {
             return true;
         }
         return false;
     }
 
+    //retourne l'index de la face supérieur du dé
     private int FindFaceResult()
     {
         int maxIndex = 0;
@@ -50,31 +59,43 @@ public class DiceManager_SC : MonoBehaviour
             }
         }
         return maxIndex;
-    } 
+    }
 
     [Button(ButtonSizes.Large)]
-    private void ThrowDice()
+    public void ThrowDice()
     {
         SetInitialState();
+        hasLanded = false;
+        StartCoroutine(EnableLandingCheckAfterDelay(0.5f));
     }
+    
+    //initialise des valeurs de poussée et de rotation pour simuler un lancé
     private void SetInitialState()
     {
-        float x = Random.Range(1, 360);
-        float y = Random.Range(1, 360);
-        float z = Random.Range(1, 360);
-        Quaternion rotation = Quaternion.Euler(x, y, z);
+        float RandomSigned(float value)
+        {
+            return value * (Random.value < 0.5f ? 1f : -1f);
+        }
         
-        x = Random.Range(throwForce * 0.8f, throwForce);
-        y = Random.Range(throwForce * 0.8f, throwForce);
-        z = Random.Range(throwForce * 0.8f, throwForce);
-        Vector3 force = new Vector3(x, y, z);
-        
-        x = Random.Range(throwTorque * 0.8f, throwTorque);
-        y = Random.Range(throwTorque * 0.8f, throwTorque);
-        z = Random.Range(throwTorque * 0.8f, throwTorque);
+        float x = RandomSigned(Random.Range(throwForce * 0.8f, throwForce));
+        float y = RandomSigned(Random.Range(throwForce * 0.8f, throwForce));
+        float z = RandomSigned(Random.Range(throwForce * 0.8f, throwForce));
+        Vector3 force = new Vector3(x, -y, z);
+
+        x = RandomSigned(Random.Range(throwTorque * 0.8f, throwTorque));
+        y = RandomSigned(Random.Range(throwTorque * 0.8f, throwTorque));
+        z = RandomSigned(Random.Range(throwTorque * 0.8f, throwTorque));
         Vector3 torque = new Vector3(x, y, z);
-        
+
         rb.maxAngularVelocity = maxVelocity;
-        rb.AddTorque(torque, ForceMode.VelocityChange);
+        rb.maxAngularVelocity = maxVelocity;
+        rb.AddTorque(torque, ForceMode.Impulse);
+        rb.AddForce(force, ForceMode.Impulse);
+    }
+    
+    private IEnumerator EnableLandingCheckAfterDelay(float delay)
+    {
+        yield return new WaitForSeconds(delay);
+        canCheckLanding = true;
     }
 }
