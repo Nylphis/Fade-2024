@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using Sirenix.OdinInspector;
+using Unity.VisualScripting;
 using UnityEngine;
 using Random = UnityEngine.Random;
 
@@ -8,15 +9,32 @@ public class DiceManager_SC : MonoBehaviour
 {
     #region Variables
     
+    public enum FaceToChange
+    {
+        Agility,
+        Constitution,
+        Knowledge,
+        Perception,
+        Strength,
+        Wisdom
+    }
+    
     public GameObject[] faceDetectors;
     
+    [Header("Thowing parameters")]
     [SerializeField] private int throwForce = 5;
     [SerializeField] private int throwTorque = 5;
     [SerializeField] private float maxVelocity = 20f;
-
+    
+    [Header("Cheat parameters")]
+    [SerializeField] private FaceToChange faceToChange;
+    [SerializeField] private bool isPositiveChange;
+    [SerializeField] [Range(0, 0.5f)] private float centerModifierValue; //valeur qui doit être comprise entre 0 (le centre de l'objet) et ici 0.4 (distance entre le centre et la face externe de l'objet)
+    
     private bool hasLanded;
     private bool canCheckLanding;
     private Rigidbody rb;
+    private Vector3 defaultCenter = Vector3.zero; 
 
     #endregion
 
@@ -24,7 +42,6 @@ public class DiceManager_SC : MonoBehaviour
     {
         rb = GetComponent<Rigidbody>();
     }
-
     private void Update()
     {
         if (!hasLanded && canCheckLanding && CheckIfObjectStopped())
@@ -35,7 +52,9 @@ public class DiceManager_SC : MonoBehaviour
             Debug.Log(faceDetectors[indexResult].ToString());
         }
     }
-
+    
+    #region Throwing
+    
     //regarde si l'objet est à l'arrêt (avec une légère marge d'erreur au cas où)
     private bool CheckIfObjectStopped()
     {
@@ -98,4 +117,107 @@ public class DiceManager_SC : MonoBehaviour
         yield return new WaitForSeconds(delay);
         canCheckLanding = true;
     }
+    
+
+    #endregion
+
+    #region Change center of mass
+
+    [Button(ButtonSizes.Large)]
+    public void ChangeCenterOfMass()
+    {
+        ResetCenterOfMass();
+        
+        switch (faceToChange)
+        {
+            case FaceToChange.Agility:
+                if (isPositiveChange)
+                {
+                    rb.centerOfMass = new Vector3(0, 0, -centerModifierValue);
+                }
+                else
+                {
+                    rb.centerOfMass = new Vector3(0, 0, centerModifierValue);
+                }
+                break;
+            case FaceToChange.Constitution:
+                if (isPositiveChange)
+                {
+                    rb.centerOfMass = new Vector3(0, -centerModifierValue, 0);
+                }
+                else
+                {
+                    rb.centerOfMass = new Vector3(0, centerModifierValue, 0);
+                }
+                break;
+            case FaceToChange.Knowledge:
+                if (isPositiveChange)
+                {
+                    rb.centerOfMass = new Vector3(-centerModifierValue, 0, 0);
+                }
+                else
+                {
+                    rb.centerOfMass = new Vector3(centerModifierValue, 0, 0);
+                }
+                break;
+            case FaceToChange.Perception:
+                if (isPositiveChange)
+                {
+                    rb.centerOfMass = new Vector3(0, centerModifierValue, 0);
+                }
+                else
+                {
+                    rb.centerOfMass = new Vector3(0, -centerModifierValue, 0);
+                }
+                break;
+            case FaceToChange.Strength:
+                if (isPositiveChange)
+                {
+                    rb.centerOfMass = new Vector3(centerModifierValue, 0, 0);
+                }
+                else
+                {
+                    rb.centerOfMass = new Vector3(-centerModifierValue, 0, 0);
+                }
+                break;
+            case FaceToChange.Wisdom:
+                if (isPositiveChange)
+                {
+                    rb.centerOfMass = new Vector3(0, 0, -centerModifierValue);
+                }
+                else
+                {
+                    rb.centerOfMass = new Vector3(0, 0, centerModifierValue);
+                }
+                break;
+        }
+    }
+    
+    [Button(ButtonSizes.Large)]
+    public void ResetCenterOfMass()
+    {
+        rb.centerOfMass = defaultCenter;
+    }
+
+    #endregion
+
+    #region Physics simulation
+
+    private void SimulatePhysics()
+    {
+        Physics.simulationMode = SimulationMode.Script;
+        for (int i = 0; i < 500; i++)
+        {
+            Physics.Simulate(Time.fixedDeltaTime);
+        }
+
+        Physics.simulationMode = SimulationMode.FixedUpdate;
+
+        FindFaceResult();
+        SetInitialState();
+        
+    }
+
+    #endregion
+    
 }

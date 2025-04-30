@@ -196,9 +196,12 @@ MonoBehaviour:
   - {fileID: 9157968999573829089}
   - {fileID: 8585683058995775096}
   - {fileID: 3159070334108003647}
-  throwForce: 5
+  throwForce: 10
   throwTorque: 5
   maxVelocity: 20
+  faceToChange: 0
+  isPositiveChange: 1
+  centerModifierValue: 0
 --- !u!1 &6835362930833070787
 GameObject:
   m_ObjectHideFlags: 0

@@ -14,4 +14,22 @@ public class DicesThrower_SC : MonoBehaviour
             dice.GetComponent<DiceManager_SC>().ThrowDice();
         }
     }
+    
+    [Button(ButtonSizes.Large)]
+    private void ChangeDicesCenter()
+    {
+        foreach (GameObject dice in dices)
+        {
+            dice.GetComponent<DiceManager_SC>().ChangeCenterOfMass();
+        }
+    }
+    
+    [Button(ButtonSizes.Large)]
+    private void ResetDicesCenter()
+    {
+        foreach (GameObject dice in dices)
+        {
+            dice.GetComponent<DiceManager_SC>().ResetCenterOfMass();
+        }
+    }
 }
