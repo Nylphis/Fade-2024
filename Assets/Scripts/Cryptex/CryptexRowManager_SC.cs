@@ -52,12 +52,7 @@ public class CryptexRowManager_SC : MonoBehaviour
     
     //retourne l'index de la face supérieur des cercles de cryptex
     [Button(ButtonSizes.Large)]
-    private void FindFaceResults()
-    {
-        Debug.Log("Cryptex row " + cryptexRow.cryptexRowID + " result is " + cryptexRow.cryptexSlots[CalculateFaceResult()]);
-    }
-    
-    private int CalculateFaceResult()
+    public int CalculateFaceResult()
     {
         int maxIndex = 0;
         for (int i = 0; i < cryptexRow.cryptexSlots.Count; i++)
@@ -67,7 +62,7 @@ public class CryptexRowManager_SC : MonoBehaviour
                 maxIndex = i;
             }
         }
-        
+        //Debug.Log("Cryptex row " + cryptexRow.cryptexRowID + " result is " + maxIndex);
         return maxIndex;
     }
     
