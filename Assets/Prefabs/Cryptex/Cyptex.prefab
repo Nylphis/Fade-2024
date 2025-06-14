@@ -66,6 +66,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &549431147932830160
 GameObject:
   m_ObjectHideFlags: 0
@@ -173,6 +174,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &1170001730441793707
 GameObject:
   m_ObjectHideFlags: 0
@@ -239,6 +241,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &1203560711969411957
 GameObject:
   m_ObjectHideFlags: 0
@@ -305,6 +308,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &1378566580740529085
 GameObject:
   m_ObjectHideFlags: 0
@@ -371,6 +375,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &1729581789345306157
 GameObject:
   m_ObjectHideFlags: 0
@@ -478,6 +483,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &1952220890783677056
 GameObject:
   m_ObjectHideFlags: 0
@@ -544,6 +550,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &2101078634974229226
 GameObject:
   m_ObjectHideFlags: 0
@@ -642,6 +649,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &3082202578757509638
 GameObject:
   m_ObjectHideFlags: 0
@@ -651,8 +659,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6887764230031440536}
+  - component: {fileID: 2167456990381293153}
   m_Layer: 0
-  m_Name: CryptexRaws_03
+  m_Name: CryptexRows_03
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -675,6 +684,36 @@ Transform:
   - {fileID: 8533707072005700557}
   m_Father: {fileID: 1363520934147063806}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2167456990381293153
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3082202578757509638}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18e13ed15b1e88a41aec81af32b96d00, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cryptexRow:
+    cryptexRowID: 
+    cryptexRowGO: {fileID: 0}
+    cryptexSlots: []
+    cryptexFace:
+    - faceID: 1
+      faceType: 0
+    - faceID: 2
+      faceType: 1
+    - faceID: 3
+      faceType: 2
+    - faceID: 4
+      faceType: 3
+    - faceID: 5
+      faceType: 4
+    - faceID: 6
+      faceType: 5
+  activeFaces: []
 --- !u!1 &3091444118020676825
 GameObject:
   m_ObjectHideFlags: 0
@@ -773,6 +812,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &3205445941721629493
 GameObject:
   m_ObjectHideFlags: 0
@@ -839,6 +879,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &3438422770837701490
 GameObject:
   m_ObjectHideFlags: 0
@@ -905,6 +946,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &3750269435277744398
 GameObject:
   m_ObjectHideFlags: 0
@@ -971,6 +1013,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &4536737929494268654
 GameObject:
   m_ObjectHideFlags: 0
@@ -980,8 +1023,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8922340721468476532}
+  - component: {fileID: 1222348029421008653}
   m_Layer: 0
-  m_Name: CryptexRaws_02
+  m_Name: CryptexRows_02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1004,6 +1048,36 @@ Transform:
   - {fileID: 4413356735589004275}
   m_Father: {fileID: 1363520934147063806}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1222348029421008653
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4536737929494268654}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18e13ed15b1e88a41aec81af32b96d00, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cryptexRow:
+    cryptexRowID: 
+    cryptexRowGO: {fileID: 0}
+    cryptexSlots: []
+    cryptexFace:
+    - faceID: 1
+      faceType: 0
+    - faceID: 2
+      faceType: 1
+    - faceID: 3
+      faceType: 2
+    - faceID: 4
+      faceType: 3
+    - faceID: 5
+      faceType: 4
+    - faceID: 6
+      faceType: 5
+  activeFaces: []
 --- !u!1 &4550979014958051913
 GameObject:
   m_ObjectHideFlags: 0
@@ -1070,6 +1144,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &4778666806292486358
 GameObject:
   m_ObjectHideFlags: 0
@@ -1136,6 +1211,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &4906073480340323447
 GameObject:
   m_ObjectHideFlags: 0
@@ -1202,6 +1278,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &5277990439732594186
 GameObject:
   m_ObjectHideFlags: 0
@@ -1268,6 +1345,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &5355865047591864889
 GameObject:
   m_ObjectHideFlags: 0
@@ -1334,6 +1412,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &5842498120731433978
 GameObject:
   m_ObjectHideFlags: 0
@@ -1384,8 +1463,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8435376822417775619}
+  - component: {fileID: 4331035190482970956}
   m_Layer: 0
-  m_Name: CryptexRaws_01
+  m_Name: CryptexRows_01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1399,7 +1479,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5927914137127198019}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.27944586, y: -0, z: -0, w: -0.9601615}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -1407,7 +1487,37 @@ Transform:
   - {fileID: 905860947914331864}
   - {fileID: 7529177271496041537}
   m_Father: {fileID: 1363520934147063806}
-  m_LocalEulerAnglesHint: {x: -327.546, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4331035190482970956
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5927914137127198019}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18e13ed15b1e88a41aec81af32b96d00, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cryptexRow:
+    cryptexRowID: 
+    cryptexRowGO: {fileID: 0}
+    cryptexSlots: []
+    cryptexFace:
+    - faceID: 1
+      faceType: 0
+    - faceID: 2
+      faceType: 1
+    - faceID: 3
+      faceType: 2
+    - faceID: 4
+      faceType: 3
+    - faceID: 5
+      faceType: 4
+    - faceID: 6
+      faceType: 5
+  activeFaces: []
 --- !u!1 &6005363840563128144
 GameObject:
   m_ObjectHideFlags: 0
@@ -1474,6 +1584,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &6099842417816233407
 GameObject:
   m_ObjectHideFlags: 0
@@ -1540,6 +1651,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &6195907605944030661
 GameObject:
   m_ObjectHideFlags: 0
@@ -1606,6 +1718,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &6289471994524020678
 GameObject:
   m_ObjectHideFlags: 0
@@ -1672,6 +1785,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &6494579175876753274
 GameObject:
   m_ObjectHideFlags: 0
@@ -1770,6 +1884,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &6844265984961034592
 GameObject:
   m_ObjectHideFlags: 0
@@ -1836,6 +1951,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &7030109443564750389
 GameObject:
   m_ObjectHideFlags: 0
@@ -1902,6 +2018,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &7072868022338069633
 GameObject:
   m_ObjectHideFlags: 0
@@ -1968,6 +2085,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &7134266657720204234
 GameObject:
   m_ObjectHideFlags: 0
@@ -2034,6 +2152,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &7277194496937579768
 GameObject:
   m_ObjectHideFlags: 0
@@ -2100,6 +2219,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &7944952332663751259
 GameObject:
   m_ObjectHideFlags: 0
@@ -2166,6 +2286,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &8651858004177092893
 GameObject:
   m_ObjectHideFlags: 0
@@ -2232,6 +2353,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1 &8899723181222381530
 GameObject:
   m_ObjectHideFlags: 0
@@ -2279,7 +2401,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9394dad945ae9264196412cb81c9d5b2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cryptexRaws: []
+  cryptexRows:
+  - cryptexRowID: 
+    cryptexRowGO: {fileID: 0}
+    cryptexSlots: []
+    cryptexFace:
+    - faceID: 1
+      faceType: 0
+    - faceID: 2
+      faceType: 1
+    - faceID: 3
+      faceType: 2
+    - faceID: 4
+      faceType: 3
+    - faceID: 5
+      faceType: 4
+    - faceID: 6
+      faceType: 5
   activeFaces: []
 --- !u!1 &8943286360584324680
 GameObject:
@@ -2347,6 +2485,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14ef5234fbac22f478b7440120c3558b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isActive: 0
 --- !u!1001 &248392660312004067
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2413,7 +2552,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 01f378b526d61df46ad4d557ce02d090, type: 3}
       propertyPath: m_Name
-      value: cryptexRaw
+      value: cryptexRow
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2491,7 +2630,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 01f378b526d61df46ad4d557ce02d090, type: 3}
       propertyPath: m_Name
-      value: cryptexRaw
+      value: cryptexRow
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2569,7 +2708,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 01f378b526d61df46ad4d557ce02d090, type: 3}
       propertyPath: m_Name
-      value: cryptexRaw
+      value: cryptexRow
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

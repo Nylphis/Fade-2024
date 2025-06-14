@@ -1,39 +1,40 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 using Sirenix.OdinInspector;
 using Sirenix.Utilities;
 
 public class CryptexManager_SC : MonoBehaviour
 {
-    public List<CryptexRaw_SC> cryptexRaws;
+    public List<CryptexRow_SC> cryptexRows;
     
     public List<GameObject> activeFaces;
     
 
     private void Awake()
     {
-        GetRawsAndSlots();
+        GetRowsAndSlots();
     }
 
     [Button(ButtonSizes.Large)]
     private void AddNewFace()
     {
-        //cryptexRaw.cryptexFace.Add(new CryptexRaw_SC.CryptexFace {faceID = cryptexRaw.cryptexFace.Count + 1, faceType = CryptexRaw_SC.CryptexFace.FaceType.Agility});
+        //cryptexRow.cryptexFace.Add(new CryptexRow_SC.CryptexFace {faceID = cryptexRow.cryptexFace.Count + 1, faceType = CryptexRow_SC.CryptexFace.FaceType.Agility});
     }
     
-    // crée un nouvel objet "CryptexRaw_SC" par gameObject "CryptexRaws" enfant du préfab "Cryptex"
-    // récupère ensuite les gameObject "slots" pour les ajouter à la liste "CryptexRaw_SC.cryptexSlots" du nouvel objet crée (/!\ dépend de la position des enfants de l'objet)
-    private void GetRawsAndSlots()
+    // crée un nouvel objet "CryptexRow_SC" par gameObject "CryptexRows" enfant du préfab "Cryptex"
+    // récupère ensuite les gameObject "slots" pour les ajouter à la liste "CryptexRow_SC.cryptexSlots" du nouvel objet crée (/!\ dépend de la position des enfants de l'objet)
+    private void GetRowsAndSlots()
     {
         for (int i = 0; i < gameObject.transform.childCount; i++)
         {
-            CryptexRaw_SC cryptexRaw = new CryptexRaw_SC{cryptexRawID = "Cryptex " + i, cryptexRawGO = gameObject.transform.GetChild(i).gameObject};
-            for (int j = 0; j < cryptexRaw.cryptexRawGO.transform.GetChild(0).childCount; j++)
+            CryptexRow_SC cryptexRow = new CryptexRow_SC{cryptexRowID = "Cryptex_" + i, cryptexRowGO = gameObject.transform.GetChild(i).gameObject};
+            for (int j = 0; j < cryptexRow.cryptexRowGO.transform.GetChild(0).childCount; j++)
             {
-                cryptexRaw.cryptexSlots.Add(cryptexRaw.cryptexRawGO.transform.GetChild(0).GetChild(j).gameObject);
+                cryptexRow.cryptexSlots.Add(cryptexRow.cryptexRowGO.transform.GetChild(0).GetChild(j).gameObject);
             }
-            cryptexRaws.Add(cryptexRaw);
+            cryptexRows.Add(cryptexRow);
         }
     }
     
@@ -41,18 +42,18 @@ public class CryptexManager_SC : MonoBehaviour
     [Button(ButtonSizes.Large)]
     private void FindFaceResults()
     {
-        foreach (CryptexRaw_SC cryptexRaw in cryptexRaws)
+        foreach (CryptexRow_SC cryptexRow in cryptexRows)
         {
-            Debug.Log("Cryptex raw " + cryptexRaw.cryptexRawID + " result is " + cryptexRaw.cryptexSlots[CalculateFaceResult(cryptexRaw)]);
+            Debug.Log("Cryptex row " + cryptexRow.cryptexRowID + " result is " + cryptexRow.cryptexSlots[CalculateFaceResult(cryptexRow)]);
         }
     }
     
-    private int CalculateFaceResult(CryptexRaw_SC cryptexRaw)
+    private int CalculateFaceResult(CryptexRow_SC cryptexRow)
     {
         int maxIndex = 0;
-        for (int i = 0; i < cryptexRaw.cryptexSlots.Count; i++)
+        for (int i = 0; i < cryptexRow.cryptexSlots.Count; i++)
         {
-            if (cryptexRaw.cryptexSlots[maxIndex].transform.position.y < cryptexRaw.cryptexSlots[i].transform.position.y)
+            if (cryptexRow.cryptexSlots[maxIndex].transform.position.y < cryptexRow.cryptexSlots[i].transform.position.y)
             {
                 maxIndex = i;
             }
@@ -61,7 +62,18 @@ public class CryptexManager_SC : MonoBehaviour
         return maxIndex;
     }
 
-    /*
+    [Button(ButtonSizes.Large)]
+    public void SetDefaultActiveFaces()
+    {
+        activeFaces.Clear();
+        List<GameObject> rowOrdered = cryptexRows[0].cryptexSlots.OrderByDescending(obj => obj.transform.position.y).Take(5).ToList();
+        activeFaces = rowOrdered.ToList();
+
+        foreach (GameObject slot in activeFaces)
+        {
+            slot.GetComponent<CryptexActiveFaceDetection_SC>().isActive = true;
+        }
+    }
     public void SlotMoved(GameObject slot, bool movedIn)
     {
         if (movedIn)
@@ -73,5 +85,4 @@ public class CryptexManager_SC : MonoBehaviour
             activeFaces.Remove(slot);
         }
     }
-    */
 }

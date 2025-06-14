@@ -5,16 +5,16 @@ using UnityEngine;
 
 
 [Serializable]
-public class CryptexRaw_SC
+public class CryptexRow_SC
 {
-    public string cryptexRawID;
-    public GameObject cryptexRawGO;
+    public string cryptexRowID;
+    public GameObject cryptexRowGO;
     public List<GameObject> cryptexSlots = new List<GameObject>();
     private const int baseFaceNumber = 6;
     [ListDrawerSettings(IsReadOnly = false, DraggableItems = false, ShowPaging = false, NumberOfItemsPerPage = 6, HideAddButton = true, HideRemoveButton = true)]
     public List<CryptexFace> cryptexFace = new List<CryptexFace>();
     
-    public CryptexRaw_SC()
+    public CryptexRow_SC()
     {
         CryptexFace.FaceType[] faceTypes = (CryptexFace.FaceType[])Enum.GetValues(typeof(CryptexFace.FaceType));
         
