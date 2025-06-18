@@ -24,27 +24,27 @@ public class Region_C
 
     public List<Biome_C.biomeType_enum> biomeList = new List<Biome_C.biomeType_enum> ();
 
-    public int maxBiomeCount;
+    public int maxLandmarkCount;
     public List<Climat_C> climatList = new List<Climat_C>();
 }
 
 [Serializable]
 public class Zone_C
 {
+    public Region_SC parentRegion;
     public int zoneID;
+    public Biome_SO biomeType;
     public Tile_SC origintile;
     public List<Tile_SC> tilesList = new List<Tile_SC>();
-    public Biome_C.biomeType_enum biomeType;
-    public Region_C parentRegion;
 }
 
 [Serializable]
 public class Tile_C
 {
     public int tileID;
-    public Region_C parentRegion;
-    public Zone_C parentZone;
-    public Terrain_C terrain;
+    public Region_SC parentRegion;
+    public int parentZoneID;
+    public Terrain_SO terrain;
     public Labels_C labels;
 }
 
@@ -73,7 +73,7 @@ public class Biome_C
     }
 
     public biomeType_enum biomeType;
-    public List<Terrain_C.terrainType_enum> terrain;
+    public List<Terrain_SO> terrain;
 }
 
 [Serializable]

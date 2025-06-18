@@ -21,6 +21,7 @@ public class Tile_SC : MonoBehaviour
         moveManager = GetComponentInParent<Deplacement_SC>();
         mapGeneration = moveManager.GetComponentInChildren<MapGeneration_SC>();
         mapGeneration.reloadTile.AddListener(Reload);
+        mapGeneration.colorTile.AddListener(ColorTerrain);
         GetAdjacent();
         SetAsNonSliced();
     }
@@ -44,7 +45,7 @@ public class Tile_SC : MonoBehaviour
 
     void GetAdjacent()
     {
-        Debug.Log("get adjacent");
+        //Debug.Log("get adjacent");
         //récupère les tuiles adjacentes et les ajoute dans la liste adjacentTiles
         Collider2D[] hit = Physics2D.OverlapCircleAll(transform.position, 0.8f);
 
@@ -60,15 +61,22 @@ public class Tile_SC : MonoBehaviour
     void SetAsNonSliced()
     {
         MapGeneration_SC mapGeneration = moveManager.GetComponentInChildren<MapGeneration_SC>();
-        mapGeneration.nonSlicedTiles.Add(this);
+        mapGeneration.nonSlicedTiles.Add(this);//penser à ajouter les conditions de placement pour éviter les bords de carte droit et les zones en longueur
     }
 
     #region Test
     void Reload()
     {
+        tileInfo.parentRegion = null;
+        tileInfo.parentZoneID = 0;
+        tileInfo.terrain = null;
         isSliced = false;
         mapGeneration.nonSlicedTiles.Add(this);
     }
 
+    void ColorTerrain()
+    {
+        GetComponentInChildren<SpriteRenderer>().color = tileInfo.terrain.terrainColor;
+    }
     #endregion
 }

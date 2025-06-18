@@ -206,7 +206,7 @@ public class Deplacement_SC : MonoBehaviour
         //calcul le cout de déplacement et la validité du deplacement, ajoute la tuile testé dans les liste valide ou invalide en fonction
         foreach (var tile in pathToValidate)
         {
-            pathCost += tile.tileInfo.terrain.crossingValue;
+            pathCost += tile.tileInfo.terrain.terrainInfo.crossingValue;
             if (pathCost > partySpeed)
             {
                 //tuile trop loin elle ajouté a la liste des invalides pour differentiation de highlight

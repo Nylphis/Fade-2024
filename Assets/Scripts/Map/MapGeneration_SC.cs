@@ -2,25 +2,28 @@ using UnityEngine;
 using System.Collections.Generic;
 using Sirenix.OdinInspector;
 using UnityEngine.Events;
-
-
+using Unity.VisualScripting;
 
 
 public class MapGeneration_SC : MonoBehaviour
 {
-    [HideInInspector]
-    public UnityEvent reloadTile = new UnityEvent();
+    [HideInInspector] public UnityEvent reloadTile = new UnityEvent();    
+    [HideInInspector] public UnityEvent colorTile = new UnityEvent();    
+    public List<Region_SC> regions = new List<Region_SC>();
+    public List<Biome_SO> biomesList = new List<Biome_SO>();
     
-    [ShowInInspector]
-    List<Zone_C> zoneList = new List<Zone_C>();
+
+    [ShowInInspector]List<Zone_C> zoneList = new List<Zone_C>();
     List<Zone_C> tempZoneList = new List<Zone_C>();
-    List<int> zoneIDs = new List<int>();
+    List<int> zoneIDs = new List<int>();    
+
+
 
     #region Lifetime
     private void Start()
     {
-        Slice();
-        colorZones();
+        SliceCycle();
+        BiomeCycle();
     }   
 
     #endregion
@@ -33,6 +36,13 @@ public class MapGeneration_SC : MonoBehaviour
     List<Tile_SC> originTiles = new List<Tile_SC>();
 
     List<Tile_SC> eligibleTiles = new List<Tile_SC>();
+
+    void SliceCycle() //life cycle d'une découpe de carte en zone et region
+    {
+        Slice(); 
+        colorZones();
+        AssignRegionToZone();
+    }  
 
     Tile_SC RandomOriginTile()
     {
@@ -53,6 +63,13 @@ public class MapGeneration_SC : MonoBehaviour
 
     void Slice()
     {
+        //clean des regions
+        foreach(Region_SC region in regions)
+        {
+            region.regionInfo.zones.Clear();
+        }
+
+
         int fail1= 0;
         int fail2 =0;
         int fail3 =0;       
@@ -127,9 +144,25 @@ public class MapGeneration_SC : MonoBehaviour
                 GetEligibleTiles(nextTile);
             }
 
+            //si la zone est top petite alors c'est de l'eau
+            if(workingZone.tilesList.Count < 10)
+            {
+                workingZone.biomeType = biomesList[0];
+                TerrainSelection(workingZone);
+            }
+
+            AssignZoneToTile(workingZone);
             zoneList.Add(workingZone);
         }
         Debug.Log("Nombre de zone: " + fail1);
+    }
+
+    void AssignZoneToTile(Zone_C zone)
+    {
+        foreach(Tile_SC tile in zone.tilesList)
+        {
+            tile.tileInfo.parentZoneID = zone.zoneID;
+        }
     }
 
     private (float[], float )TileChanceCalcs(Zone_C workingZone)
@@ -173,28 +206,152 @@ public class MapGeneration_SC : MonoBehaviour
     }
 
     public float valueExpo = 10;
+
+    void AssignRegionToZone()
+    {
+        //ranger les zones dans leurs regions associée
+        foreach(Zone_C zone in zoneList)
+        {
+            float posX = zone.origintile.transform.position.x;
+            float posY = zone.origintile.transform.position.y;
+
+            if(posX > regions[1].regionInfo.XminYminCorner.x)//se situe dans la region Est
+            {
+                zone.parentRegion = regions[1];
+                regions[1].regionInfo.zones.Add(zone);
+                foreach(Tile_SC tile in zone.tilesList)
+                {
+                    tile.tileInfo.parentRegion = regions[1];
+                }
+                continue;
+            }
+            
+            if(posX < regions[3].regionInfo.XmaxYmaxCorner.x)//se situe dans la region west
+            {
+                zone.parentRegion = regions[3];
+                regions[3].regionInfo.zones.Add(zone);
+                foreach (Tile_SC tile in zone.tilesList)
+                {
+                    tile.tileInfo.parentRegion = regions[3];
+                }
+                continue;
+            }
+
+            if (posY < regions[2].regionInfo.XmaxYmaxCorner.y)//se situe dans la region sud
+            {
+                zone.parentRegion = regions[2];
+                regions[2].regionInfo.zones.Add(zone);
+                foreach (Tile_SC tile in zone.tilesList)
+                {
+                    tile.tileInfo.parentRegion = regions[2];
+                }
+                continue;
+            }
+
+            //se situe dans la region nord
+            zone.parentRegion = regions[0];
+            regions[0].regionInfo.zones.Add(zone);
+            foreach (Tile_SC tile in zone.tilesList)
+            {
+                tile.tileInfo.parentRegion = regions[0];
+            }
+        }
+
+        zoneList.Clear();
+    }
+
+    #endregion
+
+    #region Biome&TerrainAssignation
+            
+    void BiomeCycle() //cycle de vie de l'assignation des biomes et des terrains dans la génération de map (appel les méthodes etc...)
+    {
+        //lance la selection de biome pour chacune des regions
+        foreach(Region_SC region in regions)
+        {
+            BiomeSelection(region);
+        }
+    }
+
+    void BiomeSelection(Region_SC region) //choisi un biome pour les zones d'une region donnée en paramètre
+    {
+        List<Zone_C> zones = new List<Zone_C>();
+        zones.AddRange(region.regionInfo.zones);
+        
+        for(int i = 0; i < zones.Count; i++)
+        {
+            //si la zone à déja une assignation on passe à la tuile suivante
+            if (zones[i].biomeType == biomesList[0]) { continue; }
+
+            //génère un biome aléatoire
+            Biome_SO randomBiome = biomesList[Random.Range(1, biomesList.Count)];
+
+            //assigne le biome généré à la zone
+            zones[i].biomeType = randomBiome;
+
+            //lance l'assignation de terrain aux tuiles
+            TerrainSelection(zones[i]);
+        }
+    }
+
+    void TerrainSelection(Zone_C zone)
+    {
+        foreach (Tile_SC tile in zone.tilesList)
+        {
+            //génère un terrain aléatoire
+            Terrain_SO randomTerrain = zone.biomeType.biome.terrain[Random.Range(0, zone.biomeType.biome.terrain.Count)];
+
+            //assigne le terrain généré à la tuile
+            tile.tileInfo.terrain = randomTerrain;            
+        }
+    }
     #endregion
 
     #region Test
     public float factorP = 0.4f;
+    
 
     void colorZones()
     {
-        foreach (var zone in zoneList)
-        {
-            if (zone.tilesList.Count < 10)
+        if(zoneList.Count > 0) {
+            foreach (var zone in zoneList)
             {
-                foreach(var tile in zone.tilesList)
+                if (zone.tilesList.Count < 10)
                 {
-                    tile.GetComponentInChildren<SpriteRenderer>().color = Color.blue;
+                    foreach (var tile in zone.tilesList)
+                    {
+                        tile.GetComponentInChildren<SpriteRenderer>().color = Color.blue;
+                    }
+                }
+                else
+                {
+                    Color randColor = UnityEngine.Random.ColorHSV(0, 1, 0.4f, 0.6f, 0.5f, 1, 1, 1);
+                    foreach (var tile in zone.tilesList)
+                    {
+                        tile.GetComponentInChildren<SpriteRenderer>().color = randColor;
+                    }
                 }
             }
-            else 
+            return;
+        }
+        foreach(var region in regions)
+        {
+            foreach (Zone_C zone in region.regionInfo.zones)
             {
-                Color randColor = UnityEngine.Random.ColorHSV(0, 1, 0.4f, 0.6f, 0.5f, 1, 1, 1);
-                foreach (var tile in zone.tilesList)
+                if (zone.tilesList.Count < 10)
                 {
-                    tile.GetComponentInChildren<SpriteRenderer>().color = randColor;
+                    foreach (var tile in zone.tilesList)
+                    {
+                        tile.GetComponentInChildren<SpriteRenderer>().color = Color.blue;
+                    }
+                }
+                else
+                {
+                    Color randColor = UnityEngine.Random.ColorHSV(0, 1, 0.4f, 0.6f, 0.5f, 1, 1, 1);
+                    foreach (var tile in zone.tilesList)
+                    {
+                        tile.GetComponentInChildren<SpriteRenderer>().color = randColor;
+                    }
                 }
             }
         }
@@ -205,20 +362,15 @@ public class MapGeneration_SC : MonoBehaviour
     private void SliceZonesButton()
     {
         reloadTile.Invoke();
-        Slice();
-        colorZones();
+        SliceCycle();
+        BiomeCycle();
     }
 
-    [VerticalGroup("Split/right")]
-    [Button(ButtonSizes.Large)]
-    private void ColorZonesButton()
-    {
-        colorZones();
-    }
 
-    
+    [Header("Test")]
     [ShowInInspector] int zoneMax = 50;
     [ShowInInspector] int maxIteration = 100;
+    [VerticalGroup("Split/right")]
     [Button(ButtonSizes.Large)]
     private void TryUnderMaxButton()
     {
@@ -253,8 +405,43 @@ public class MapGeneration_SC : MonoBehaviour
 
         Debug.Log("Chose a slicing at " + zoneList.Count + " zones");
         if (failSafe < maxIteration) { Debug.Log("Sliced succesfully after " + failSafe + " try"); }
+        AssignRegionToZone();
+        colorZones();
+        BiomeCycle();
+    }
+    
+    [HorizontalGroup("SplitC", 0.33f)]
+    [Button(ButtonSizes.Large)]
+    private void ColorZonesButton()
+    {
         colorZones();
     }
+
+    [HorizontalGroup("SplitC", 0.33f)]
+    [Button(ButtonSizes.Large)]
+    private void ColorBiomeButton()
+    {
+        foreach (Region_SC region in regions)
+        {
+            foreach (Zone_C zone in region.regionInfo.zones)
+            {
+                Color biomeColor = zone.biomeType.colorBiome;
+                foreach (var tile in zone.tilesList)
+                {
+                    tile.GetComponentInChildren<SpriteRenderer>().color = biomeColor;
+                }
+
+            }
+        }
+    }
+
+    [VerticalGroup("SplitC/right")]
+    [Button(ButtonSizes.Large)]
+    private void ColorTerrainTileButton()
+    {
+        colorTile.Invoke();
+    }
+
     #endregion
 
 }
