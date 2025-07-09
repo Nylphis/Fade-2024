@@ -24,8 +24,12 @@ public class Region_C
 
     public List<Biome_C.biomeType_enum> biomeList = new List<Biome_C.biomeType_enum> ();
 
-    public int maxLandmarkCount;
+    public int maxLandmarkCount = 5;
+    public int currentLandmarkCount = 0;
+    public List<Landmark_SO> historicLandmarkList = new List<Landmark_SO>();
+    public List<Landmark_SO> recuringLandmarkList = new List<Landmark_SO>();
     public List<Climat_C> climatList = new List<Climat_C>();
+    
 }
 
 [Serializable]
@@ -36,6 +40,7 @@ public class Zone_C
     public Biome_SO biomeType;
     public Tile_SC origintile;
     public List<Tile_SC> tilesList = new List<Tile_SC>();
+    public bool hasLandmark = false;
 }
 
 [Serializable]
@@ -44,7 +49,9 @@ public class Tile_C
     public int tileID;
     public Region_SC parentRegion;
     public int parentZoneID;
+    public bool isLandmark;
     public Terrain_SO terrain;
+    public Landmark_SO landmark;
     public Labels_C labels;
 }
 
@@ -53,7 +60,7 @@ public class Terrain_C
 {
     public enum terrainType_enum
     {
-        None = 0, Grove = 1, Hill = 2, Peak = 3, Dunes = 4, Field = 5
+        None = 0, Grove = 1, Hill = 2, Peak = 3, Dunes = 4, Field = 5, Historic_Landmark = 6, Recuring_Landmark = 7
     }
     public terrainType_enum terrainType;
     public float dangerValue;

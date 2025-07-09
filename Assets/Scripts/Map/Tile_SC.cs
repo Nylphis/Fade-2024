@@ -22,6 +22,10 @@ public class Tile_SC : MonoBehaviour
         mapGeneration = moveManager.GetComponentInChildren<MapGeneration_SC>();
         mapGeneration.reloadTile.AddListener(Reload);
         mapGeneration.colorTile.AddListener(ColorTerrain);
+                
+        moveManager.GetComponentInChildren<LandmarkGeneration_SC>().colorLandmarkTile.AddListener(ColorLandmark);
+        moveManager.GetComponentInChildren<LandmarkGeneration_SC>().reloadLandmarkTile.AddListener(ReloadLandmark);
+
         GetAdjacent();
         SetAsNonSliced();
     }
@@ -74,9 +78,21 @@ public class Tile_SC : MonoBehaviour
         mapGeneration.nonSlicedTiles.Add(this);
     }
 
+    void ReloadLandmark()
+    {
+        tileInfo.isLandmark = false;
+        tileInfo.landmark = null;
+    }
+
     void ColorTerrain()
     {
-        GetComponentInChildren<SpriteRenderer>().color = tileInfo.terrain.terrainColor;
+        GetComponentInChildren<SpriteRenderer>().color = tileInfo.isLandmark ? tileInfo.landmark.landmarkColor : tileInfo.terrain.terrainColor;
+    }
+
+    void ColorLandmark()
+    {       
+        if(!tileInfo.isLandmark) { return; }
+        GetComponentInChildren<SpriteRenderer>().color = tileInfo.landmark.landmarkColor;
     }
     #endregion
 }

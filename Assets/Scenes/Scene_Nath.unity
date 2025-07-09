@@ -205,7 +205,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -300,7 +302,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -395,7 +399,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -751,7 +757,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -1020,7 +1028,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -1376,7 +1386,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -1471,7 +1483,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -1653,7 +1667,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -1748,7 +1764,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -1843,7 +1861,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -2373,7 +2393,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -2555,7 +2577,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -2650,7 +2674,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -2832,7 +2858,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -3188,7 +3216,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -3457,7 +3487,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -3552,7 +3584,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -3908,7 +3942,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -4177,7 +4213,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -4794,7 +4832,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -4976,7 +5016,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -5071,7 +5113,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -5427,7 +5471,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -5696,7 +5742,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -5878,7 +5926,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -6060,7 +6110,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -6329,7 +6381,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -6388,7 +6442,20 @@ MonoBehaviour:
     XminYminCorner: {x: 6.36, y: -0.66}
     XmaxYmaxCorner: {x: 20.32, y: 5.71}
     biomeList: 
-    maxLandmarkCount: 0
+    maxLandmarkCount: 4
+    historicLandmarkList:
+    - {fileID: 11400000, guid: a493393de8ced004e833b214efd96536, type: 2}
+    recuringLandmarkList:
+    - {fileID: 11400000, guid: 699d2d4087e6fc04c844839d5a9e458c, type: 2}
+    - {fileID: 11400000, guid: 699d2d4087e6fc04c844839d5a9e458c, type: 2}
+    - {fileID: 11400000, guid: e17c63631627d8043b79532560a4d91d, type: 2}
+    - {fileID: 11400000, guid: e17c63631627d8043b79532560a4d91d, type: 2}
+    - {fileID: 11400000, guid: c63ab3e69a9855c4db2ad30d530d2606, type: 2}
+    - {fileID: 11400000, guid: c63ab3e69a9855c4db2ad30d530d2606, type: 2}
+    - {fileID: 11400000, guid: f46c0740fc8573e4a8b02c47ff773479, type: 2}
+    - {fileID: 11400000, guid: f46c0740fc8573e4a8b02c47ff773479, type: 2}
+    - {fileID: 11400000, guid: e9c20af3d7b4824409747ffc49693b18, type: 2}
+    - {fileID: 11400000, guid: e9c20af3d7b4824409747ffc49693b18, type: 2}
     climatList: []
 --- !u!1 &210751892
 GameObject:
@@ -6476,7 +6543,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -6658,7 +6727,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -6753,7 +6824,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -6848,7 +6921,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -7030,7 +7105,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -7125,7 +7202,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -7220,7 +7299,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -7402,7 +7483,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -7497,7 +7580,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -7679,7 +7764,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -7774,7 +7861,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -7869,7 +7958,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -8051,7 +8142,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -8146,7 +8239,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -8241,7 +8336,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -8597,7 +8694,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -9127,7 +9226,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -9483,7 +9584,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -9665,7 +9768,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -9934,7 +10039,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -10462,7 +10569,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -10644,7 +10753,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -10739,7 +10850,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -10834,7 +10947,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -10929,7 +11044,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -11024,7 +11141,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -11380,7 +11499,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -11562,7 +11683,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -11831,7 +11954,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -11926,7 +12051,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -12195,7 +12322,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -12377,7 +12506,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -12757,7 +12888,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -12939,7 +13072,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -13208,7 +13343,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -13303,7 +13440,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -13572,7 +13711,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -13667,7 +13808,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -13762,7 +13905,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -13857,7 +14002,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -13952,7 +14099,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -14308,7 +14457,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -14403,7 +14554,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -14498,7 +14651,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -14593,7 +14748,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -14775,7 +14932,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -14870,7 +15029,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -14965,7 +15126,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -15060,7 +15223,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -15155,7 +15320,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -15337,7 +15504,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -15693,7 +15862,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -15788,7 +15959,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -15883,7 +16056,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -16463,7 +16638,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -16645,7 +16822,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -16740,7 +16919,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -17096,7 +17277,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -17191,7 +17374,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -17460,7 +17645,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -17555,7 +17742,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -17650,7 +17839,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -17745,7 +17936,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -18014,7 +18207,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -18109,7 +18304,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -18204,7 +18401,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -18386,7 +18585,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -19003,7 +19204,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -19185,7 +19388,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -19280,7 +19485,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -19375,7 +19582,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -19557,7 +19766,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -19739,7 +19950,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -19921,7 +20134,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -20103,7 +20318,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -20372,7 +20589,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -20554,7 +20773,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -20649,7 +20870,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -20744,7 +20967,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -20926,7 +21151,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -21108,7 +21335,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -21203,7 +21432,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -21733,7 +21964,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -21915,7 +22148,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -22097,7 +22332,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -22192,7 +22429,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -22287,7 +22526,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -22556,7 +22797,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -22651,7 +22894,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -22746,7 +22991,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -22841,7 +23088,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -23057,7 +23306,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -23413,7 +23664,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -23682,7 +23935,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -23864,7 +24119,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -23959,7 +24216,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -24054,7 +24313,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -24149,7 +24410,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -24244,7 +24507,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -24513,7 +24778,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -24695,7 +24962,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -24877,7 +25146,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -24972,7 +25243,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -25067,7 +25340,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -25249,7 +25524,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -25344,7 +25621,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -25613,7 +25892,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -26230,7 +26511,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -26586,7 +26869,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -26768,7 +27053,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -26863,7 +27150,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -26958,7 +27247,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -27175,7 +27466,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -27270,7 +27563,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -27713,7 +28008,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -27982,7 +28279,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -28251,7 +28550,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -28346,7 +28647,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -28528,7 +28831,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -28710,7 +29015,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -28979,7 +29286,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -29074,7 +29383,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -29169,7 +29480,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -29438,7 +29751,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -29707,7 +30022,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -29802,7 +30119,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -30035,7 +30354,21 @@ MonoBehaviour:
     XminYminCorner: {x: 6.23, y: 5.8}
     XmaxYmaxCorner: {x: 20.3, y: 12.71}
     biomeList: 
-    maxLandmarkCount: 0
+    maxLandmarkCount: 6
+    historicLandmarkList:
+    - {fileID: 11400000, guid: c4ec366070fb6d6468b0f1bb08460729, type: 2}
+    - {fileID: 11400000, guid: 6ef9886344a86734fb9a8e9ee46c1a04, type: 2}
+    recuringLandmarkList:
+    - {fileID: 11400000, guid: 699d2d4087e6fc04c844839d5a9e458c, type: 2}
+    - {fileID: 11400000, guid: 699d2d4087e6fc04c844839d5a9e458c, type: 2}
+    - {fileID: 11400000, guid: e17c63631627d8043b79532560a4d91d, type: 2}
+    - {fileID: 11400000, guid: e17c63631627d8043b79532560a4d91d, type: 2}
+    - {fileID: 11400000, guid: c63ab3e69a9855c4db2ad30d530d2606, type: 2}
+    - {fileID: 11400000, guid: c63ab3e69a9855c4db2ad30d530d2606, type: 2}
+    - {fileID: 11400000, guid: f46c0740fc8573e4a8b02c47ff773479, type: 2}
+    - {fileID: 11400000, guid: f46c0740fc8573e4a8b02c47ff773479, type: 2}
+    - {fileID: 11400000, guid: e9c20af3d7b4824409747ffc49693b18, type: 2}
+    - {fileID: 11400000, guid: e9c20af3d7b4824409747ffc49693b18, type: 2}
     climatList: []
 --- !u!1 &871067804
 GameObject:
@@ -30471,7 +30804,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -30827,7 +31162,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -31009,7 +31346,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -31278,7 +31617,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -31373,7 +31714,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -31468,7 +31811,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -31650,7 +31995,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -31832,7 +32179,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -32014,7 +32363,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -32109,7 +32460,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -32204,7 +32557,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -32299,7 +32654,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -32394,7 +32751,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -32489,7 +32848,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -32671,7 +33032,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -32766,7 +33129,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -33035,7 +33400,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -33130,7 +33497,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -33312,7 +33681,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -33407,7 +33778,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -33502,7 +33875,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -33684,7 +34059,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -33866,7 +34243,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -33961,7 +34340,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -34056,7 +34437,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -34325,7 +34708,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -34420,7 +34805,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -34602,7 +34989,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -34697,7 +35086,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -34792,7 +35183,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -34887,7 +35280,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -35069,7 +35464,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -35251,7 +35648,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -35346,7 +35745,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -35441,7 +35842,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -35884,7 +36287,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -35979,7 +36384,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -36074,7 +36481,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -36169,7 +36578,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -36351,7 +36762,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -36707,7 +37120,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -36976,7 +37391,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -37071,7 +37488,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -37253,7 +37672,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -37435,7 +37856,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -37704,7 +38127,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -37973,7 +38398,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -38242,7 +38669,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -38511,7 +38940,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -38693,7 +39124,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -38788,7 +39221,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -39144,7 +39579,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -39500,7 +39937,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -39595,7 +40034,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -39690,7 +40131,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -39785,7 +40228,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -39880,7 +40325,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -40062,7 +40509,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -40244,7 +40693,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -40426,7 +40877,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -40521,7 +40974,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -40790,7 +41245,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -40885,7 +41342,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -41067,7 +41526,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -41336,7 +41797,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -41779,7 +42242,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -41874,7 +42339,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -41969,7 +42436,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -42064,7 +42533,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -42159,7 +42630,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -42341,7 +42814,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -42610,7 +43085,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -42966,7 +43443,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -43061,7 +43540,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -43156,7 +43637,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -43338,7 +43821,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -43433,7 +43918,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -43528,7 +44015,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -44145,7 +44634,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -44240,7 +44731,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -44335,7 +44828,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -44517,7 +45012,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -44612,7 +45109,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -44707,7 +45206,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -44889,7 +45390,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -44984,7 +45487,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -45526,7 +46031,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -45795,7 +46302,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -45890,7 +46399,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -45985,7 +46496,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -46080,7 +46593,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -46175,7 +46690,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -46357,7 +46874,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -46452,7 +46971,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -46634,7 +47155,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -46816,7 +47339,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -47085,7 +47610,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -47510,7 +48037,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -47605,7 +48134,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -47700,7 +48231,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -47795,7 +48328,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -47890,7 +48425,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -48159,7 +48696,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -48341,7 +48880,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -48436,7 +48977,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -48531,7 +49074,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -48626,7 +49171,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -49156,7 +49703,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -49338,7 +49887,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -49520,7 +50071,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -49702,7 +50255,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -49797,7 +50352,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -49892,7 +50449,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -50248,7 +50807,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -50343,7 +50904,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -50612,7 +51175,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -50707,7 +51272,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -50802,7 +51369,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -51071,7 +51640,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -51253,7 +51824,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -51348,7 +51921,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -51443,7 +52018,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -51712,7 +52289,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -51894,7 +52473,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -51989,7 +52570,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -52171,7 +52754,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -52266,7 +52851,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -52448,7 +53035,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -52630,7 +53219,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -52899,7 +53490,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -53081,7 +53674,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -53176,7 +53771,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -53271,7 +53868,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -53453,7 +54052,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -53635,7 +54236,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -53730,7 +54333,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -53825,7 +54430,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -53920,7 +54527,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -54066,7 +54675,21 @@ MonoBehaviour:
     XminYminCorner: {x: -0.69, y: -0.51}
     XmaxYmaxCorner: {x: 6.16, y: 12.7}
     biomeList: 
-    maxLandmarkCount: 0
+    maxLandmarkCount: 5
+    historicLandmarkList:
+    - {fileID: 11400000, guid: 6bcd793a82ef5dc48b0487a923db0174, type: 2}
+    - {fileID: 11400000, guid: 7bd5ff6004226814999fc541b3e31bf5, type: 2}
+    recuringLandmarkList:
+    - {fileID: 11400000, guid: 699d2d4087e6fc04c844839d5a9e458c, type: 2}
+    - {fileID: 11400000, guid: 699d2d4087e6fc04c844839d5a9e458c, type: 2}
+    - {fileID: 11400000, guid: e17c63631627d8043b79532560a4d91d, type: 2}
+    - {fileID: 11400000, guid: e17c63631627d8043b79532560a4d91d, type: 2}
+    - {fileID: 11400000, guid: c63ab3e69a9855c4db2ad30d530d2606, type: 2}
+    - {fileID: 11400000, guid: c63ab3e69a9855c4db2ad30d530d2606, type: 2}
+    - {fileID: 11400000, guid: f46c0740fc8573e4a8b02c47ff773479, type: 2}
+    - {fileID: 11400000, guid: f46c0740fc8573e4a8b02c47ff773479, type: 2}
+    - {fileID: 11400000, guid: e9c20af3d7b4824409747ffc49693b18, type: 2}
+    - {fileID: 11400000, guid: e9c20af3d7b4824409747ffc49693b18, type: 2}
     climatList: []
 --- !u!1 &1540793936
 GameObject:
@@ -54154,7 +54777,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -54249,7 +54874,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -54518,7 +55145,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -54700,7 +55329,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -54882,7 +55513,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -54977,7 +55610,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -55072,7 +55707,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -55341,7 +55978,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -55436,7 +56075,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -55531,7 +56172,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -55713,7 +56356,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -55982,7 +56627,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -56077,7 +56724,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -56172,7 +56821,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -56789,7 +57440,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -56884,7 +57537,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -56979,7 +57634,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -56998,6 +57655,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1627860914}
   - component: {fileID: 1627860915}
+  - component: {fileID: 1627860916}
   m_Layer: 0
   m_Name: MapGeneration
   m_TagString: Untagged
@@ -57045,7 +57703,6 @@ MonoBehaviour:
   - {fileID: 1538947487}
   biomesList:
   - {fileID: 11400000, guid: 11ddb2e6930cec340b401d7daa221e08, type: 2}
-  - {fileID: 11400000, guid: 520f8ca12893ebd4fbdce5521c55d74a, type: 2}
   - {fileID: 11400000, guid: 167d24ba4dc37f042a9247ece49608fe, type: 2}
   - {fileID: 11400000, guid: 5e0c9743d795f794e972081b70e3dd02, type: 2}
   - {fileID: 11400000, guid: a2d3958fed4a2414b9eefb7084f18c4d, type: 2}
@@ -57053,6 +57710,25 @@ MonoBehaviour:
   nonSlicedTiles: []
   valueExpo: 10
   factorP: 0.4
+--- !u!114 &1627860916
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1627860913}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2937fa6ca39b717459758f49269e62aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  colorLandmarkTile:
+    m_PersistentCalls:
+      m_Calls: []
+  reloadLandmarkTile:
+    m_PersistentCalls:
+      m_Calls: []
+  historicLandmarks: []
 --- !u!1 &1628388928
 GameObject:
   m_ObjectHideFlags: 0
@@ -57139,7 +57815,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -57321,7 +57999,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -57416,7 +58096,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -57511,7 +58193,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -57867,7 +58551,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -58049,7 +58735,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -58231,7 +58919,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -58500,7 +59190,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -58682,7 +59374,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -58777,7 +59471,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -58959,7 +59655,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -59054,7 +59752,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -59149,7 +59849,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -59244,7 +59946,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -59426,7 +60130,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -59521,7 +60227,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -59877,7 +60585,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -60233,7 +60943,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -60328,7 +61040,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -60510,7 +61224,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -60605,7 +61321,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -60700,7 +61418,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -60759,7 +61479,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -61325,7 +62047,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -61507,7 +62231,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -61602,7 +62328,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -61697,7 +62425,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -61966,7 +62696,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -62061,7 +62793,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -62156,7 +62890,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -62251,7 +62987,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -62607,7 +63345,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -62876,7 +63616,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -62971,7 +63713,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -63327,7 +64071,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -63509,7 +64255,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -63691,7 +64439,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -63786,7 +64536,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -64055,7 +64807,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -64237,7 +64991,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -64332,7 +65088,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -64601,7 +65359,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -64696,7 +65456,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -64878,7 +65640,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -64973,7 +65737,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -65155,7 +65921,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -65250,7 +66018,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -65432,7 +66202,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -65614,7 +66386,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -66057,7 +66831,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -66587,7 +67363,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -66769,7 +67547,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -66951,7 +67731,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -67046,7 +67828,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -67574,7 +68358,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -67669,7 +68455,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -68025,7 +68813,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -68120,7 +68910,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -68215,7 +69007,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -68484,7 +69278,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -68838,7 +69634,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -68933,7 +69731,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -69115,7 +69915,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -69558,7 +70360,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -69653,7 +70457,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -69748,7 +70554,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -69843,7 +70651,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -70199,7 +71009,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -70294,7 +71106,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -70737,7 +71551,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -70832,7 +71648,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -70927,7 +71745,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -71022,7 +71842,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -71117,7 +71939,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -71386,7 +72210,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -71481,7 +72307,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -71837,7 +72665,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -72019,7 +72849,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -72114,7 +72946,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -72173,7 +73007,21 @@ MonoBehaviour:
     XminYminCorner: {x: 20.3, y: -0.78}
     XmaxYmaxCorner: {x: 26.2, y: 12.73}
     biomeList: 
-    maxLandmarkCount: 0
+    maxLandmarkCount: 5
+    historicLandmarkList:
+    - {fileID: 11400000, guid: a2ce2e5a96479994cb84815983b48dca, type: 2}
+    - {fileID: 11400000, guid: b834d044c1c4be04d947ee87e382685a, type: 2}
+    recuringLandmarkList:
+    - {fileID: 11400000, guid: 699d2d4087e6fc04c844839d5a9e458c, type: 2}
+    - {fileID: 11400000, guid: 699d2d4087e6fc04c844839d5a9e458c, type: 2}
+    - {fileID: 11400000, guid: e17c63631627d8043b79532560a4d91d, type: 2}
+    - {fileID: 11400000, guid: e17c63631627d8043b79532560a4d91d, type: 2}
+    - {fileID: 11400000, guid: c63ab3e69a9855c4db2ad30d530d2606, type: 2}
+    - {fileID: 11400000, guid: c63ab3e69a9855c4db2ad30d530d2606, type: 2}
+    - {fileID: 11400000, guid: f46c0740fc8573e4a8b02c47ff773479, type: 2}
+    - {fileID: 11400000, guid: f46c0740fc8573e4a8b02c47ff773479, type: 2}
+    - {fileID: 11400000, guid: e9c20af3d7b4824409747ffc49693b18, type: 2}
+    - {fileID: 11400000, guid: e9c20af3d7b4824409747ffc49693b18, type: 2}
     climatList: []
 --- !u!1 &2021613528
 GameObject:
@@ -72348,7 +73196,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -72617,7 +73467,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -72712,7 +73564,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -72981,7 +73835,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -73076,7 +73932,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -73258,7 +74116,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -73701,7 +74561,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -73796,7 +74658,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -73891,7 +74755,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -73986,7 +74852,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -74168,7 +75036,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -74263,7 +75133,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -74445,7 +75317,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -74540,7 +75414,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -74635,7 +75511,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -74730,7 +75608,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -74825,7 +75705,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -75007,7 +75889,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -75189,7 +76073,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -75545,7 +76431,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -75640,7 +76528,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -75735,7 +76625,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -75830,7 +76722,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -76012,7 +76906,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -76107,7 +77003,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -76202,7 +77100,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -76297,7 +77197,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -76653,7 +77555,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
@@ -76835,7 +77739,9 @@ MonoBehaviour:
     tileID: 1
     parentRegion: {fileID: 0}
     parentZoneID: 0
+    isLandmark: 0
     terrain: {fileID: 0}
+    landmark: {fileID: 0}
     labels:
       regionType: 0
       biomeType: 0
