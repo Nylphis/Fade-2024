@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e5b4d60b2d26da4c94b0e12b481a27c, type: 3}
+  m_Name: Hills_RecuringLandmark
+  m_EditorClassIdentifier: 
+  terrainInfo:
+    terrainType: 7
+    dangerValue: 2
+    crossingValue: 1
+  landmarkColor: {r: 0.745283, g: 0.20038268, b: 0.5963689, a: 1}
+  biomeTypeRequirement: {fileID: 11400000, guid: 5e0c9743d795f794e972081b70e3dd02, type: 2}

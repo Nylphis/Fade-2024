@@ -22,7 +22,7 @@ public class MapGeneration_SC : MonoBehaviour
     #region Lifetime
     private void Start()
     {
-        SliceCycle();
+        SliceCycle();        
         BiomeCycle();
     }   
 
@@ -294,7 +294,7 @@ public class MapGeneration_SC : MonoBehaviour
         }
     }
 
-    void TerrainSelection(Zone_C zone)
+    public void TerrainSelection(Zone_C zone)
     {
         foreach (Tile_SC tile in zone.tilesList)
         {
@@ -311,7 +311,7 @@ public class MapGeneration_SC : MonoBehaviour
     public float factorP = 0.4f;
     
 
-    void colorZones()
+    void colorZones()//colore les zones pour les différencier les unes des autres
     {
         if(zoneList.Count > 0) {
             foreach (var zone in zoneList)
@@ -368,7 +368,7 @@ public class MapGeneration_SC : MonoBehaviour
 
 
     [Header("Test")]
-    [ShowInInspector] int zoneMax = 50;
+    [ShowInInspector] int zoneMax = 35;
     [ShowInInspector] int maxIteration = 100;
     [VerticalGroup("Split/right")]
     [Button(ButtonSizes.Large)]
@@ -405,8 +405,8 @@ public class MapGeneration_SC : MonoBehaviour
 
         Debug.Log("Chose a slicing at " + zoneList.Count + " zones");
         if (failSafe < maxIteration) { Debug.Log("Sliced succesfully after " + failSafe + " try"); }
-        AssignRegionToZone();
         colorZones();
+        AssignRegionToZone();
         BiomeCycle();
     }
     
