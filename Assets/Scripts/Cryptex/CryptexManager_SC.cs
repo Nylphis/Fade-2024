@@ -37,5 +37,4 @@ public class CryptexManager_SC : MonoBehaviour
             cryptexWinningFaces.Add(tempRow.cryptexRow.cryptexRowID, tempRow.CalculateFaceResult());
         }
     }
-
 }
