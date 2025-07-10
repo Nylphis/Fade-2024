@@ -1234,17 +1234,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 938676760960729336, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.95105654
+    - target: {fileID: 1074877798180950447, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
+      propertyPath: cryptexRow.cryptexFace.Array.data[0].faceID
+      value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 938676760960729336, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0.309017
+    - target: {fileID: 1074877798180950447, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
+      propertyPath: cryptexRow.cryptexFace.Array.data[1].faceID
+      value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 938676760960729336, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 36
+    - target: {fileID: 1074877798180950447, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
+      propertyPath: cryptexRow.cryptexFace.Array.data[2].faceID
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1074877798180950447, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
+      propertyPath: cryptexRow.cryptexFace.Array.data[3].faceID
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1074877798180950447, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
+      propertyPath: cryptexRow.cryptexFace.Array.data[4].faceID
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1074877798180950447, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
+      propertyPath: cryptexRow.cryptexFace.Array.data[5].faceID
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 1363520934147063806, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1286,197 +1298,61 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 1687662098440794177, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: -0.809017
+    - target: {fileID: 4331035190482970956, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
+      propertyPath: cryptexRow.cryptexFace.Array.size
+      value: 6
       objectReference: {fileID: 0}
-    - target: {fileID: 1687662098440794177, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0.58778524
-      objectReference: {fileID: 0}
-    - target: {fileID: 1687662098440794177, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1687662098440794177, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1687662098440794177, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 288
-      objectReference: {fileID: 0}
-    - target: {fileID: 3704459460999123931, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: -0.5877851
-      objectReference: {fileID: 0}
-    - target: {fileID: 3704459460999123931, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0.8090171
-      objectReference: {fileID: 0}
-    - target: {fileID: 3704459460999123931, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3704459460999123931, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3704459460999123931, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 252
-      objectReference: {fileID: 0}
-    - target: {fileID: 3756959912900607967, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: -0.95105654
-      objectReference: {fileID: 0}
-    - target: {fileID: 3756959912900607967, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0.30901706
-      objectReference: {fileID: 0}
-    - target: {fileID: 3756959912900607967, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3756959912900607967, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3756959912900607967, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 324
-      objectReference: {fileID: 0}
-    - target: {fileID: 4407547471776135845, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.w
+    - target: {fileID: 4331035190482970956, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
+      propertyPath: cryptexRow.cryptexFace.Array.data[0].faceID
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4407547471776135845, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.x
+    - target: {fileID: 4331035190482970956, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
+      propertyPath: cryptexRow.cryptexFace.Array.data[1].faceID
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 4407547471776135845, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 180
+    - target: {fileID: 4331035190482970956, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
+      propertyPath: cryptexRow.cryptexFace.Array.data[2].faceID
+      value: 2
       objectReference: {fileID: 0}
-    - target: {fileID: 5260567471576770070, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.5877853
+    - target: {fileID: 4331035190482970956, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
+      propertyPath: cryptexRow.cryptexFace.Array.data[3].faceID
+      value: 3
       objectReference: {fileID: 0}
-    - target: {fileID: 5260567471576770070, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0.80901694
+    - target: {fileID: 4331035190482970956, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
+      propertyPath: cryptexRow.cryptexFace.Array.data[4].faceID
+      value: 4
       objectReference: {fileID: 0}
-    - target: {fileID: 5260567471576770070, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.y
+    - target: {fileID: 4331035190482970956, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
+      propertyPath: cryptexRow.cryptexFace.Array.data[5].faceID
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6365190709194093236, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
+      propertyPath: cryptexRow.cryptexFace.Array.data[0].faceID
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 5260567471576770070, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5260567471576770070, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 108
-      objectReference: {fileID: 0}
-    - target: {fileID: 5842940914727679323, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: -0.30901685
-      objectReference: {fileID: 0}
-    - target: {fileID: 5842940914727679323, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0.95105654
-      objectReference: {fileID: 0}
-    - target: {fileID: 5842940914727679323, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5842940914727679323, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5842940914727679323, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 216
-      objectReference: {fileID: 0}
-    - target: {fileID: 6887764230031440536, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 14
-      objectReference: {fileID: 0}
-    - target: {fileID: 6887764230031440536, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.w
+    - target: {fileID: 6365190709194093236, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
+      propertyPath: cryptexRow.cryptexFace.Array.data[1].faceID
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 6887764230031440536, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
+    - target: {fileID: 6365190709194093236, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
+      propertyPath: cryptexRow.cryptexFace.Array.data[2].faceID
+      value: 2
       objectReference: {fileID: 0}
-    - target: {fileID: 6887764230031440536, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
+    - target: {fileID: 6365190709194093236, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
+      propertyPath: cryptexRow.cryptexFace.Array.data[3].faceID
+      value: 3
       objectReference: {fileID: 0}
-    - target: {fileID: 8347998108329492431, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.777146
+    - target: {fileID: 6365190709194093236, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
+      propertyPath: cryptexRow.cryptexFace.Array.data[4].faceID
+      value: 4
       objectReference: {fileID: 0}
-    - target: {fileID: 8347998108329492431, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0.62932044
-      objectReference: {fileID: 0}
-    - target: {fileID: 8347998108329492431, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 78
-      objectReference: {fileID: 0}
-    - target: {fileID: 8435376822417775619, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8435376822417775619, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8435376822417775619, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8435376822417775619, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
+    - target: {fileID: 6365190709194093236, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
+      propertyPath: cryptexRow.cryptexFace.Array.data[5].faceID
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8899723181222381530, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
       propertyPath: m_Name
       value: Cyptex
-      objectReference: {fileID: 0}
-    - target: {fileID: 8922340721468476532, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8922340721468476532, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8922340721468476532, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9051810978826770899, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.309017
-      objectReference: {fileID: 0}
-    - target: {fileID: 9051810978826770899, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0.95105654
-      objectReference: {fileID: 0}
-    - target: {fileID: 9051810978826770899, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9051810978826770899, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9051810978826770899, guid: ce115e1cbb386194db00f0438bd8af92, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 144
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
