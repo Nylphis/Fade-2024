@@ -7,12 +7,18 @@ using Unity.VisualScripting;
 public class Tile_SC : MonoBehaviour
 {
     public Tile_C tileInfo;
+    [Space]
     [SerializeField] public List<Tile_SC> adjacentTiles = new List<Tile_SC>();
+    [Header("Managers")]
     public Deplacement_SC moveManager;
     public MapGeneration_SC mapGeneration;
+    public SpriteRenderer mainSprite;
+    public SpriteRenderer highlightedSprite;
+    public bool isSliced = false;    
     bool over = false;
 
-    public bool isSliced = false;    
+
+    
 
     #region Lifetime
 

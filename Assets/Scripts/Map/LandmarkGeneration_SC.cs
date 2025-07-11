@@ -192,7 +192,6 @@ public class LandmarkGeneration_SC : MonoBehaviour
 
     Tile_SC GetRandomTile(Zone_C zone)//la tuile ne doit pas être frontalière
     {
-        Debug.Log("Selected zone is " + zone.zoneID);
 
         Tile_SC selectedTile = null;
 
@@ -221,7 +220,7 @@ public class LandmarkGeneration_SC : MonoBehaviour
             selectedTile = zone.tilesList[Random.Range(0, zone.tilesList.Count)];
         }
 
-        Debug.Log("Tile selected is " + selectedTile.name);
+        Debug.Log("Selected zone is " + zone.zoneID + ". Tile selected is " + selectedTile.name);
         return selectedTile;
     }
 
@@ -229,7 +228,7 @@ public class LandmarkGeneration_SC : MonoBehaviour
     #region Test
     [HorizontalGroup("Split", 0.5f)]
     [Button(ButtonSizes.Large)]
-    private void PlantLandmarksButton()
+    private void PlantLandmarks()
     {        
         ClearZone(mapGeneration.regions[0]);
         ClearZone(mapGeneration.regions[1]);

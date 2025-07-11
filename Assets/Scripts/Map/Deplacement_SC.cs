@@ -1,7 +1,8 @@
-using UnityEngine;
-using System.Collections.Generic;
-using System.Collections;
 using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.IO;
+using UnityEngine;
 
 
 public class Deplacement_SC : MonoBehaviour
@@ -10,30 +11,28 @@ public class Deplacement_SC : MonoBehaviour
     public float partySpeed;
     public float pathCost;
     public Tile_SC currentTile;
-    public List<Tile_SC> validPath = new List<Tile_SC>();
-    public List<Tile_SC> invalidPath = new List<Tile_SC>();
 
-    public List<Tile_SC> pathToFollow = new List<Tile_SC>();
-    
-    public List<Tile_SC> foundPath = new List<Tile_SC>();       
-
+    [HideInInspector] public List<Tile_SC> validPath = new List<Tile_SC>();
+    [HideInInspector] public List<Tile_SC> invalidPath = new List<Tile_SC>();
+    [HideInInspector] public List<Tile_SC> pathToFollow = new List<Tile_SC>();
+    [HideInInspector] public List<Tile_SC> foundPath = new List<Tile_SC>();
+    [HideInInspector] public List<Tile_SC> finalPath= new List<Tile_SC>();
+    [HideInInspector] public List<Tile_SC> storedPaths= new List<Tile_SC>();
+    [HideInInspector] public List<Tile_SC> waypointsList= new List<Tile_SC>();
     List<Tile_SC> overedPath = new List<Tile_SC>();
-
-    public List<Tile_SC> finalPath= new List<Tile_SC>();
-    public List<Tile_SC> storedPaths= new List<Tile_SC>();
-    public List<Tile_SC> waypointsList= new List<Tile_SC>();
+    
+    [Space]
     public bool moving = false;
-    Tile_SC initialStart;
-
     public GameObject partyObject;
+
+    Tile_SC initialStart;
 
     [Header("Test")]
     public Tile_SC start;
     public Tile_SC end;
     public Color colorInvalid;
     public Color colorValid;
-    public Color colorDepart;
-    public Color colorDefaut;
+    public Color colorDepart;    
     public float tileTraversalSpeed = 5f;
 
     private void Update()
@@ -80,7 +79,7 @@ public class Deplacement_SC : MonoBehaviour
         moving = false;
         currentTile = pathToFollow[pathToFollow.Count - 1];
         Debug.Log("Déplacement terminé");
-        initialStart.gameObject.GetComponentInChildren<SpriteRenderer>().color = colorDefaut;
+        initialStart.highlightedSprite.gameObject.SetActive(false);
         waypointsList.Clear();
         PathClear(finalPath);
         BuildStoredPath();
@@ -218,20 +217,24 @@ public class Deplacement_SC : MonoBehaviour
                 validPath.Add(tile);
             }
         }
-        PathHighlight(finalPath);
+        PathHighlight(finalPath);        
     }
 
 
     void PathClear(List<Tile_SC> pathToClear)
     {
-        SwitchColor(pathToClear, colorDefaut);
+        foreach (Tile_SC tile in pathToClear)
+        {
+            tile.highlightedSprite.gameObject.SetActive(false);
+        }
         pathToClear.Clear();
     }
 
     void PathHighlight(List<Tile_SC> pathToHighlight)
     {
         //Change la couleur de la tuile de départ
-        currentTile.gameObject.GetComponentInChildren<SpriteRenderer>().color = colorDepart;
+        currentTile.highlightedSprite.gameObject.SetActive(true);
+        currentTile.highlightedSprite.color = colorDepart;
 
         //change de la bonne couleur les tuile valides
         SwitchColor(validPath, colorValid);
@@ -241,13 +244,17 @@ public class Deplacement_SC : MonoBehaviour
         {
             SwitchColor(invalidPath, colorInvalid);
         }
+
+        //colorie les waypoints
+        SwitchColor(waypointsList, colorDepart);
     }
 
     void SwitchColor(List<Tile_SC> path, Color coulor)
     {        
         foreach (Tile_SC tile in path)
         {
-            tile.gameObject.GetComponentInChildren<SpriteRenderer>().color = coulor;
+            tile.highlightedSprite.gameObject.SetActive(true);
+            tile.highlightedSprite.color = coulor;
         }
     }
 
@@ -266,7 +273,8 @@ public class Deplacement_SC : MonoBehaviour
     public void PlaceWaypoint(Tile_SC waypoint)
     {
         waypointsList.Add(waypoint);        
-        waypoint.gameObject.GetComponentInChildren<SpriteRenderer>().color = colorDepart;
+        waypoint.highlightedSprite.gameObject.SetActive(true);
+        waypoint.highlightedSprite.color = colorDepart;
         BuildStoredPath();
         PathHighlight(storedPaths);
     }

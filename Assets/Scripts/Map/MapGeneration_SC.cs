@@ -18,7 +18,6 @@ public class MapGeneration_SC : MonoBehaviour
     List<int> zoneIDs = new List<int>();    
 
 
-
     #region Lifetime
     private void Start()
     {
@@ -27,7 +26,6 @@ public class MapGeneration_SC : MonoBehaviour
     }   
 
     #endregion
-
 
     #region ZoneSlicing
 
@@ -69,17 +67,18 @@ public class MapGeneration_SC : MonoBehaviour
             region.regionInfo.zones.Clear();
         }
 
-
+        //initialise les sécurités pour les boucles
         int fail1= 0;
-        int fail2 =0;
-        int fail3 =0;       
+        int fail2= 0;
+        int fail3= 0;       
         zoneIDs.Clear();
+
         //tant qu'il reste des tuiles non assignées, on créer des zones
         while (nonSlicedTiles.Count > 0)
         {
             fail1++;
-            if(fail1 > 200) {Debug.Log("Fail 1 triggered after 200 iteration");  break; }
-            //Debug.Log("Slice iteration: " + fail1);
+            if(fail1 > 200) {Debug.Log("Fail 1 triggered after 200 iteration");  break; }//sécurité sur la première boucle
+            
 
             //créer une nouvelle zone et lui attribue un id unique
             Zone_C workingZone = new Zone_C();
@@ -106,7 +105,7 @@ public class MapGeneration_SC : MonoBehaviour
             workingZone.tilesList.Add(originTile);
 
             //définit la taillle de la zone entre 10 et 20
-            int zoneMaxLenght = UnityEngine.Random.Range(10, 21);
+            int zoneMaxLenght = Random.Range(10, 21);
 
             //récupère les tuiles eligible pour l'accroissement de la zone
             eligibleTiles.Clear();
@@ -359,7 +358,7 @@ public class MapGeneration_SC : MonoBehaviour
 
     [HorizontalGroup("Split", 0.5f)]
     [Button(ButtonSizes.Large)]
-    private void SliceZonesButton()
+    private void SliceZones()
     {
         reloadTile.Invoke();
         SliceCycle();
@@ -371,8 +370,8 @@ public class MapGeneration_SC : MonoBehaviour
     [ShowInInspector] int zoneMax = 35;
     [ShowInInspector] int maxIteration = 100;
     [VerticalGroup("Split/right")]
-    [Button(ButtonSizes.Large)]
-    private void TryUnderMaxButton()
+    [Button(ButtonSizes.Large), PropertyTooltip("Essaye de générer une map avec un nb de zone <= à zoneMax en un nb d'iteration égale à maxIteration")]
+    private void TryUnderMax()
     {
         int failSafe = 0;
         tempZoneList.Clear();
@@ -405,6 +404,13 @@ public class MapGeneration_SC : MonoBehaviour
 
         Debug.Log("Chose a slicing at " + zoneList.Count + " zones");
         if (failSafe < maxIteration) { Debug.Log("Sliced succesfully after " + failSafe + " try"); }
+        else //aucune itération n'a rempli les conditions on récupère les données de l'itération la plus petite 
+        {
+            foreach (var zone in zoneList)
+            {
+                AssignZoneToTile(zone);
+            }
+        }
         colorZones();
         AssignRegionToZone();
         BiomeCycle();
@@ -412,14 +418,14 @@ public class MapGeneration_SC : MonoBehaviour
     
     [HorizontalGroup("SplitC", 0.33f)]
     [Button(ButtonSizes.Large)]
-    private void ColorZonesButton()
+    private void ColorZones()
     {
         colorZones();
     }
 
     [HorizontalGroup("SplitC", 0.33f)]
     [Button(ButtonSizes.Large)]
-    private void ColorBiomeButton()
+    private void ColorBiome()
     {
         foreach (Region_SC region in regions)
         {
@@ -437,7 +443,7 @@ public class MapGeneration_SC : MonoBehaviour
 
     [VerticalGroup("SplitC/right")]
     [Button(ButtonSizes.Large)]
-    private void ColorTerrainTileButton()
+    private void ColorTerrain()
     {
         colorTile.Invoke();
     }
