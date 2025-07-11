@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using Sirenix.OdinInspector;
 using UnityEngine;
 
-
 [Serializable]
 public class CryptexRow_SC
 {
@@ -20,7 +19,7 @@ public class CryptexRow_SC
         
         for (int i = 0; i < baseFaceNumber; i++)
         {
-            cryptexFace.Add(new CryptexFace {faceID = i +1, faceType = faceTypes[i % faceTypes.Length]});
+            cryptexFace.Add(new CryptexFace {faceID = i, faceType = faceTypes[i % faceTypes.Length]});
         }
     }
     
@@ -37,7 +36,7 @@ public class CryptexRow_SC
             Willpower
         }
 
-        [ReadOnly] public int faceID;
+        public int faceID;
         public FaceType faceType;
     }
 }

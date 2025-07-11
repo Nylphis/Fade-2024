@@ -7,7 +7,7 @@ public class CryptexManager_SC : MonoBehaviour
     [SerializeField] private List<GameObject> cryptexRows;
 
     [ShowInInspector, DictionaryDrawerSettings(KeyLabel = "RowID", ValueLabel = "RowFaceValue")]
-    private Dictionary<string, int> cryptexWinningFaces = new Dictionary<string, int>() { {"DefaultID", 0} };
+    private Dictionary<string, GameObject> cryptexWinningFaces = new Dictionary<string, GameObject>() { {"DefaultID", null} };
     
     
     private void Awake()
@@ -37,5 +37,4 @@ public class CryptexManager_SC : MonoBehaviour
             cryptexWinningFaces.Add(tempRow.cryptexRow.cryptexRowID, tempRow.CalculateFaceResult());
         }
     }
-
 }
