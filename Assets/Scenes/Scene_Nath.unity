@@ -5643,7 +5643,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 4.09
+  orthographic size: 7.3
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -5668,7 +5668,7 @@ Transform:
   m_GameObject: {fileID: 451906475}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 6, y: 3, z: -6.84}
+  m_LocalPosition: {x: 12.2, y: 6, z: -6.84}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -17647,6 +17647,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1301635391}
   - component: {fileID: 1301635390}
+  - component: {fileID: 1301635392}
   m_Layer: 0
   m_Name: MoveManager
   m_TagString: Untagged
@@ -17688,6 +17689,9 @@ MonoBehaviour:
   colorValid: {r: 0.5034433, g: 1, b: 0.27058828, a: 1}
   colorDepart: {r: 1, g: 0.93522, b: 0.27058828, a: 1}
   tileTraversalSpeed: 5
+  onNewTile:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!4 &1301635391
 Transform:
   m_ObjectHideFlags: 0
@@ -17705,6 +17709,23 @@ Transform:
   - {fileID: 1266857198}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1301635392
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1301635389}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fabedf3a3398e794ab6881a2be7fdc9f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  detectionRange: 3.36
+  tilesInRange: []
+  checkVisibility:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!4 &1306500595 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6178299994393920675, guid: db822e927ced78a4cb188da47df1d8a4, type: 3}
@@ -29582,14 +29603,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1266857198}
     m_Modifications:
-    - target: {fileID: 4264821368886451776, guid: db822e927ced78a4cb188da47df1d8a4, type: 3}
-      propertyPath: moveManager
-      value: 
-      objectReference: {fileID: 1301635390}
-    - target: {fileID: 4264821368886451776, guid: db822e927ced78a4cb188da47df1d8a4, type: 3}
-      propertyPath: mapGeneration
-      value: 
-      objectReference: {fileID: 1627860915}
     - target: {fileID: 5499687135951943602, guid: db822e927ced78a4cb188da47df1d8a4, type: 3}
       propertyPath: m_Name
       value: Tile (1)

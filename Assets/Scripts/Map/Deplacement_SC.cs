@@ -3,6 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using System.IO;
 using UnityEngine;
+using UnityEngine.Events;
 
 
 public class Deplacement_SC : MonoBehaviour
@@ -34,6 +35,8 @@ public class Deplacement_SC : MonoBehaviour
     public Color colorValid;
     public Color colorDepart;    
     public float tileTraversalSpeed = 5f;
+
+    [HideInInspector] public UnityEvent onNewTile = new UnityEvent();
 
     private void Update()
     {
@@ -70,6 +73,7 @@ public class Deplacement_SC : MonoBehaviour
                 partyObject.transform.position = Vector3.MoveTowards(partyObject.transform.position, target, tileTraversalSpeed * Time.deltaTime);
                 yield return null;
             }
+            onNewTile.Invoke();//l'equipe est sur une nouvelle tuile trigger un evenement pour que d'autre choses se déclenchent
         }        
         MoveEnd();
     }
