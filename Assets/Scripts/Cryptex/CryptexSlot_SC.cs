@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class CryptexSlot_SC : MonoBehaviour
 {
-    private CryptexRowManager_SC cryptexRowManager;
+    //private CryptexRowManager_SC cryptexRowManager;
     public bool isActive;
     public CryptexRow_SC.CryptexFace face;
 
@@ -13,7 +13,7 @@ public class CryptexSlot_SC : MonoBehaviour
 
     private void Setup()
     {
-        cryptexRowManager = gameObject.GetComponentInParent<CryptexRowManager_SC>();
+        //cryptexRowManager = gameObject.GetComponentInParent<CryptexRowManager_SC>();
     }
     
     /*
@@ -29,5 +29,4 @@ public class CryptexSlot_SC : MonoBehaviour
         Gizmos.DrawLine(start, end2);
     }
     */
-    
 }

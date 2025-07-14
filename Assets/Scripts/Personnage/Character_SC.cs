@@ -91,11 +91,11 @@ public class Character_SC : Identity_SC
                     case Dice_SC.DiceFace.FaceType.Perception:
                         perception++;
                         break;
-                    case Dice_SC.DiceFace.FaceType.Willpower:
-                        willpower++;
-                        break;
                     case Dice_SC.DiceFace.FaceType.Strengh:
                         strength++;
+                        break;
+                    case Dice_SC.DiceFace.FaceType.Willpower:
+                        willpower++;
                         break;
                 }
             }

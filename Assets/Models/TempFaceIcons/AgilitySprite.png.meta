@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 46f7f56cf70da164dbcd41601abd983a
+guid: 0dac2814837511a44a26a5d672f1a499
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -97,13 +97,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: CryptexText_3_0
+      name: AgilitySprite_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 300
-        height: 300
+        width: 600
+        height: 600
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -112,8 +112,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6a3a81561303f094fa9c7acf9b9ee419
-      internalID: -1033180811
+      spriteID: 82a499bea78dfcc4d87a778c440f6d56
+      internalID: -1128906401
       vertices: []
       indices: 
       edges: []
@@ -122,7 +122,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 4ca42ea57f07c6b4a9b51eb1846d48b9
+    spriteID: ec1d101150691184c8c87b2ba9da9129
     internalID: 0
     vertices: []
     indices: 
@@ -132,7 +132,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      CryptexText_3_0: -1033180811
+      AgilitySprite_0: -1128906401
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

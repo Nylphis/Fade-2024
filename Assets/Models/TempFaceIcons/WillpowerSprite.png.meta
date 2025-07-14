@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: cbce96e046d609244863d729ac54bd20
+guid: 9fa38255261d5fa4782ee8a6e3402231
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -97,13 +97,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: CryptexText_6_0
+      name: WillpowerSprite_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 300
-        height: 300
+        width: 600
+        height: 600
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -112,8 +112,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d6854f24551a4b347ba1916699504b75
-      internalID: -691787706
+      spriteID: 0d647d8d9a940574790ed3e391593f59
+      internalID: 175686995
       vertices: []
       indices: 
       edges: []
@@ -122,7 +122,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 2a4ff46c46aee4d43906ee8da199db16
+    spriteID: 186d84cdf3d738748913acab7609060e
     internalID: 0
     vertices: []
     indices: 
@@ -132,7 +132,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      CryptexText_6_0: -691787706
+      WillpowerSprite_0: 175686995
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
