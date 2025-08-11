@@ -17,6 +17,6 @@ public class Species_SO : ScriptableObject
     public enum gender { Male, Female };
     public gender speciesGender;
     [ShowInInspector] public List<GenreNoms> characterNames; // liste qui combine genres et noms
-    [ShowInInspector] public List<Dice_SC> speciesDices;
+    [ShowInInspector] public List<CryptexRow_SC> speciesCryptexRows;
     public Appearance_SC speciesAppearances;
 }

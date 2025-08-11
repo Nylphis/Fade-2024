@@ -41,7 +41,7 @@ public class Character_SC : Identity_SC
     [Header("Caractéristiques")]
     public string characterGender;
     public string characterName;
-    public List<Dice_SC> characterDices;
+    public List<CryptexRow_SC> characterCryptexRows;
     public Job_SC characterJob;
     public int jobLevel;
     public List<Feat_SC> characterFeat;
@@ -73,28 +73,28 @@ public class Character_SC : Identity_SC
     public void RefreshPotentials()
     {
         ClearStats();
-        foreach (var dice in characterDices)
+        foreach (var cryptexRow in characterCryptexRows)
         {
-            foreach (Dice_SC.DiceFace face in dice.diceFaces)
+            foreach (CryptexRow_SC.CryptexFace face in cryptexRow.cryptexFace)
             {
                 switch (face.faceType)
                 {
-                    case Dice_SC.DiceFace.FaceType.Agility:
+                    case CryptexRow_SC.CryptexFace.FaceType.Agility:
                         agility++;
                         break;
-                    case Dice_SC.DiceFace.FaceType.Constitution:
+                    case CryptexRow_SC.CryptexFace.FaceType.Constitution:
                         constitution++;
                         break;
-                    case Dice_SC.DiceFace.FaceType.Knowledge:
+                    case CryptexRow_SC.CryptexFace.FaceType.Knowledge:
                         knowledge++;
                         break;
-                    case Dice_SC.DiceFace.FaceType.Perception:
+                    case CryptexRow_SC.CryptexFace.FaceType.Perception:
                         perception++;
                         break;
-                    case Dice_SC.DiceFace.FaceType.Strengh:
+                    case CryptexRow_SC.CryptexFace.FaceType.Strengh:
                         strength++;
                         break;
-                    case Dice_SC.DiceFace.FaceType.Willpower:
+                    case CryptexRow_SC.CryptexFace.FaceType.Willpower:
                         willpower++;
                         break;
                 }

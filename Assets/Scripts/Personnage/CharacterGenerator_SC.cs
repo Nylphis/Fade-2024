@@ -55,7 +55,7 @@ public class CharacterGenerator_SC : MonoBehaviour
             newCharacterSheet = Instantiate(undefinedCharacter.GetComponent<Character_SC>());
             RandomIdentitySetup();
             RandomCaracteristicSetup();
-            DiceSetup();
+            CryptexSetup();
             DefineFeats();
             newCharacterSheet.RefreshPotentials();
             newCharacterSheet = null;
@@ -189,7 +189,7 @@ public class CharacterGenerator_SC : MonoBehaviour
             newCharacterSheet = Instantiate(undefinedCharacter.GetComponent<Character_SC>());
             DefinedIdentitySetup();
             DefinedCaracteristicSetup();
-            DiceSetup();
+            CryptexSetup();
             DefineFeats();
             newCharacterSheet.RefreshPotentials();
             newCharacterSheet = null;
@@ -282,45 +282,45 @@ public class CharacterGenerator_SC : MonoBehaviour
     #endregion
     
     // Détermine quels seront les dés de base en fonction de l'espèce, du métier et du dé standard
-    #region Dice setup
+    #region Cryptex setup
     
-    private void DiceSetup()
+    private void CryptexSetup()
     {
-        newCharacterSheet.characterDices.Clear();
+        newCharacterSheet.characterCryptexRows.Clear();
 
-        DefineBaseDice();
-        DefineSpeciesDices();
-        DefineJobDices();
+        DefineBaseCryptexRow();
+        DefineSpeciesDCryptexRows();
+        DefineJobCryptexRows();
     }
-    private void DefineBaseDice() // ajoute un dé standard à 6 faces toutes différentes
+    private void DefineBaseCryptexRow() // ajoute un dé standard à 6 faces toutes différentes
     {
-        Dice_SC baseDice = new Dice_SC();
-        baseDice.diceID = "BaseDice";
-        newCharacterSheet.characterDices.Add(baseDice);
+        CryptexRow_SC baseCryptexRow = new CryptexRow_SC();
+        baseCryptexRow.cryptexRowID = "BaseCryptexRow";
+        newCharacterSheet.characterCryptexRows.Add(baseCryptexRow);
     }
-    private void DefineSpeciesDices() // ajoute les dés liés à l'espèce du personnage
+    private void DefineSpeciesDCryptexRows() // ajoute les dés liés à l'espèce du personnage
     {
-        if (newCharacterSheet.actualSpecies.speciesDices != null && newCharacterSheet.actualSpecies.speciesDices.Count > 0)
+        if (newCharacterSheet.actualSpecies.speciesCryptexRows != null && newCharacterSheet.actualSpecies.speciesCryptexRows.Count > 0)
         {
-            foreach (var dice in newCharacterSheet.actualSpecies.speciesDices)
+            foreach (var cryptexRow in newCharacterSheet.actualSpecies.speciesCryptexRows)
             {
-                Dice_SC newDice;
-                newDice = dice;
-                newDice.diceID = "speciesDices" + newCharacterSheet.actualSpecies.speciesDices.IndexOf(dice);
-                newCharacterSheet.characterDices.Add(newDice);
+                CryptexRow_SC newCryptexRow;
+                newCryptexRow = cryptexRow;
+                newCryptexRow.cryptexRowID = "speciesCryptexRow" + newCharacterSheet.actualSpecies.speciesCryptexRows.IndexOf(cryptexRow);
+                newCharacterSheet.characterCryptexRows.Add(newCryptexRow);
             }
         }
     }
-    private void DefineJobDices() // ajoute les dés liés au métier du personnage
+    private void DefineJobCryptexRows() // ajoute les dés liés au métier du personnage
     {
-        if (newCharacterSheet.characterJob.jobDices != null && newCharacterSheet.characterJob.jobDices.Count > 0)
+        if (newCharacterSheet.characterJob.jobCryptexRows != null && newCharacterSheet.characterJob.jobCryptexRows.Count > 0)
         {
-            foreach (var dice in newCharacterSheet.characterJob.jobDices)
+            foreach (var cryptexRow in newCharacterSheet.characterJob.jobCryptexRows)
             {
-                Dice_SC newDice;
-                newDice = dice;
-                newDice.diceID = "jobDices" + newCharacterSheet.characterJob.jobDices.IndexOf(dice);
-                newCharacterSheet.characterDices.Add(newDice);
+                CryptexRow_SC newCryptexRow;
+                newCryptexRow = cryptexRow;
+                newCryptexRow.cryptexRowID = "jobCryptexRow" + newCharacterSheet.characterJob.jobCryptexRows.IndexOf(cryptexRow);
+                newCharacterSheet.characterCryptexRows.Add(newCryptexRow);
             }
         }
     }

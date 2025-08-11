@@ -18,5 +18,5 @@ public class Job_SC : ScriptableObject
     // l'échelon d'un métier est déterminé au moment de la création de personnage, comme c'est une valeur variable, elle ne fait pas partie du SO
     [ShowInInspector] public List<JobCraftableList> craftableObjects; // liste des éléments craftable, ils dépendent du métier et sont rangé en fonction de l'échelon du métier
     // ajouter la capacité passive du métier (probablement une classe compétence)
-    [ShowInInspector] public List<Dice_SC> jobDices;
+    [ShowInInspector] public List<CryptexRow_SC> jobCryptexRows;
 }
