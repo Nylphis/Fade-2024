@@ -24,11 +24,11 @@ public class CharacterGenerator_SC : MonoBehaviour
     
     [Header("CharacterReferences")]
     public GameObject undefinedCharacter;
-    private Character_SC newCharacterSheet;
+    public Character_SC newCharacterSheet;
     
     [Header("PrimaryStats")]
     public List<Species_SO> possibleSpecies;
-    public List<Job_SC> possibleJobs;
+    public List<Job_SO> possibleJobs;
     
     [Header("CharacterSheetColors")]
     public List<Color> identityPrimaryColorsList;
@@ -304,8 +304,7 @@ public class CharacterGenerator_SC : MonoBehaviour
         {
             foreach (var cryptexRow in newCharacterSheet.actualSpecies.speciesCryptexRows)
             {
-                CryptexRow_SC newCryptexRow;
-                newCryptexRow = cryptexRow;
+                CryptexRow_SC newCryptexRow = new CryptexRow_SC(cryptexRow);
                 newCryptexRow.cryptexRowID = "speciesCryptexRow" + newCharacterSheet.actualSpecies.speciesCryptexRows.IndexOf(cryptexRow);
                 newCharacterSheet.characterCryptexRows.Add(newCryptexRow);
             }
@@ -315,10 +314,10 @@ public class CharacterGenerator_SC : MonoBehaviour
     {
         if (newCharacterSheet.characterJob.jobCryptexRows != null && newCharacterSheet.characterJob.jobCryptexRows.Count > 0)
         {
+            
             foreach (var cryptexRow in newCharacterSheet.characterJob.jobCryptexRows)
             {
-                CryptexRow_SC newCryptexRow;
-                newCryptexRow = cryptexRow;
+                CryptexRow_SC newCryptexRow = new CryptexRow_SC(cryptexRow);
                 newCryptexRow.cryptexRowID = "jobCryptexRow" + newCharacterSheet.characterJob.jobCryptexRows.IndexOf(cryptexRow);
                 newCharacterSheet.characterCryptexRows.Add(newCryptexRow);
             }

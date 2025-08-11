@@ -12,7 +12,7 @@ public class JobCraftableList
 }
 
 [CreateAssetMenu(menuName = "Character/Job")]
-public class Job_SC : ScriptableObject
+public class Job_SO : ScriptableObject
 {
     public string jobName;
     // l'échelon d'un métier est déterminé au moment de la création de personnage, comme c'est une valeur variable, elle ne fait pas partie du SO

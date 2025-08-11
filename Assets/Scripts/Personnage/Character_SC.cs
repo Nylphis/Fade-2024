@@ -42,7 +42,7 @@ public class Character_SC : Identity_SC
     public string characterGender;
     public string characterName;
     public List<CryptexRow_SC> characterCryptexRows;
-    public Job_SC characterJob;
+    public Job_SO characterJob;
     public int jobLevel;
     public List<Feat_SC> characterFeat;
     
