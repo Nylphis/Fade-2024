@@ -5,6 +5,7 @@ using Sirenix.OdinInspector;
 using UnityEngine;
 using UnityEngine.Rendering;
 
+/*
 [Serializable]
 public class Dice_SC
 {
@@ -43,3 +44,4 @@ public class Dice_SC
         public FaceType faceType;
     }
 }
+*/

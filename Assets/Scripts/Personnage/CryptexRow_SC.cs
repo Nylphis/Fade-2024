@@ -23,6 +23,23 @@ public class CryptexRow_SC
         }
     }
     
+    public CryptexRow_SC(CryptexRow_SC other)
+    {
+        cryptexRowID = other.cryptexRowID;
+        cryptexRowGO = other.cryptexRowGO;
+        cryptexSlots = new List<GameObject>(other.cryptexSlots);
+
+        cryptexFace = new List<CryptexFace>();
+        foreach (var face in other.cryptexFace)
+        {
+            cryptexFace.Add(new CryptexFace
+            {
+                faceID = face.faceID,
+                faceType = face.faceType
+            });
+        }
+    }
+    
     [Serializable]
     public class CryptexFace
     {

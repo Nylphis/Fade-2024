@@ -24,11 +24,11 @@ public class CharacterGenerator_SC : MonoBehaviour
     
     [Header("CharacterReferences")]
     public GameObject undefinedCharacter;
-    private Character_SC newCharacterSheet;
+    public Character_SC newCharacterSheet;
     
     [Header("PrimaryStats")]
     public List<Species_SO> possibleSpecies;
-    public List<Job_SC> possibleJobs;
+    public List<Job_SO> possibleJobs;
     
     [Header("CharacterSheetColors")]
     public List<Color> identityPrimaryColorsList;
@@ -55,9 +55,11 @@ public class CharacterGenerator_SC : MonoBehaviour
             newCharacterSheet = Instantiate(undefinedCharacter.GetComponent<Character_SC>());
             RandomIdentitySetup();
             RandomCaracteristicSetup();
-            DiceSetup();
+            CryptexSetup();
             DefineFeats();
-            newCharacterSheet.RefreshPotentials();
+            newCharacterSheet.ResetAllBaseValue();
+            newCharacterSheet.gameObject.name = newCharacterSheet.characterName;
+            newCharacterSheet.cryptexManager.Setup();
             newCharacterSheet = null;
         }
         // Définit de façon aléatoire les paramètres généraux d'espèce, d'apparence et de fiche de personnage
@@ -99,16 +101,16 @@ public class CharacterGenerator_SC : MonoBehaviour
 
         private void RandomAppearance() //détermine l'apparence du personnage en prennant des éléments aléatoires parmi les listes de parties de corps associées à l'espèce
         {
-            newCharacterSheet.eyes = newCharacterSheet.actualSpecies.speciesAppearances.eyes.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.eyes[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.eyes.Count)] : null;
-            newCharacterSheet.ears = newCharacterSheet.actualSpecies.speciesAppearances.ears.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.ears[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.ears.Count)] : null;
-            newCharacterSheet.body = newCharacterSheet.actualSpecies.speciesAppearances.body.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.body[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.body.Count)] : null;
-            newCharacterSheet.thigh = newCharacterSheet.actualSpecies.speciesAppearances.thigh.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.thigh[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.thigh.Count)] : null;
-            newCharacterSheet.calf = newCharacterSheet.actualSpecies.speciesAppearances.calf.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.calf[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.calf.Count)] : null;
-            newCharacterSheet.feet = newCharacterSheet.actualSpecies.speciesAppearances.feet.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.feet[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.feet.Count)] : null;
-            newCharacterSheet.arms = newCharacterSheet.actualSpecies.speciesAppearances.arms.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.arms[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.arms.Count)] : null;
-            newCharacterSheet.forearms = newCharacterSheet.actualSpecies.speciesAppearances.forearms.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.forearms[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.forearms.Count)] : null;
-            newCharacterSheet.hands = newCharacterSheet.actualSpecies.speciesAppearances.hands.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.hands[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.hands.Count)] : null;
-            newCharacterSheet.tail = newCharacterSheet.actualSpecies.speciesAppearances.tail.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.tail[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.tail.Count)] : null;
+            newCharacterSheet.eyes.GetComponent<SpriteRenderer>().sprite = newCharacterSheet.actualSpecies.speciesAppearances.eyes.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.eyes[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.eyes.Count)] : null;
+            newCharacterSheet.ears.GetComponent<SpriteRenderer>().sprite = newCharacterSheet.actualSpecies.speciesAppearances.ears.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.ears[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.ears.Count)] : null;
+            newCharacterSheet.body.GetComponent<SpriteRenderer>().sprite = newCharacterSheet.actualSpecies.speciesAppearances.body.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.body[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.body.Count)] : null;
+            newCharacterSheet.thigh.GetComponent<SpriteRenderer>().sprite = newCharacterSheet.actualSpecies.speciesAppearances.thigh.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.thigh[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.thigh.Count)] : null;
+            newCharacterSheet.calf.GetComponent<SpriteRenderer>().sprite = newCharacterSheet.actualSpecies.speciesAppearances.calf.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.calf[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.calf.Count)] : null;
+            newCharacterSheet.feet.GetComponent<SpriteRenderer>().sprite = newCharacterSheet.actualSpecies.speciesAppearances.feet.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.feet[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.feet.Count)] : null;
+            newCharacterSheet.arms.GetComponent<SpriteRenderer>().sprite = newCharacterSheet.actualSpecies.speciesAppearances.arms.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.arms[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.arms.Count)] : null;
+            newCharacterSheet.forearms.GetComponent<SpriteRenderer>().sprite = newCharacterSheet.actualSpecies.speciesAppearances.forearms.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.forearms[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.forearms.Count)] : null;
+            newCharacterSheet.hands.GetComponent<SpriteRenderer>().sprite = newCharacterSheet.actualSpecies.speciesAppearances.hands.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.hands[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.hands.Count)] : null;
+            newCharacterSheet.tail.GetComponent<SpriteRenderer>().sprite = newCharacterSheet.actualSpecies.speciesAppearances.tail.Count > 0 ? newCharacterSheet.actualSpecies.speciesAppearances.tail[Random.Range(0, newCharacterSheet.actualSpecies.speciesAppearances.tail.Count)] : null;
         }
 
         private void RandomCharacterSheetColors() //détermine aléatoirement les éléments graphiques de la fiche de personnage (couleurs 1 et 2 + motifs)
@@ -189,9 +191,11 @@ public class CharacterGenerator_SC : MonoBehaviour
             newCharacterSheet = Instantiate(undefinedCharacter.GetComponent<Character_SC>());
             DefinedIdentitySetup();
             DefinedCaracteristicSetup();
-            DiceSetup();
+            CryptexSetup();
             DefineFeats();
-            newCharacterSheet.RefreshPotentials();
+            newCharacterSheet.ResetAllBaseValue();
+            newCharacterSheet.gameObject.name = newCharacterSheet.characterName;
+            newCharacterSheet.cryptexManager.Setup();
             newCharacterSheet = null;
         }
 
@@ -282,45 +286,44 @@ public class CharacterGenerator_SC : MonoBehaviour
     #endregion
     
     // Détermine quels seront les dés de base en fonction de l'espèce, du métier et du dé standard
-    #region Dice setup
+    #region Cryptex setup
     
-    private void DiceSetup()
+    private void CryptexSetup()
     {
-        newCharacterSheet.characterDices.Clear();
+        newCharacterSheet.characterCryptexRows.Clear();
 
-        DefineBaseDice();
-        DefineSpeciesDices();
-        DefineJobDices();
+        DefineBaseCryptexRow();
+        DefineSpeciesDCryptexRows();
+        DefineJobCryptexRows();
     }
-    private void DefineBaseDice() // ajoute un dé standard à 6 faces toutes différentes
+    private void DefineBaseCryptexRow() // ajoute un dé standard à 6 faces toutes différentes
     {
-        Dice_SC baseDice = new Dice_SC();
-        baseDice.diceID = "BaseDice";
-        newCharacterSheet.characterDices.Add(baseDice);
+        CryptexRow_SC baseCryptexRow = new CryptexRow_SC();
+        baseCryptexRow.cryptexRowID = "BaseCryptexRow";
+        newCharacterSheet.characterCryptexRows.Add(baseCryptexRow);
     }
-    private void DefineSpeciesDices() // ajoute les dés liés à l'espèce du personnage
+    private void DefineSpeciesDCryptexRows() // ajoute les dés liés à l'espèce du personnage
     {
-        if (newCharacterSheet.actualSpecies.speciesDices != null && newCharacterSheet.actualSpecies.speciesDices.Count > 0)
+        if (newCharacterSheet.actualSpecies.speciesCryptexRows != null && newCharacterSheet.actualSpecies.speciesCryptexRows.Count > 0)
         {
-            foreach (var dice in newCharacterSheet.actualSpecies.speciesDices)
+            foreach (var cryptexRow in newCharacterSheet.actualSpecies.speciesCryptexRows)
             {
-                Dice_SC newDice;
-                newDice = dice;
-                newDice.diceID = "speciesDices" + newCharacterSheet.actualSpecies.speciesDices.IndexOf(dice);
-                newCharacterSheet.characterDices.Add(newDice);
+                CryptexRow_SC newCryptexRow = new CryptexRow_SC(cryptexRow);
+                newCryptexRow.cryptexRowID = "SpeciesCryptexRow" + newCharacterSheet.actualSpecies.speciesCryptexRows.IndexOf(cryptexRow);
+                newCharacterSheet.characterCryptexRows.Add(newCryptexRow);
             }
         }
     }
-    private void DefineJobDices() // ajoute les dés liés au métier du personnage
+    private void DefineJobCryptexRows() // ajoute les dés liés au métier du personnage
     {
-        if (newCharacterSheet.characterJob.jobDices != null && newCharacterSheet.characterJob.jobDices.Count > 0)
+        if (newCharacterSheet.characterJob.jobCryptexRows != null && newCharacterSheet.characterJob.jobCryptexRows.Count > 0)
         {
-            foreach (var dice in newCharacterSheet.characterJob.jobDices)
+            
+            foreach (var cryptexRow in newCharacterSheet.characterJob.jobCryptexRows)
             {
-                Dice_SC newDice;
-                newDice = dice;
-                newDice.diceID = "jobDices" + newCharacterSheet.characterJob.jobDices.IndexOf(dice);
-                newCharacterSheet.characterDices.Add(newDice);
+                CryptexRow_SC newCryptexRow = new CryptexRow_SC(cryptexRow);
+                newCryptexRow.cryptexRowID = "JobCryptexRow" + newCharacterSheet.characterJob.jobCryptexRows.IndexOf(cryptexRow);
+                newCharacterSheet.characterCryptexRows.Add(newCryptexRow);
             }
         }
     }

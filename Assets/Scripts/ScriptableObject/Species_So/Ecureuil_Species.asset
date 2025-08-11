@@ -28,33 +28,37 @@ MonoBehaviour:
     - Grace
     - Megan
     - Scarlett
-  speciesDices:
-  - diceID: 
-    diceFaces:
+  speciesCryptexRows:
+  - cryptexRowID: 
+    cryptexRowGO: {fileID: 0}
+    cryptexSlots: []
+    cryptexFace:
+    - faceID: 0
+      faceType: 3
     - faceID: 1
-      faceType: 0
+      faceType: 3
     - faceID: 2
       faceType: 1
     - faceID: 3
-      faceType: 2
+      faceType: 1
     - faceID: 4
-      faceType: 3
-    - faceID: 5
       faceType: 4
-    - faceID: 6
+    - faceID: 5
       faceType: 5
-  - diceID: 
-    diceFaces:
+  - cryptexRowID: 
+    cryptexRowGO: {fileID: 0}
+    cryptexSlots: []
+    cryptexFace:
+    - faceID: 0
+      faceType: 3
     - faceID: 1
-      faceType: 0
+      faceType: 3
     - faceID: 2
       faceType: 1
     - faceID: 3
-      faceType: 2
+      faceType: 1
     - faceID: 4
-      faceType: 3
-    - faceID: 5
       faceType: 4
-    - faceID: 6
+    - faceID: 5
       faceType: 5
   speciesAppearances: {fileID: 11400000, guid: 59b458f1ba0f2a34a89cbd96cf325ecf, type: 2}

@@ -63,17 +63,17 @@ public class Deplacement_SC : MonoBehaviour
     public IEnumerator FollowPath()
     {
         moving = true;
-        //fait suivre à l'objet party le chemin determiné plus tôt par le patfinding
-        for (int i = 0; i < pathToFollow.Count; i++)//boucle sur les tiles dans le path à suivre
+        //fait suivre ï¿½ l'objet party le chemin determinï¿½ plus tï¿½t par le patfinding
+        for (int i = 0; i < pathToFollow.Count; i++)//boucle sur les tiles dans le path ï¿½ suivre
         {
-            Vector3 target = pathToFollow[i].transform.position;//récupère la position de la prochaine tuile
-            while (Vector3.Distance(partyObject.transform.position, target) > 0.1f)
+            Vector3 target = pathToFollow[i].transform.position;//rï¿½cupï¿½re la position de la prochaine tuile
+            while (Vector3.Distance(partyObject.transform.position, target) > 0.01f)
             {
                 currentTile = pathToFollow[i];
                 partyObject.transform.position = Vector3.MoveTowards(partyObject.transform.position, target, tileTraversalSpeed * Time.deltaTime);
                 yield return null;
             }
-            onNewTile.Invoke();//l'equipe est sur une nouvelle tuile trigger un evenement pour que d'autre choses se déclenchent
+            onNewTile.Invoke();//l'equipe est sur une nouvelle tuile trigger un evenement pour que d'autre choses se dï¿½clenchent
         }        
         MoveEnd();
     }
@@ -82,7 +82,7 @@ public class Deplacement_SC : MonoBehaviour
     {
         moving = false;
         currentTile = pathToFollow[pathToFollow.Count - 1];
-        Debug.Log("Déplacement terminé");
+        Debug.Log("Dï¿½placement terminï¿½");
         initialStart.highlightedSprite.gameObject.SetActive(false);
         waypointsList.Clear();
         PathClear(finalPath);
@@ -95,19 +95,19 @@ public class Deplacement_SC : MonoBehaviour
         partySpeed = 0;
         foreach (Character_SC character in party)
         {
-            if (character.endurance > character.speed)
+            if (character.actualEndurance > character.actualSpeed)
             {
-                partySpeed += character.speed;
+                partySpeed += character.actualSpeed;
             }
             else
             {
-                partySpeed += character.endurance;
+                partySpeed += character.actualEndurance;
             }
         }
         partySpeed = partySpeed / party.Count;
     }
 
-    //pathfinding reçoit une tuile de départ et une tuile d'arrivée elle retourne ensuite une liste de tuile constituant le chemin calculé
+    //pathfinding reï¿½oit une tuile de dï¿½part et une tuile d'arrivï¿½e elle retourne ensuite une liste de tuile constituant le chemin calculï¿½
     public void Pathfinding(Tile_SC start, Tile_SC destination)
     {
         int failsafe = 100;
@@ -122,16 +122,16 @@ public class Deplacement_SC : MonoBehaviour
                 break;
             }
 
-            //la tuile testé n'est pas celle de destination
+            //la tuile testï¿½ n'est pas celle de destination
             Tile_SC closestTile = ClosestTile(destination, testedTile.adjacentTiles);
             testedPath.Add(closestTile);
             testedTile = closestTile;
         }
-        //arrivé à destination on retourne le chemin
+        //arrivï¿½ ï¿½ destination on retourne le chemin
         foundPath = testedPath;
     }
 
-    //récupère la tuile la plus proche de la tuile destination dans une liste de tuile donné 
+    //rï¿½cupï¿½re la tuile la plus proche de la tuile destination dans une liste de tuile donnï¿½ 
     Tile_SC ClosestTile(Tile_SC destination, List<Tile_SC> tilePool)
     {
         
@@ -149,11 +149,11 @@ public class Deplacement_SC : MonoBehaviour
         return closestTile;
     }
 
-    //construit le chemin final, en prennant en compte les waypoints (appelée à l'ajout et au retrait d'un waypoint)
+    //construit le chemin final, en prennant en compte les waypoints (appelï¿½e ï¿½ l'ajout et au retrait d'un waypoint)
     void BuildStoredPath()
     {
-        //parcourt la liste des waypoints (pathfinding ne prends pas en compte la première tuile du chemin
-        //faire une succession de pathfind en commençant par la "currentTile"
+        //parcourt la liste des waypoints (pathfinding ne prends pas en compte la premiï¿½re tuile du chemin
+        //faire une succession de pathfind en commenï¿½ant par la "currentTile"
 
         PathClear(storedPaths);
         Tile_SC lastWaypoint = currentTile;
@@ -168,10 +168,10 @@ public class Deplacement_SC : MonoBehaviour
         }
     }
 
-    //pathfind le dernier morceau de chemin, construit le chemin final (waypoint compris) puis lance le highlight (appelé par les tuiles survolées)
+    //pathfind le dernier morceau de chemin, construit le chemin final (waypoint compris) puis lance le highlight (appelï¿½ par les tuiles survolï¿½es)
     public void BuildFinalPath(Tile_SC overedTile)
     {
-        //calcul le chemin entre le dernier waypoint et la tuile donné en paramètre
+        //calcul le chemin entre le dernier waypoint et la tuile donnï¿½ en paramï¿½tre
         PathClear(finalPath);
         Tile_SC lastWaypoint = currentTile;
         if (waypointsList.Count > 0)
@@ -187,7 +187,7 @@ public class Deplacement_SC : MonoBehaviour
             overedPath.Add(foundPath[i]);
         }        
 
-        for(int i = 0;i< storedPaths.Count;i++)//ajoute les tuiles liés au chemin des waypoints
+        for(int i = 0;i< storedPaths.Count;i++)//ajoute les tuiles liï¿½s au chemin des waypoints
         {
             finalPath.Add(storedPaths[i]);
         }
@@ -206,18 +206,18 @@ public class Deplacement_SC : MonoBehaviour
         PathClear(validPath);
         pathCost = 0;
 
-        //calcul le cout de déplacement et la validité du deplacement, ajoute la tuile testé dans les liste valide ou invalide en fonction
+        //calcul le cout de dï¿½placement et la validitï¿½ du deplacement, ajoute la tuile testï¿½ dans les liste valide ou invalide en fonction
         foreach (var tile in pathToValidate)
         {
             pathCost += tile.tileInfo.terrain.terrainInfo.crossingValue;
             if (pathCost > partySpeed)
             {
-                //tuile trop loin elle ajouté a la liste des invalides pour differentiation de highlight
+                //tuile trop loin elle ajoutï¿½ a la liste des invalides pour differentiation de highlight
                 invalidPath.Add(tile);
             }
             else
             {
-                //tuile valide elle ajouté a la liste des valides pour differentiation de highlight
+                //tuile valide elle ajoutï¿½ a la liste des valides pour differentiation de highlight
                 validPath.Add(tile);
             }
         }
@@ -236,7 +236,7 @@ public class Deplacement_SC : MonoBehaviour
 
     void PathHighlight(List<Tile_SC> pathToHighlight)
     {
-        //Change la couleur de la tuile de départ
+        //Change la couleur de la tuile de dï¿½part
         currentTile.highlightedSprite.gameObject.SetActive(true);
         currentTile.highlightedSprite.color = colorDepart;
 

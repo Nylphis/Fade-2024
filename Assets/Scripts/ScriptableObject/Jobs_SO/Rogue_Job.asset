@@ -14,32 +14,36 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   jobName: Rogue
   craftableObjects: []
-  jobDices:
-  - diceID: 
-    diceFaces:
+  jobCryptexRows:
+  - cryptexRowID: 
+    cryptexRowGO: {fileID: 0}
+    cryptexSlots: []
+    cryptexFace:
+    - faceID: 0
+      faceType: 1
     - faceID: 1
       faceType: 1
     - faceID: 2
       faceType: 1
     - faceID: 3
-      faceType: 1
+      faceType: 3
     - faceID: 4
       faceType: 3
     - faceID: 5
-      faceType: 2
-    - faceID: 6
       faceType: 5
-  - diceID: 
-    diceFaces:
+  - cryptexRowID: 
+    cryptexRowGO: {fileID: 0}
+    cryptexSlots: []
+    cryptexFace:
+    - faceID: 0
+      faceType: 1
     - faceID: 1
       faceType: 1
     - faceID: 2
       faceType: 1
     - faceID: 3
-      faceType: 1
+      faceType: 3
     - faceID: 4
       faceType: 3
     - faceID: 5
-      faceType: 2
-    - faceID: 6
       faceType: 5
