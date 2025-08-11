@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d716b6e0bc8755841982482db292389a, type: 3}
+  m_Name: Event_BearTest
+  m_EditorClassIdentifier: 
+  situations:
+  - situationName: Initiale
+    initialText: "Un gros ours dort paisiblement adoss\xE9 contre un ch\xEAne."
+    conditions: []
+    optionnalTriggers:
+    - conditionTriggers:
+      - Phobie ursine
+    - conditionTriggers:
+      - Perception
+    optionalText:
+    - La peur paralyse vos compagnons les plus sensibles
+    - "En prennant le temps de regarder, vous appercevez un pendentif autour du cou
+      de l'animal. Il \xE0 l'air d'un grande valeur."
+    specificCard:
+    - cardName: Contourner
+      descrition: "Contourner discr\xE8tement l\u2019ours"
+      triggersGenerated:
+      - Discretion
+      triggersRequired: []
+    - cardName: Observer
+      descrition: Prendre le temps de fouiller la zone
+      triggersGenerated:
+      - Perception
+      triggersRequired: []
+    - cardName: Detrousser
+      descrition: "D\xE9trousser l'ours"
+      triggersGenerated:
+      - Pillage
+      triggersRequired:
+      - Perception
+  - situationName: "R\xE9veil"
+    initialText: "L'ours se r\xE9veil et vous attaque"
+    conditions:
+    - conditionTriggers:
+      - Bruit
+    - conditionTriggers:
+      - Combat
+    optionnalTriggers: []
+    optionalText: []
+    specificCard:
+    - cardName: Combat
+      descrition: Preparez-vous au combat
+      triggersGenerated: []
+      triggersRequired: []
+  - situationName: "Contourn\xE9"
+    initialText: "Vous avez \xE9vit\xE9 l'ours et le danger qu'il pouvait repr\xE9senter."
+    conditions:
+    - conditionTriggers:
+      - Discretion
+    - conditionTriggers:
+      - Esquive
+    optionnalTriggers: []
+    optionalText: []
+    specificCard:
+    - cardName: Fin
+      descrition: "Mettre fin \xE0 l'\xE9vennement"
+      triggersGenerated: []
+      triggersRequired: []
+  - situationName: Pille l'ours
+    initialText: Vous vous approchez suffisement de l'ours et lui subtilisez le pendentif
+      qu'il portait. Vous quittez ensuite les lieux prestement.
+    conditions:
+    - conditionTriggers:
+      - Pillage
+    optionnalTriggers: []
+    optionalText: []
+    specificCard: []

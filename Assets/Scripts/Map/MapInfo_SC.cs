@@ -89,8 +89,8 @@ public class Climat_C { }
 [Serializable]
 public class Labels_C
 {
-    public Region_C.regionType_enum regionType;
-    public Biome_C.biomeType_enum biomeType;
-    public Terrain_C.terrainType_enum terrainType;
+    public List<Region_C.regionType_enum> regionType;
+    public List<Biome_C.biomeType_enum> biomeType;
+    public List<Terrain_C.terrainType_enum> terrainType;
 }
 

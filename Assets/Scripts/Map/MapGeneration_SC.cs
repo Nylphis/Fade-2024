@@ -2,7 +2,6 @@ using UnityEngine;
 using System.Collections.Generic;
 using Sirenix.OdinInspector;
 using UnityEngine.Events;
-using Unity.VisualScripting;
 
 
 public class MapGeneration_SC : MonoBehaviour
@@ -270,6 +269,7 @@ public class MapGeneration_SC : MonoBehaviour
         {
             BiomeSelection(region);
         }
+        //ColorTerrain();
     }
 
     void BiomeSelection(Region_SC region) //choisi un biome pour les zones d'une region donnée en paramètre
@@ -301,7 +301,12 @@ public class MapGeneration_SC : MonoBehaviour
             Terrain_SO randomTerrain = zone.biomeType.biome.terrain[Random.Range(0, zone.biomeType.biome.terrain.Count)];
 
             //assigne le terrain généré à la tuile
-            tile.tileInfo.terrain = randomTerrain;            
+            tile.tileInfo.terrain = randomTerrain;
+
+            if (tile.tileInfo.terrain.isBlocking)
+            {
+                tile.blockingModel.SetActive(true);
+            }
         }
     }
     #endregion

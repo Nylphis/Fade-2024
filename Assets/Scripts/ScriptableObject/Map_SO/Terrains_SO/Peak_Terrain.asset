@@ -16,4 +16,5 @@ MonoBehaviour:
     terrainType: 3
     dangerValue: 1
     crossingValue: 5
-  terrainColor: {r: 0.5849056, g: 0.5849056, b: 0.5849056, a: 1}
+  terrainColor: {r: 0.16037738, g: 0.16037738, b: 0.16037738, a: 1}
+  isBlocking: 1

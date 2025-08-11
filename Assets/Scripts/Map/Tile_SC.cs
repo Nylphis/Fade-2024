@@ -6,17 +6,19 @@ public class Tile_SC : MonoBehaviour
     public Tile_C tileInfo;
     [Space]
     [SerializeField] public List<Tile_SC> adjacentTiles = new List<Tile_SC>();
+    public List<GameObject> detectedCubes = new List<GameObject>();
 
     [Header("Managers")]
     public Deplacement_SC deplacement;
     public MapGeneration_SC mapGeneration;
     FogOfWar_SC fogOfWar;
 
-    [Header("Sprites")]
+    [Header("Child objects")]
     public SpriteRenderer mainSprite;
     public SpriteRenderer highlightedSprite;
     public SpriteRenderer CloudedSprite;
     public SpriteRenderer GreyedSprite;
+    public GameObject blockingModel;
 
     [Space]
     public bool isSliced = false;    
@@ -89,11 +91,19 @@ public class Tile_SC : MonoBehaviour
         {
             gameObject.layer = LayerMask.NameToLayer("Default");//se rend invisible pour la circle overlap
             GreyedSprite.gameObject.SetActive(false);
-            fogOfWar.checkVisibility.AddListener(CheckVisibility);
+            fogOfWar.checkVisibility.AddListener(CheckDistanceVisibility);
         }
     }
 
-    void CheckVisibility()
+    public void ViewCubeVerification()
+    {
+        if (detectedCubes.Count >= fogOfWar.minCubeToReveal || detectedCubes.Contains(blockingModel))
+        {
+            SetClouded(false);
+        }
+    }
+
+    void CheckDistanceVisibility()
     {
         float distanceToParty = Vector3.Distance(deplacement.partyObject.transform.position , transform.position);    
         if (distanceToParty > (fogOfWar.detectionRange * 1.5f))//si la tuile est trop loin alors elle se grise 
