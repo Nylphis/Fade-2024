@@ -14,32 +14,36 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   jobName: Ranger
   craftableObjects: []
-  jobDices:
-  - diceID: 
-    diceFaces:
+  jobCryptexRows:
+  - cryptexRowID: 
+    cryptexRowGO: {fileID: 0}
+    cryptexSlots: []
+    cryptexFace:
+    - faceID: 0
+      faceType: 3
     - faceID: 1
       faceType: 3
     - faceID: 2
       faceType: 3
     - faceID: 3
-      faceType: 3
+      faceType: 0
     - faceID: 4
       faceType: 0
     - faceID: 5
-      faceType: 0
-    - faceID: 6
       faceType: 1
-  - diceID: 
-    diceFaces:
+  - cryptexRowID: 
+    cryptexRowGO: {fileID: 0}
+    cryptexSlots: []
+    cryptexFace:
+    - faceID: 0
+      faceType: 3
     - faceID: 1
       faceType: 3
     - faceID: 2
       faceType: 3
     - faceID: 3
-      faceType: 3
+      faceType: 0
     - faceID: 4
       faceType: 0
     - faceID: 5
-      faceType: 0
-    - faceID: 6
       faceType: 1

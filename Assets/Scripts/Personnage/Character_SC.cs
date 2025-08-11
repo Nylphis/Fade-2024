@@ -20,7 +20,7 @@ public class Identity_SC : MonoBehaviour
     [FoldoutGroup("Identity")] public Color identitySecondaryColor;
     [FoldoutGroup("Identity")] public Sprite identityPattern;
     
-    [FoldoutGroup("Identity/Appearence")] public Appearance_SC physicalAppearance;
+    [FoldoutGroup("Identity/Appearence")] public Appearance_SO physicalAppearance;
     [FoldoutGroup("Identity/Appearence")] public GameObject eyes;
     [FoldoutGroup("Identity/Appearence")] public GameObject ears;
     [FoldoutGroup("Identity/Appearence")] public GameObject body;
@@ -45,7 +45,7 @@ public class Character_SC : Identity_SC
     [FoldoutGroup("Character")] public List<CryptexRow_SC> characterCryptexRows;
     [FoldoutGroup("Character")] public Job_SO characterJob;
     [FoldoutGroup("Character")] public int jobLevel;
-    [FoldoutGroup("Character")] public List<Feat_SC> characterFeat;
+    [FoldoutGroup("Character")] public List<Feat_S0> characterFeat;
     
     [FoldoutGroup("Character/Stats")] [Header("Potentials")]
     [FoldoutGroup("Character/Stats")] public int agility;

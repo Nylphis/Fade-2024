@@ -19,5 +19,5 @@ public class Species_SO : ScriptableObject
     public gender speciesGender;
     [ShowInInspector] public List<GenreNoms> characterNames; // liste qui combine genres et noms
     [ShowInInspector] public List<CryptexRow_SC> speciesCryptexRows;
-    public Appearance_SC speciesAppearances;
+    public Appearance_SO speciesAppearances;
 }
