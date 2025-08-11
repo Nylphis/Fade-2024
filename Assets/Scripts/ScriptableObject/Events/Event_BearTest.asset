@@ -24,7 +24,7 @@ MonoBehaviour:
     optionalText:
     - La peur paralyse vos compagnons les plus sensibles
     - "En prennant le temps de regarder, vous appercevez un pendentif autour du cou
-      de l'animal. Il \xE0 l'air d'un grande valeur."
+      de l'animal. Il \xE0 l'air d'une grande valeur."
     specificCard:
     - cardName: Contourner
       descrition: "Contourner discr\xE8tement l\u2019ours"
@@ -78,4 +78,8 @@ MonoBehaviour:
       - Pillage
     optionnalTriggers: []
     optionalText: []
-    specificCard: []
+    specificCard:
+    - cardName: Fin
+      descrition: "Mettre fin \xE0 l'\xE9vennement"
+      triggersGenerated: []
+      triggersRequired: []

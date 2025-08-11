@@ -35,6 +35,6 @@ public class CardDisplay_SC : MonoBehaviour
 
     public void OnClick()
     {
-        eventManager.UseCard(card.cardName);
+        eventManager.UseCard(card);
     }
 }
