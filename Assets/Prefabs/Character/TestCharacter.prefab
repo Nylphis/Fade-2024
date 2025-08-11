@@ -359,7 +359,7 @@ GameObject:
   - component: {fileID: 5983933851706708546}
   - component: {fileID: 7576534871725279018}
   m_Layer: 0
-  m_Name: Cyptex
+  m_Name: Cryptex
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -910,6 +910,7 @@ MonoBehaviour:
   characterCryptexRows: []
   characterJob: {fileID: 0}
   jobLevel: 0
+  characterFeat: []
   agility: 0
   constitution: 0
   knowledge: 0

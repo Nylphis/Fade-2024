@@ -34,13 +34,13 @@ MonoBehaviour:
     cryptexSlots: []
     cryptexFace:
     - faceID: 0
-      faceType: 0
-    - faceID: 1
-      faceType: 1
-    - faceID: 2
-      faceType: 2
-    - faceID: 3
       faceType: 3
+    - faceID: 1
+      faceType: 3
+    - faceID: 2
+      faceType: 1
+    - faceID: 3
+      faceType: 1
     - faceID: 4
       faceType: 4
     - faceID: 5
@@ -50,13 +50,13 @@ MonoBehaviour:
     cryptexSlots: []
     cryptexFace:
     - faceID: 0
-      faceType: 0
-    - faceID: 1
-      faceType: 1
-    - faceID: 2
-      faceType: 2
-    - faceID: 3
       faceType: 3
+    - faceID: 1
+      faceType: 3
+    - faceID: 2
+      faceType: 1
+    - faceID: 3
+      faceType: 1
     - faceID: 4
       faceType: 4
     - faceID: 5

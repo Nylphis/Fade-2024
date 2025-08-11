@@ -3340,7 +3340,7 @@ GameObject:
   - component: {fileID: 1363520934147063806}
   - component: {fileID: 3875056509097603175}
   m_Layer: 0
-  m_Name: Cyptex
+  m_Name: OLD_Cryptex
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

@@ -88,7 +88,7 @@ public class Character_SC : Identity_SC
         ClearLuckHungerAndMoney();
         CalculatePotentials();
         CalculateStatistics();
-        CalculateLuckAndHunger();
+        CalculateLuckHungerAndMoney();
     }
     
     private void CalculatePotentials()
@@ -131,7 +131,8 @@ public class Character_SC : Identity_SC
         baseInitiative = 3 + agility + perception;
     }
 
-    private void CalculateLuckAndHunger()
+    // Ces trois caractéristiques découlent de valeurs aléatoires, elles sont donc gérées à part
+    private void CalculateLuckHungerAndMoney()
     {
         Random rng = new Random();
         luck = (rng.Next(-10, 10) + rng.Next(-10, 10) + rng.Next(-10, 10)) / 3;
@@ -154,6 +155,8 @@ public class Character_SC : Identity_SC
                 hunger = (rng.Next(5, 11) + rng.Next(5, 11) + rng.Next(5, 11)) / 3;
                 break;
         }
+
+        money = rng.Next(80, 120);
     }
 
     private void ClearPotentials() //Remet les valeurs des potentiels à zéro

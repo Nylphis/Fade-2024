@@ -42,11 +42,10 @@ public class CryptexManager_SC : MonoBehaviour
     }
 
     [Button(ButtonSizes.Large)]
-    private void Setup()
+    public void Setup()
     {
         character = GetComponentInParent<Character_SC>();
         GenerateRowObjects();
-        //GetRows();
     }
 
     // Générère autant d'objet "CryptexRowManager_SC" qu'il y a de "CryptexRow_SC" dans la fiche de personnage et détruit les anciens
@@ -64,7 +63,7 @@ public class CryptexManager_SC : MonoBehaviour
             
             //Incrémentation de la position du row
             Vector3 newPosition = new Vector3(transform.position.x + spaceBetweenRows, transform.position.y, transform.position.z);
-            newCryptexRowManager.transform.localPosition = newPosition;
+            newCryptexRowManager.transform.position = newPosition;
             spaceBetweenRows += 7;
             
             newCryptexRowManager.Setup();

@@ -58,6 +58,8 @@ public class CharacterGenerator_SC : MonoBehaviour
             CryptexSetup();
             DefineFeats();
             newCharacterSheet.ResetAllBaseValue();
+            newCharacterSheet.gameObject.name = newCharacterSheet.characterName;
+            newCharacterSheet.cryptexManager.Setup();
             newCharacterSheet = null;
         }
         // Définit de façon aléatoire les paramètres généraux d'espèce, d'apparence et de fiche de personnage
@@ -192,6 +194,8 @@ public class CharacterGenerator_SC : MonoBehaviour
             CryptexSetup();
             DefineFeats();
             newCharacterSheet.ResetAllBaseValue();
+            newCharacterSheet.gameObject.name = newCharacterSheet.characterName;
+            newCharacterSheet.cryptexManager.Setup();
             newCharacterSheet = null;
         }
 

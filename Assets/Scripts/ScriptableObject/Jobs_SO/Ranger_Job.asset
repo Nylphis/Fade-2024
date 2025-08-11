@@ -28,7 +28,7 @@ MonoBehaviour:
     - faceID: 3
       faceType: 0
     - faceID: 4
-      faceType: 0
+      faceType: 2
     - faceID: 5
       faceType: 1
   - cryptexRowID: 
@@ -44,6 +44,6 @@ MonoBehaviour:
     - faceID: 3
       faceType: 0
     - faceID: 4
-      faceType: 0
+      faceType: 2
     - faceID: 5
       faceType: 1

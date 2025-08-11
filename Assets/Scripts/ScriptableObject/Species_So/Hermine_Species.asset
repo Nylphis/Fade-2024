@@ -34,31 +34,31 @@ MonoBehaviour:
     cryptexSlots: []
     cryptexFace:
     - faceID: 0
-      faceType: 0
+      faceType: 1
     - faceID: 1
       faceType: 1
     - faceID: 2
-      faceType: 2
+      faceType: 1
     - faceID: 3
       faceType: 3
     - faceID: 4
-      faceType: 4
+      faceType: 3
     - faceID: 5
-      faceType: 5
+      faceType: 0
   - cryptexRowID: 
     cryptexRowGO: {fileID: 0}
     cryptexSlots: []
     cryptexFace:
     - faceID: 0
-      faceType: 0
+      faceType: 1
     - faceID: 1
       faceType: 1
     - faceID: 2
-      faceType: 2
+      faceType: 1
     - faceID: 3
       faceType: 3
     - faceID: 4
-      faceType: 4
+      faceType: 3
     - faceID: 5
-      faceType: 5
+      faceType: 0
   speciesAppearances: {fileID: 11400000, guid: 046619fd88b029e49958d95d96703d0b, type: 2}

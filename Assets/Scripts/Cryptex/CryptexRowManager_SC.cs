@@ -201,13 +201,6 @@ public class CryptexRowManager_SC : MonoBehaviour
     
     #endregion
     
-    //crée un row fonctionnel (cette étape peut être sautée, mais il faudra alors setup le row à la main dans l'éditeur
-    [Button(ButtonSizes.Large)]
-    private void AddNewFace()
-    {
-        cryptexRow.cryptexFace.Add(new CryptexRow_SC.CryptexFace {faceID = cryptexRow.cryptexFace.Count + 1, faceType = CryptexRow_SC.CryptexFace.FaceType.Agility});
-    }
-    
     //retourne l'index de la face supérieur des cercles de cryptex
     [Button(ButtonSizes.Large)]
     public GameObject CalculateFaceResult()
