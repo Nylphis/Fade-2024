@@ -7,6 +7,22 @@ public class CryptexManager_SC : MonoBehaviour
 {
     #region Variables
 
+    private Character_SC character;
+    
+    [Header("CryptexRowsManagment")]
+    public GameObject undefinedCryptexRow;
+    public CryptexRowManager_SC newCryptexRowManager;
+    [SerializeField] private List<CryptexRowManager_SC> cryptexRows;
+    private int spaceBetweenRows;
+
+    [Header("RotationParameters")]
+    public int minRowTurns = 3;
+    public int maxRowTurns = 10;
+    public float minTurnDuration = 2f;
+    public float maxTurnDuration = 6f;
+    public AnimationCurve accelerationCurve;
+    
+    [Header("CryptexFacesSprites")]
     public Sprite agilityFaceSprite;
     public Sprite constitutionFaceSprite;
     public Sprite knowledgeFaceSprite;
@@ -14,17 +30,9 @@ public class CryptexManager_SC : MonoBehaviour
     public Sprite strenghFaceSprite;
     public Sprite willpowerFaceSprite;
     
-    [SerializeField] private List<GameObject> cryptexRows;
-
+    [Header("FacesResults")]
     [ShowInInspector, DictionaryDrawerSettings(KeyLabel = "RowID", ValueLabel = "RowFaceValue")]
     private Dictionary<string, GameObject> cryptexWinningFaces = new Dictionary<string, GameObject>() { {"DefaultID", null} };
-
-    public int minRowTurns = 3;
-    public int maxRowTurns = 10;
-    public float minTurnDuration = 2f;
-    public float maxTurnDuration = 6f;
-
-    public AnimationCurve accelerationCurve;
 
     #endregion
     
@@ -33,20 +41,46 @@ public class CryptexManager_SC : MonoBehaviour
         Setup();
     }
 
+    [Button(ButtonSizes.Large)]
     private void Setup()
     {
-        GetRows();
+        character = GetComponentInParent<Character_SC>();
+        GenerateRowObjects();
+        //GetRows();
     }
 
-    private void GetRows() // Récupère les colonnes en enfant du cryptex
+    // Générère autant d'objet "CryptexRowManager_SC" qu'il y a de "CryptexRow_SC" dans la fiche de personnage et détruit les anciens
+    private void GenerateRowObjects()
     {
         cryptexRows.Clear();
-        if (gameObject.transform.childCount > 0)
+        spaceBetweenRows = 0;
+        foreach (var cryptexRow in character.characterCryptexRows)
         {
-            for (int i = 0; i < gameObject.transform.childCount; i++)
-            {
-                cryptexRows.Add(transform.GetChild(i).gameObject);
-            }
+            newCryptexRowManager = null;
+            newCryptexRowManager = Instantiate(undefinedCryptexRow.GetComponent<CryptexRowManager_SC>(), transform);
+            newCryptexRowManager.cryptexRow = new CryptexRow_SC(cryptexRow); //crée un nouveau cryptexRow identique à celui de la fiche de perso, sans pour autant lui être relié (évite les problèmes en cas de destruction de l'objet)
+            newCryptexRowManager.name = cryptexRow.cryptexRowID;
+            cryptexRows.Add(newCryptexRowManager);
+            
+            //Incrémentation de la position du row
+            Vector3 newPosition = new Vector3(transform.position.x + spaceBetweenRows, transform.position.y, transform.position.z);
+            newCryptexRowManager.transform.localPosition = newPosition;
+            spaceBetweenRows += 7;
+            
+            newCryptexRowManager.Setup();
+        }
+    }
+
+    [Button(ButtonSizes.Large)]
+    // Actualise les valeurs des rows déjà généré pour qu'ils correspondent aux valeurs de la fiche de personnage
+    private void UpdateCryptexRows()
+    {
+        foreach (var cryptexRow in cryptexRows)
+        {
+            CryptexRow_SC tempRow = character.characterCryptexRows.Find((x) => x.cryptexRowID == cryptexRow.cryptexRow.cryptexRowID);
+            cryptexRow.cryptexRow = new CryptexRow_SC(tempRow);
+            cryptexRow.gameObject.name = tempRow.cryptexRowID;
+            cryptexRow.Setup();
         }
     }
 

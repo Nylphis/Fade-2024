@@ -29,9 +29,9 @@ public class CryptexRowManager_SC : MonoBehaviour
 
     #region Setup
 
-    private void Setup()
+    [Button(ButtonSizes.Large)]
+    public void Setup()
     {
-        cryptexManager = gameObject.GetComponentInParent<CryptexManager_SC>();
         
         InitialiseRow();
         GetAllSlots();
@@ -40,7 +40,8 @@ public class CryptexRowManager_SC : MonoBehaviour
     }
     private void InitialiseRow()
     {
-        cryptexRow = new CryptexRow_SC{cryptexRowID = gameObject.name, cryptexRowGO = gameObject};
+        cryptexManager = gameObject.GetComponentInParent<CryptexManager_SC>();
+        cryptexRow.cryptexRowGO = gameObject;
     }
 
     // récupère les gameObject "slots" pour les ajouter à la liste "CryptexRow_SC.cryptexSlots" (/!\ dépend de la position des enfants de l'objet)
@@ -159,8 +160,6 @@ public class CryptexRowManager_SC : MonoBehaviour
             LoadFaceSprite(slotSC);
         }
     }
-    
-    #endregion
 
     // Update les sprites en fonction du type de la face
     private void LoadFaceSprite(CryptexSlot_SC slot)
@@ -199,6 +198,8 @@ public class CryptexRowManager_SC : MonoBehaviour
             break;
         }
     }
+    
+    #endregion
     
     //crée un row fonctionnel (cette étape peut être sautée, mais il faudra alors setup le row à la main dans l'éditeur
     [Button(ButtonSizes.Large)]

@@ -57,7 +57,7 @@ public class CharacterGenerator_SC : MonoBehaviour
             RandomCaracteristicSetup();
             CryptexSetup();
             DefineFeats();
-            newCharacterSheet.RefreshPotentials();
+            newCharacterSheet.ResetAllBaseValue();
             newCharacterSheet = null;
         }
         // Définit de façon aléatoire les paramètres généraux d'espèce, d'apparence et de fiche de personnage
@@ -191,7 +191,7 @@ public class CharacterGenerator_SC : MonoBehaviour
             DefinedCaracteristicSetup();
             CryptexSetup();
             DefineFeats();
-            newCharacterSheet.RefreshPotentials();
+            newCharacterSheet.ResetAllBaseValue();
             newCharacterSheet = null;
         }
 
@@ -305,7 +305,7 @@ public class CharacterGenerator_SC : MonoBehaviour
             foreach (var cryptexRow in newCharacterSheet.actualSpecies.speciesCryptexRows)
             {
                 CryptexRow_SC newCryptexRow = new CryptexRow_SC(cryptexRow);
-                newCryptexRow.cryptexRowID = "speciesCryptexRow" + newCharacterSheet.actualSpecies.speciesCryptexRows.IndexOf(cryptexRow);
+                newCryptexRow.cryptexRowID = "SpeciesCryptexRow" + newCharacterSheet.actualSpecies.speciesCryptexRows.IndexOf(cryptexRow);
                 newCharacterSheet.characterCryptexRows.Add(newCryptexRow);
             }
         }
@@ -318,7 +318,7 @@ public class CharacterGenerator_SC : MonoBehaviour
             foreach (var cryptexRow in newCharacterSheet.characterJob.jobCryptexRows)
             {
                 CryptexRow_SC newCryptexRow = new CryptexRow_SC(cryptexRow);
-                newCryptexRow.cryptexRowID = "jobCryptexRow" + newCharacterSheet.characterJob.jobCryptexRows.IndexOf(cryptexRow);
+                newCryptexRow.cryptexRowID = "JobCryptexRow" + newCharacterSheet.characterJob.jobCryptexRows.IndexOf(cryptexRow);
                 newCharacterSheet.characterCryptexRows.Add(newCryptexRow);
             }
         }

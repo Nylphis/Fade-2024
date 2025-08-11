@@ -266,13 +266,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 601033498271132915}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.62932044, y: 0, z: 0, w: 0.777146}
+  m_LocalRotation: {x: 0.58778524, y: 0, z: 0, w: 0.809017}
   m_LocalPosition: {x: 0, y: 9.12, z: -2.94}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 672905067221174806}
-  m_LocalEulerAnglesHint: {x: 78, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 72, y: 0, z: 0}
 --- !u!212 &4770019433708341223
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -2040,13 +2040,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5277990439732594186}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.62932044, y: 0, z: 0, w: 0.777146}
+  m_LocalRotation: {x: 0.58778524, y: 0, z: 0, w: 0.809017}
   m_LocalPosition: {x: 0, y: 9.12, z: -2.94}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 905860947914331864}
-  m_LocalEulerAnglesHint: {x: 78, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 72, y: 0, z: 0}
 --- !u!212 &4235281518316883069
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -2731,13 +2731,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7098001802464130326}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.62932044, y: 0, z: 0, w: 0.777146}
+  m_LocalRotation: {x: 0.58778524, y: 0, z: 0, w: 0.809017}
   m_LocalPosition: {x: 0, y: 9.12, z: -2.94}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 3263036789620448400}
-  m_LocalEulerAnglesHint: {x: 78, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 72, y: 0, z: 0}
 --- !u!212 &1576292912378484194
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -3376,14 +3376,77 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9394dad945ae9264196412cb81c9d5b2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  undefinedCryptexRow: {fileID: 6123542085037042536, guid: ae3044f7c0ae72a49bd21522ee489317, type: 3}
+  newCryptexRow:
+    cryptexRowID: 
+    cryptexRowGO: {fileID: 0}
+    cryptexSlots: []
+    cryptexFace:
+    - faceID: 0
+      faceType: 0
+    - faceID: 1
+      faceType: 1
+    - faceID: 2
+      faceType: 2
+    - faceID: 3
+      faceType: 3
+    - faceID: 4
+      faceType: 4
+    - faceID: 5
+      faceType: 5
+  cryptexRows: []
+  minRowTurns: 2
+  maxRowTurns: 4
+  minTurnDuration: 2
+  maxTurnDuration: 4
+  accelerationCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 2
+      outSlope: 2
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.14223558
+      value: 0.59122694
+      inSlope: 3.4604144
+      outSlope: 3.4604144
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.38682047
+      outWeight: 0.08067537
+    - serializedVersion: 3
+      time: 0.34142908
+      value: 0.91150373
+      inSlope: 0.45706195
+      outSlope: 0.45706195
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.11392592
+      outWeight: 0.08390792
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
   agilityFaceSprite: {fileID: -1128906401, guid: 0dac2814837511a44a26a5d672f1a499, type: 3}
   constitutionFaceSprite: {fileID: 1228078000, guid: c6362517ab2f4db4aa95b98520bed589, type: 3}
   knowledgeFaceSprite: {fileID: 341720421, guid: ae1915a0105bf9a479da85daac8c0069, type: 3}
   perceptionFaceSprite: {fileID: -1913430069, guid: e24516bff9666f64486790db0408088d, type: 3}
   strenghFaceSprite: {fileID: 1776622594, guid: 38cb818979c458d489d8c2f9e40c2208, type: 3}
   willpowerFaceSprite: {fileID: 175686995, guid: 9fa38255261d5fa4782ee8a6e3402231, type: 3}
-  cryptexRows:
-  - {fileID: 0}
 --- !u!1 &9012269029251854621
 GameObject:
   m_ObjectHideFlags: 0
