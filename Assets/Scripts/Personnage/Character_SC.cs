@@ -59,14 +59,14 @@ public class Character_SC : Identity_SC
     [FoldoutGroup("Character/Stats")] [Header("Statistiques")]
     [FoldoutGroup("Character/Stats")] public int baseEndurance;
     [FoldoutGroup("Character/Stats")] public int actualEndurance;
-    [FoldoutGroup("Character/Stats")] public int BaseArmor;
+    [FoldoutGroup("Character/Stats")] public int baseArmor;
     [FoldoutGroup("Character/Stats")] public int actualArmor;
-    [FoldoutGroup("Character/Stats")] public int BaseMoral;
-    [FoldoutGroup("Character/Stats")] public int ActualMoral;
+    [FoldoutGroup("Character/Stats")] public int baseMoral;
+    [FoldoutGroup("Character/Stats")] public int actualMoral;
     [FoldoutGroup("Character/Stats")] public int baseSpeed;
-    [FoldoutGroup("Character/Stats")] public int ActualSpeed;
-    [FoldoutGroup("Character/Stats")] public int BaseCarryCapacity;
-    [FoldoutGroup("Character/Stats")] public int ActualCarryCapacity;
+    [FoldoutGroup("Character/Stats")] public int actualSpeed;
+    [FoldoutGroup("Character/Stats")] public int baseCarryCapacity;
+    [FoldoutGroup("Character/Stats")] public int actualCarryCapacity;
     [FoldoutGroup("Character/Stats")] public int baseInitiative;
     [FoldoutGroup("Character/Stats")] public int actualInitiative;
     
@@ -125,9 +125,9 @@ public class Character_SC : Identity_SC
     private void CalculateStatistics()
     {
         baseEndurance = 20 + constitution;
-        BaseMoral = 10 + (willpower / 2);
+        baseMoral = 10 + (willpower / 2);
         baseSpeed = 10 + agility;
-        BaseCarryCapacity = 4 + (strength / 2);
+        baseCarryCapacity = 4 + (strength / 2);
         baseInitiative = 3 + agility + perception;
     }
 
@@ -168,10 +168,10 @@ public class Character_SC : Identity_SC
     private void ClearStats() // Remet les valeurs statistiques à zéro
     {
         baseEndurance = 0;
-        BaseArmor = 0;
-        BaseMoral = 0;
+        baseArmor = 0;
+        baseMoral = 0;
         baseSpeed = 0;
-        BaseCarryCapacity = 0;
+        baseCarryCapacity = 0;
         baseInitiative = 0;
     }
 
@@ -180,6 +180,32 @@ public class Character_SC : Identity_SC
         luck = 0;
         hunger = 0;
         money = 0;
+    }
+
+    #endregion
+
+    #region Update actual values
+
+    [Button(ButtonSizes.Large)]
+    private void UpdateActualValues()
+    {
+        actualEndurance += baseEndurance;
+        actualArmor += baseArmor;
+        actualMoral += baseMoral;
+        actualSpeed += baseSpeed;
+        actualCarryCapacity += baseCarryCapacity;
+        actualInitiative += baseInitiative;
+    }
+
+    [Button(ButtonSizes.Large)]
+    private void ClearActualValues()
+    {
+        actualEndurance = 0;
+        actualArmor = 0;
+        actualMoral = 0;
+        actualSpeed = 0;
+        actualCarryCapacity = 0;
+        actualInitiative = 0;
     }
 
     #endregion
