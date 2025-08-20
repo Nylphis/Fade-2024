@@ -75,6 +75,9 @@ public class Character_SC : Identity_SC
     [FoldoutGroup("Character/Stats")] public int hunger;
     [FoldoutGroup("Character/Stats")] public int money;
     
+    [FoldoutGroup("Character/Inventory")] [Header("Inventory")]
+    [FoldoutGroup("Character/Inventory")] public Inventory_SC inventory;
+    
     #endregion
 
     // Recalcule toutes les valeurs de base du personnage
@@ -89,6 +92,8 @@ public class Character_SC : Identity_SC
         CalculatePotentials();
         CalculateStatistics();
         CalculateLuckHungerAndMoney();
+        
+        inventory = new Inventory_SC();
     }
     
     private void CalculatePotentials()
