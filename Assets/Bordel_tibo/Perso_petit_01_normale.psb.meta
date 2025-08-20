@@ -95,28 +95,6 @@ ScriptedImporter:
     spritePosition: {x: 0, y: 0}
   multiSpriteImportData: []
   layeredSpriteImportData:
-  - name: bouclier
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    customData: 
-    rect:
-      serializedVersion: 2
-      x: 302
-      y: 154
-      width: 118
-      height: 101
-    spriteID: 4058997512952c74eae582be15f42ef5
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 302, y: 153}
-    spritePosition: {x: 213, y: 170}
   - name: grigri oreille
     originalName: 
     pivot: {x: 0.5, y: 0.5}
@@ -125,8 +103,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 368
-      y: 322
+      x: 100
+      y: 819
       width: 28
       height: 27
     spriteID: f5ab7543770c619459ded607d71bfc32
@@ -137,7 +115,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 368, y: 322}
+    uvTransform: {x: 100, y: 819}
     spritePosition: {x: 224, y: 335}
   - name: oreille av
     originalName: 
@@ -147,8 +125,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 682
-      y: 4
+      x: 4
+      y: 664
       width: 91
       height: 92
     spriteID: 7930bef74cff6a941af7947286cb960d
@@ -159,7 +137,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 682, y: 4}
+    uvTransform: {x: 4, y: 664}
     spritePosition: {x: 236, y: 324}
   - name: epaulette av
     originalName: 
@@ -169,8 +147,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 255
-      y: 265
+      x: 150
+      y: 337
       width: 51
       height: 47
     spriteID: df8979da8b4ba4943be65f8420d2bbdc
@@ -181,7 +159,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 255, y: 265}
+    uvTransform: {x: 150, y: 337}
     spritePosition: {x: 251, y: 263}
   - name: cou av
     originalName: 
@@ -191,8 +169,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 796
-      y: 143
+      x: 364
+      y: 4
       width: 85
       height: 61
     spriteID: 42137e497d175de47ab82723fff9670f
@@ -203,7 +181,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 796, y: 143}
+    uvTransform: {x: 364, y: 4}
     spritePosition: {x: 263, y: 265}
   - name: couvre chef av
     originalName: 
@@ -235,8 +213,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 291
-      y: 320
+      x: 485
+      y: 144
       width: 15
       height: 14
     spriteID: e1c81b52f9b626a46a069055cc0d83aa
@@ -247,7 +225,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 291, y: 320}
+    uvTransform: {x: 485, y: 144}
     spritePosition: {x: 339, y: 311}
   - name: oeil arr
     originalName: 
@@ -257,8 +235,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 232
-      y: 317
+      x: 340
+      y: 111
       width: 9
       height: 14
     spriteID: e8a5fb4864bf1c642a7854720b89dded
@@ -269,7 +247,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 232, y: 317}
+    uvTransform: {x: 340, y: 111}
     spritePosition: {x: 384, y: 311}
   - name: tete
     originalName: 
@@ -279,8 +257,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 569
-      y: 4
+      x: 4
+      y: 554
       width: 105
       height: 102
     spriteID: bef6093e11f21ba4e9514e94fa6e1597
@@ -291,7 +269,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 569, y: 4}
+    uvTransform: {x: 4, y: 554}
     spritePosition: {x: 289, y: 277}
   - name: couvre chef arr
     originalName: 
@@ -301,8 +279,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 877
-      y: 4
+      x: 4
+      y: 854
       width: 67
       height: 87
     spriteID: a733080bdc8673b42a370f47ee1740e4
@@ -313,7 +291,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 877, y: 4}
+    uvTransform: {x: 4, y: 854}
     spritePosition: {x: 341, y: 285}
   - name: oreille arr
     originalName: 
@@ -323,8 +301,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 135
-      y: 265
+      x: 150
+      y: 249
       width: 46
       height: 80
     spriteID: c12466c4545bf6f42aecdc20b286a5ef
@@ -335,7 +313,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 135, y: 265}
+    uvTransform: {x: 150, y: 249}
     spritePosition: {x: 347, y: 340}
   - name: coude av
     originalName: 
@@ -345,8 +323,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 781
-      y: 94
+      x: 213
+      y: 214
       width: 59
       height: 41
     spriteID: 4011a9ec0c5c6124496ef9c30bcd50e6
@@ -357,7 +335,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 781, y: 94}
+    uvTransform: {x: 213, y: 214}
     spritePosition: {x: 236, y: 231}
   - name: bras av
     originalName: 
@@ -367,8 +345,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 442
-      y: 143
+      x: 4
+      y: 949
       width: 81
       height: 68
     spriteID: 612d921b6416780418b9f3cc3eb081a5
@@ -379,7 +357,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 441, y: 143}
+    uvTransform: {x: 3, y: 949}
     spritePosition: {x: 232, y: 233}
   - name: gant av
     originalName: 
@@ -389,8 +367,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 652
-      y: 172
+      x: 103
+      y: 664
       width: 37
       height: 39
     spriteID: f1dad069a426460439d2a6a67fb8d824
@@ -401,7 +379,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 652, y: 172}
+    uvTransform: {x: 103, y: 664}
     spritePosition: {x: 248, y: 189}
   - name: av bras av
     originalName: 
@@ -411,8 +389,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 368
-      y: 265
+      x: 150
+      y: 392
       width: 44
       height: 49
     spriteID: 38bad2d31f3099d47b6818ddf2e01ba4
@@ -423,7 +401,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 368, y: 265}
+    uvTransform: {x: 150, y: 392}
     spritePosition: {x: 246, y: 212}
   - name: Bras avant
     originalName: 
@@ -433,7 +411,7 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 952
+      x: 302
       y: 4
       width: 54
       height: 99
@@ -445,7 +423,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 952, y: 4}
+    uvTransform: {x: 302, y: 4}
     spritePosition: {x: 251, y: 195}
   - name: grigri cou
     originalName: 
@@ -455,8 +433,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 966
-      y: 143
+      x: 457
+      y: 4
       width: 49
       height: 50
     spriteID: 1d5a5529bbd360a43876e96b48e1be9d
@@ -467,7 +445,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 966, y: 143}
+    uvTransform: {x: 457, y: 4}
     spritePosition: {x: 318, y: 238}
   - name: objet ceinture
     originalName: 
@@ -477,8 +455,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 314
-      y: 265
+      x: 93
+      y: 949
       width: 46
       height: 47
     spriteID: f2254eab348493e4ea73095da974ce61
@@ -489,7 +467,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 314, y: 264}
+    uvTransform: {x: 93, y: 948}
     spritePosition: {x: 219, y: 184}
   - name: boucle ceinture
     originalName: 
@@ -499,8 +477,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 682
-      y: 104
+      x: 150
+      y: 639
       width: 30
       height: 31
     spriteID: 8fb984821d34f2c4190dd9a1f8d85ea2
@@ -511,7 +489,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 682, y: 104}
+    uvTransform: {x: 150, y: 639}
     spritePosition: {x: 318, y: 194}
   - name: ceinture
     originalName: 
@@ -521,8 +499,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 531
-      y: 172
+      x: 213
+      y: 173
       width: 113
       height: 33
     spriteID: ed82fefb7f8db00489f52d031c16ed98
@@ -533,7 +511,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 531, y: 172}
+    uvTransform: {x: 213, y: 173}
     spritePosition: {x: 242, y: 198}
   - name: habit
     originalName: 
@@ -543,8 +521,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 302
-      y: 4
+      x: 4
+      y: 265
       width: 132
       height: 142
     spriteID: 358c7c73ef4e9e4478f6f82a6d75eb17
@@ -555,7 +533,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 302, y: 4}
+    uvTransform: {x: 4, y: 265}
     spritePosition: {x: 231, y: 169}
   - name: Bloc torse
     originalName: 
@@ -587,8 +565,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 889
-      y: 143
+      x: 364
+      y: 73
       width: 69
       height: 57
     spriteID: a7dc8c1a7f41f1244b7ec8cf3c497ab5
@@ -599,7 +577,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 889, y: 143}
+    uvTransform: {x: 364, y: 73}
     spritePosition: {x: 305, y: 264}
   - name: doigt milieu
     originalName: 
@@ -609,8 +587,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 314
-      y: 320
+      x: 302
+      y: 111
       width: 30
       height: 20
     spriteID: 6f9c501967831134d9ce835c864ffd59
@@ -621,7 +599,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 314, y: 320}
+    uvTransform: {x: 302, y: 111}
     spritePosition: {x: 221, y: 102}
   - name: doigt gauche
     originalName: 
@@ -631,8 +609,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 986
-      y: 111
+      x: 117
+      y: 554
       width: 24
       height: 18
     spriteID: f583abe9b1a25ab4ba0cdf192fd246c8
@@ -643,7 +621,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 986, y: 111}
+    uvTransform: {x: 117, y: 554}
     spritePosition: {x: 210, y: 104}
   - name: doigt droite
     originalName: 
@@ -653,8 +631,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 952
-      y: 111
+      x: 150
+      y: 715
       width: 26
       height: 18
     spriteID: 2e6cbddddaf4d394bbfbc37c20137770
@@ -665,7 +643,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 952, y: 111}
+    uvTransform: {x: 150, y: 715}
     spritePosition: {x: 238, y: 103}
   - name: pied av
     originalName: 
@@ -675,8 +653,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 529
-      y: 265
+      x: 100
+      y: 764
       width: 41
       height: 47
     spriteID: 27a086f3229cb0d478c6c912c9d1d068
@@ -687,7 +665,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 529, y: 265}
+    uvTransform: {x: 100, y: 764}
     spritePosition: {x: 220, y: 108}
   - name: Cuisse arr
     originalName: 
@@ -697,8 +675,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 781
-      y: 4
+      x: 4
+      y: 764
       width: 88
       height: 82
     spriteID: a04356ed6f013314d8acc01c4423d71a
@@ -709,7 +687,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 781, y: 4}
+    uvTransform: {x: 4, y: 764}
     spritePosition: {x: 287, y: 124}
   - name: Pied arr
     originalName: 
@@ -719,8 +697,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 189
-      y: 265
+      x: 441
+      y: 73
       width: 58
       height: 44
     spriteID: 98956afb02f4b0c4e941a64d0eaf08ad
@@ -731,7 +709,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 189, y: 265}
+    uvTransform: {x: 441, y: 73}
     spritePosition: {x: 311, y: 101}
   - name: doigt milieu
     originalName: 
@@ -741,8 +719,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 720
-      y: 104
+      x: 451
+      y: 144
       width: 26
       height: 19
     spriteID: b067de52e612e5f4d85630faf731043f
@@ -753,7 +731,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 720, y: 104}
+    uvTransform: {x: 451, y: 144}
     spritePosition: {x: 353, y: 104}
   - name: doigt droite
     originalName: 
@@ -763,8 +741,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 255
-      y: 320
+      x: 415
+      y: 144
       width: 28
       height: 20
     spriteID: d15c5d012af47254988625e6acf6bc4c
@@ -775,7 +753,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 255, y: 320}
+    uvTransform: {x: 415, y: 144}
     spritePosition: {x: 366, y: 104}
   - name: gant av arr
     originalName: 
@@ -785,8 +763,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 420
-      y: 316
+      x: 103
+      y: 711
       width: 36
       height: 33
     spriteID: 32e7e7f32d87767479fbd37feb0a2b13
@@ -797,7 +775,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 420, y: 316}
+    uvTransform: {x: 103, y: 711}
     spritePosition: {x: 357, y: 190}
   - name: Main arr
     originalName: 
@@ -807,8 +785,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 478
-      y: 320
+      x: 150
+      y: 678
       width: 31
       height: 29
     spriteID: a61efdc8eecc21145864e47ada7616d8
@@ -819,30 +797,8 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 478, y: 320}
+    uvTransform: {x: 150, y: 678}
     spritePosition: {x: 360, y: 193}
-  - name: epee
-    originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
-    border: {x: 0, y: 0, z: 0, w: 0}
-    customData: 
-    rect:
-      serializedVersion: 2
-      x: 150
-      y: 144
-      width: 132
-      height: 89
-    spriteID: aae810f9c61858843b8d0fa25a041946
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
-    uvTransform: {x: 150, y: 144}
-    spritePosition: {x: 345, y: 186}
   - name: gant arr arr
     originalName: 
     pivot: {x: 0.5, y: 0.5}
@@ -851,8 +807,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 189
-      y: 317
+      x: 150
+      y: 599
       width: 35
       height: 32
     spriteID: cf708d3f006955f44a8ad8b52be6ff76
@@ -863,7 +819,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 188, y: 317}
+    uvTransform: {x: 149, y: 599}
     spritePosition: {x: 351, y: 195}
   - name: coude arr
     originalName: 
@@ -873,8 +829,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 877
-      y: 99
+      x: 150
+      y: 555
       width: 44
       height: 36
     spriteID: 081ed50c27540d640b4e5645d9c0131d
@@ -885,7 +841,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 877, y: 99}
+    uvTransform: {x: 150, y: 555}
     spritePosition: {x: 332, y: 212}
   - name: bras arr
     originalName: 
@@ -895,8 +851,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 72
-      y: 265
+      x: 150
+      y: 173
       width: 55
       height: 68
     spriteID: 5c03e770a59cd744a92cea21ed5f7645
@@ -907,7 +863,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 72, y: 265}
+    uvTransform: {x: 150, y: 173}
     spritePosition: {x: 316, y: 221}
   - name: av bras arr
     originalName: 
@@ -917,8 +873,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 478
-      y: 265
+      x: 150
+      y: 500
       width: 43
       height: 47
     spriteID: c807ecbc6864da746a63175b462376e0
@@ -929,7 +885,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 478, y: 265}
+    uvTransform: {x: 150, y: 500}
     spritePosition: {x: 338, y: 201}
   - name: epaule arr
     originalName: 
@@ -939,8 +895,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 420
-      y: 265
+      x: 150
+      y: 449
       width: 50
       height: 43
     spriteID: df66dfdd17c0e2d4aad826d944cca8cc
@@ -951,7 +907,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 420, y: 265}
+    uvTransform: {x: 150, y: 449}
     spritePosition: {x: 320, y: 259}
   - name: Bras arr
     originalName: 
@@ -961,8 +917,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 4
-      y: 265
+      x: 79
+      y: 854
       width: 60
       height: 84
     spriteID: ff0a74d7eaaa7c34e84b6e342a68f7b4
@@ -973,7 +929,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 4, y: 265}
+    uvTransform: {x: 79, y: 854}
     spritePosition: {x: 322, y: 200}
   - name: sac
     originalName: 
@@ -983,8 +939,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 442
-      y: 4
+      x: 4
+      y: 415
       width: 119
       height: 131
     spriteID: e922fb9ca0339e2479f8eae070b30bc9
@@ -995,7 +951,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 442, y: 4}
+    uvTransform: {x: 4, y: 415}
     spritePosition: {x: 206, y: 204}
   - name: Queue
     originalName: 
@@ -1005,8 +961,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 531
-      y: 143
+      x: 150
+      y: 144
       width: 257
       height: 21
     spriteID: 3dcc0399d7d66064cbe83aed7ffea4dc
@@ -1017,7 +973,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 531, y: 142}
+    uvTransform: {x: 150, y: 143}
     spritePosition: {x: 34, y: 170}
   spriteImportData: []
   rigSpriteImportData: []
@@ -1102,33 +1058,13 @@ ScriptedImporter:
     flatten: 0
     isImported: 0
     isVisible: 1
-  - name: bouclier
-    spriteName: bouclier
-    isGroup: 0
-    parentIndex: 1
-    spriteID: 4058997512952c74eae582be15f42ef5
-    layerID: 622
-    mosaicPosition: {x: 302, y: 154}
-    flatten: 0
-    isImported: 1
-    isVisible: 1
-  - name: bouclier
-    spriteName: Calque 1
-    isGroup: 0
-    parentIndex: 1
-    spriteID: 07b377eb252c0cc48a1091fc34704954
-    layerID: 621
-    mosaicPosition: {x: 302, y: 154}
-    flatten: 0
-    isImported: 0
-    isVisible: 0
   - name: grigri oreille
     spriteName: grigri oreille
     isGroup: 0
     parentIndex: 1
     spriteID: f5ab7543770c619459ded607d71bfc32
     layerID: 476
-    mosaicPosition: {x: 368, y: 322}
+    mosaicPosition: {x: 100, y: 819}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1138,7 +1074,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: 7930bef74cff6a941af7947286cb960d
     layerID: 475
-    mosaicPosition: {x: 682, y: 4}
+    mosaicPosition: {x: 4, y: 664}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1148,7 +1084,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: df8979da8b4ba4943be65f8420d2bbdc
     layerID: 474
-    mosaicPosition: {x: 255, y: 265}
+    mosaicPosition: {x: 150, y: 337}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1158,7 +1094,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: 42137e497d175de47ab82723fff9670f
     layerID: 473
-    mosaicPosition: {x: 796, y: 143}
+    mosaicPosition: {x: 364, y: 4}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1178,7 +1114,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: e1c81b52f9b626a46a069055cc0d83aa
     layerID: 471
-    mosaicPosition: {x: 291, y: 320}
+    mosaicPosition: {x: 485, y: 144}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1188,7 +1124,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: e8a5fb4864bf1c642a7854720b89dded
     layerID: 470
-    mosaicPosition: {x: 232, y: 317}
+    mosaicPosition: {x: 340, y: 111}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1198,7 +1134,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: bef6093e11f21ba4e9514e94fa6e1597
     layerID: 469
-    mosaicPosition: {x: 569, y: 4}
+    mosaicPosition: {x: 4, y: 554}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1208,7 +1144,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: a733080bdc8673b42a370f47ee1740e4
     layerID: 468
-    mosaicPosition: {x: 877, y: 4}
+    mosaicPosition: {x: 4, y: 854}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1218,7 +1154,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: c12466c4545bf6f42aecdc20b286a5ef
     layerID: 467
-    mosaicPosition: {x: 135, y: 265}
+    mosaicPosition: {x: 150, y: 249}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1228,7 +1164,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: 4011a9ec0c5c6124496ef9c30bcd50e6
     layerID: 466
-    mosaicPosition: {x: 781, y: 94}
+    mosaicPosition: {x: 213, y: 214}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1238,7 +1174,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: 612d921b6416780418b9f3cc3eb081a5
     layerID: 465
-    mosaicPosition: {x: 442, y: 143}
+    mosaicPosition: {x: 4, y: 949}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1248,7 +1184,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: f1dad069a426460439d2a6a67fb8d824
     layerID: 464
-    mosaicPosition: {x: 652, y: 172}
+    mosaicPosition: {x: 103, y: 664}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1258,7 +1194,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: 38bad2d31f3099d47b6818ddf2e01ba4
     layerID: 463
-    mosaicPosition: {x: 368, y: 265}
+    mosaicPosition: {x: 150, y: 392}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1268,7 +1204,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: 2033dc54a9655bb4f9dba33fba88bf90
     layerID: 462
-    mosaicPosition: {x: 952, y: 4}
+    mosaicPosition: {x: 302, y: 4}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1278,7 +1214,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: 1d5a5529bbd360a43876e96b48e1be9d
     layerID: 461
-    mosaicPosition: {x: 966, y: 143}
+    mosaicPosition: {x: 457, y: 4}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1288,7 +1224,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: f2254eab348493e4ea73095da974ce61
     layerID: 460
-    mosaicPosition: {x: 314, y: 265}
+    mosaicPosition: {x: 93, y: 949}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1298,7 +1234,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: 8fb984821d34f2c4190dd9a1f8d85ea2
     layerID: 459
-    mosaicPosition: {x: 682, y: 104}
+    mosaicPosition: {x: 150, y: 639}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1308,7 +1244,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: ed82fefb7f8db00489f52d031c16ed98
     layerID: 458
-    mosaicPosition: {x: 531, y: 172}
+    mosaicPosition: {x: 213, y: 173}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1318,7 +1254,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: 358c7c73ef4e9e4478f6f82a6d75eb17
     layerID: 457
-    mosaicPosition: {x: 302, y: 4}
+    mosaicPosition: {x: 4, y: 265}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1338,7 +1274,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: a7dc8c1a7f41f1244b7ec8cf3c497ab5
     layerID: 455
-    mosaicPosition: {x: 889, y: 143}
+    mosaicPosition: {x: 364, y: 73}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1355,40 +1291,40 @@ ScriptedImporter:
   - name: doigt milieu
     spriteName: doigt milieu
     isGroup: 0
-    parentIndex: 26
+    parentIndex: 24
     spriteID: 6f9c501967831134d9ce835c864ffd59
     layerID: 453
-    mosaicPosition: {x: 314, y: 320}
+    mosaicPosition: {x: 302, y: 111}
     flatten: 0
     isImported: 1
     isVisible: 1
   - name: doigt gauche
     spriteName: doigt gauche
     isGroup: 0
-    parentIndex: 26
+    parentIndex: 24
     spriteID: f583abe9b1a25ab4ba0cdf192fd246c8
     layerID: 452
-    mosaicPosition: {x: 986, y: 111}
+    mosaicPosition: {x: 117, y: 554}
     flatten: 0
     isImported: 1
     isVisible: 1
   - name: doigt droite
     spriteName: doigt droite
     isGroup: 0
-    parentIndex: 26
+    parentIndex: 24
     spriteID: 2e6cbddddaf4d394bbfbc37c20137770
     layerID: 451
-    mosaicPosition: {x: 952, y: 111}
+    mosaicPosition: {x: 150, y: 715}
     flatten: 0
     isImported: 1
     isVisible: 1
   - name: pied av
     spriteName: pied av
     isGroup: 0
-    parentIndex: 26
+    parentIndex: 24
     spriteID: 27a086f3229cb0d478c6c912c9d1d068
     layerID: 450
-    mosaicPosition: {x: 529, y: 265}
+    mosaicPosition: {x: 100, y: 764}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1398,7 +1334,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: a04356ed6f013314d8acc01c4423d71a
     layerID: 448
-    mosaicPosition: {x: 781, y: 4}
+    mosaicPosition: {x: 4, y: 764}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1415,30 +1351,30 @@ ScriptedImporter:
   - name: Pied arr
     spriteName: Pied arr
     isGroup: 0
-    parentIndex: 32
+    parentIndex: 30
     spriteID: 98956afb02f4b0c4e941a64d0eaf08ad
     layerID: 446
-    mosaicPosition: {x: 189, y: 265}
+    mosaicPosition: {x: 441, y: 73}
     flatten: 0
     isImported: 1
     isVisible: 1
   - name: doigt milieu
     spriteName: doigt milieu
     isGroup: 0
-    parentIndex: 32
+    parentIndex: 30
     spriteID: b067de52e612e5f4d85630faf731043f
     layerID: 445
-    mosaicPosition: {x: 720, y: 104}
+    mosaicPosition: {x: 451, y: 144}
     flatten: 0
     isImported: 1
     isVisible: 1
   - name: doigt droite
     spriteName: doigt droite
     isGroup: 0
-    parentIndex: 32
+    parentIndex: 30
     spriteID: d15c5d012af47254988625e6acf6bc4c
     layerID: 444
-    mosaicPosition: {x: 255, y: 320}
+    mosaicPosition: {x: 415, y: 144}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1448,7 +1384,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: 32e7e7f32d87767479fbd37feb0a2b13
     layerID: 442
-    mosaicPosition: {x: 420, y: 316}
+    mosaicPosition: {x: 103, y: 711}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1458,17 +1394,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: a61efdc8eecc21145864e47ada7616d8
     layerID: 441
-    mosaicPosition: {x: 478, y: 320}
-    flatten: 0
-    isImported: 1
-    isVisible: 1
-  - name: epee
-    spriteName: epee
-    isGroup: 0
-    parentIndex: 1
-    spriteID: aae810f9c61858843b8d0fa25a041946
-    layerID: 440
-    mosaicPosition: {x: 150, y: 144}
+    mosaicPosition: {x: 150, y: 678}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1478,7 +1404,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: cf708d3f006955f44a8ad8b52be6ff76
     layerID: 439
-    mosaicPosition: {x: 189, y: 317}
+    mosaicPosition: {x: 150, y: 599}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1488,7 +1414,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: 081ed50c27540d640b4e5645d9c0131d
     layerID: 438
-    mosaicPosition: {x: 877, y: 99}
+    mosaicPosition: {x: 150, y: 555}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1498,7 +1424,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: 5c03e770a59cd744a92cea21ed5f7645
     layerID: 437
-    mosaicPosition: {x: 72, y: 265}
+    mosaicPosition: {x: 150, y: 173}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1508,7 +1434,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: c807ecbc6864da746a63175b462376e0
     layerID: 436
-    mosaicPosition: {x: 478, y: 265}
+    mosaicPosition: {x: 150, y: 500}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1518,7 +1444,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: df66dfdd17c0e2d4aad826d944cca8cc
     layerID: 435
-    mosaicPosition: {x: 420, y: 265}
+    mosaicPosition: {x: 150, y: 449}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1528,7 +1454,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: ff0a74d7eaaa7c34e84b6e342a68f7b4
     layerID: 434
-    mosaicPosition: {x: 4, y: 265}
+    mosaicPosition: {x: 79, y: 854}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1538,7 +1464,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: e922fb9ca0339e2479f8eae070b30bc9
     layerID: 433
-    mosaicPosition: {x: 442, y: 4}
+    mosaicPosition: {x: 4, y: 415}
     flatten: 0
     isImported: 1
     isVisible: 1
@@ -1548,7 +1474,7 @@ ScriptedImporter:
     parentIndex: 1
     spriteID: 3dcc0399d7d66064cbe83aed7ffea4dc
     layerID: 432
-    mosaicPosition: {x: 531, y: 143}
+    mosaicPosition: {x: 150, y: 144}
     flatten: 0
     isImported: 1
     isVisible: 1
