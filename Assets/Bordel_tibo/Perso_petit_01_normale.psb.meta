@@ -1,0 +1,1566 @@
+fileFormatVersion: 2
+guid: 240585430eeda4e40a98ac5c61c2b910
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: b2a9591990af98743ba3ff7cf1000886, type: 3}
+  textureImporterSettings:
+    alphaSource: 1
+    mipMapMode: 0
+    enableMipMap: 1
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+    convertToNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+    swizzle: 50462976
+    isReadable: 0
+    streamingMipmaps: 0
+    streamingMipmapsPriority: 0
+    vTOnly: 0
+    ignoreMipmapLimit: 0
+    nPOTScale: 1
+    sRGBTexture: 1
+    spriteMode: 2
+    spriteExtrude: 1
+    spriteMeshType: 1
+    alignment: 0
+    spritePivot: {x: 0.5, y: 0.5}
+    spritePixelsToUnits: 100
+    spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+    spriteGenerateFallbackPhysicsShape: 0
+    generateCubemap: 6
+    cubemapConvolution: 0
+    seamlessCubemap: 0
+    alphaIsTransparency: 1
+    spriteTessellationDetail: -1
+    textureType: 8
+    textureShape: 1
+    singleChannelComponent: 0
+    flipbookRows: 0
+    flipbookColumns: 0
+    ignorePngGamma: 0
+    cookieMode: 0
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+    normalMap: 0
+    textureFormat: 0
+    maxTextureSize: 0
+    lightmap: 0
+    compressionQuality: 0
+    linearTexture: 0
+    grayScaleToAlpha: 0
+    rGBM: 0
+    cubemapConvolutionSteps: 0
+    cubemapConvolutionExponent: 0
+    maxTextureSizeSet: 0
+    compressionQualitySet: 0
+    textureFormatSet: 0
+    applyGammaDecoding: 0
+  singleSpriteImportData:
+  - name: 
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    spriteID: 828171cedaa22e441ad50645f9f276b0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 0, y: 0}
+    spritePosition: {x: 0, y: 0}
+  multiSpriteImportData: []
+  layeredSpriteImportData:
+  - name: bouclier
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 302
+      y: 154
+      width: 118
+      height: 101
+    spriteID: 4058997512952c74eae582be15f42ef5
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 302, y: 153}
+    spritePosition: {x: 213, y: 170}
+  - name: grigri oreille
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 368
+      y: 322
+      width: 28
+      height: 27
+    spriteID: f5ab7543770c619459ded607d71bfc32
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 368, y: 322}
+    spritePosition: {x: 224, y: 335}
+  - name: oreille av
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 682
+      y: 4
+      width: 91
+      height: 92
+    spriteID: 7930bef74cff6a941af7947286cb960d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 682, y: 4}
+    spritePosition: {x: 236, y: 324}
+  - name: epaulette av
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 255
+      y: 265
+      width: 51
+      height: 47
+    spriteID: df8979da8b4ba4943be65f8420d2bbdc
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 255, y: 265}
+    spritePosition: {x: 251, y: 263}
+  - name: cou av
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 796
+      y: 143
+      width: 85
+      height: 61
+    spriteID: 42137e497d175de47ab82723fff9670f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 796, y: 143}
+    spritePosition: {x: 263, y: 265}
+  - name: couvre chef av
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 150
+      y: 4
+      width: 144
+      height: 132
+    spriteID: e6f4e4d4390cf144ba076b91c3cd8519
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 150, y: 4}
+    spritePosition: {x: 259, y: 264}
+  - name: oeil av
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 291
+      y: 320
+      width: 15
+      height: 14
+    spriteID: e1c81b52f9b626a46a069055cc0d83aa
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 291, y: 320}
+    spritePosition: {x: 339, y: 311}
+  - name: oeil arr
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 232
+      y: 317
+      width: 9
+      height: 14
+    spriteID: e8a5fb4864bf1c642a7854720b89dded
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 232, y: 317}
+    spritePosition: {x: 384, y: 311}
+  - name: tete
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 569
+      y: 4
+      width: 105
+      height: 102
+    spriteID: bef6093e11f21ba4e9514e94fa6e1597
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 569, y: 4}
+    spritePosition: {x: 289, y: 277}
+  - name: couvre chef arr
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 877
+      y: 4
+      width: 67
+      height: 87
+    spriteID: a733080bdc8673b42a370f47ee1740e4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 877, y: 4}
+    spritePosition: {x: 341, y: 285}
+  - name: oreille arr
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 135
+      y: 265
+      width: 46
+      height: 80
+    spriteID: c12466c4545bf6f42aecdc20b286a5ef
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 135, y: 265}
+    spritePosition: {x: 347, y: 340}
+  - name: coude av
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 781
+      y: 94
+      width: 59
+      height: 41
+    spriteID: 4011a9ec0c5c6124496ef9c30bcd50e6
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 781, y: 94}
+    spritePosition: {x: 236, y: 231}
+  - name: bras av
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 442
+      y: 143
+      width: 81
+      height: 68
+    spriteID: 612d921b6416780418b9f3cc3eb081a5
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 441, y: 143}
+    spritePosition: {x: 232, y: 233}
+  - name: gant av
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 652
+      y: 172
+      width: 37
+      height: 39
+    spriteID: f1dad069a426460439d2a6a67fb8d824
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 652, y: 172}
+    spritePosition: {x: 248, y: 189}
+  - name: av bras av
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 368
+      y: 265
+      width: 44
+      height: 49
+    spriteID: 38bad2d31f3099d47b6818ddf2e01ba4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 368, y: 265}
+    spritePosition: {x: 246, y: 212}
+  - name: Bras avant
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 952
+      y: 4
+      width: 54
+      height: 99
+    spriteID: 2033dc54a9655bb4f9dba33fba88bf90
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 952, y: 4}
+    spritePosition: {x: 251, y: 195}
+  - name: grigri cou
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 966
+      y: 143
+      width: 49
+      height: 50
+    spriteID: 1d5a5529bbd360a43876e96b48e1be9d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 966, y: 143}
+    spritePosition: {x: 318, y: 238}
+  - name: objet ceinture
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 314
+      y: 265
+      width: 46
+      height: 47
+    spriteID: f2254eab348493e4ea73095da974ce61
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 314, y: 264}
+    spritePosition: {x: 219, y: 184}
+  - name: boucle ceinture
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 682
+      y: 104
+      width: 30
+      height: 31
+    spriteID: 8fb984821d34f2c4190dd9a1f8d85ea2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 682, y: 104}
+    spritePosition: {x: 318, y: 194}
+  - name: ceinture
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 531
+      y: 172
+      width: 113
+      height: 33
+    spriteID: ed82fefb7f8db00489f52d031c16ed98
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 531, y: 172}
+    spritePosition: {x: 242, y: 198}
+  - name: habit
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 302
+      y: 4
+      width: 132
+      height: 142
+    spriteID: 358c7c73ef4e9e4478f6f82a6d75eb17
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 302, y: 4}
+    spritePosition: {x: 231, y: 169}
+  - name: Bloc torse
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4
+      width: 138
+      height: 253
+    spriteID: 0c70349de5f06d142b79ba04589f8d26
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 4}
+    spritePosition: {x: 221, y: 122}
+  - name: cou arr
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 889
+      y: 143
+      width: 69
+      height: 57
+    spriteID: a7dc8c1a7f41f1244b7ec8cf3c497ab5
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 889, y: 143}
+    spritePosition: {x: 305, y: 264}
+  - name: doigt milieu
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 314
+      y: 320
+      width: 30
+      height: 20
+    spriteID: 6f9c501967831134d9ce835c864ffd59
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 314, y: 320}
+    spritePosition: {x: 221, y: 102}
+  - name: doigt gauche
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 986
+      y: 111
+      width: 24
+      height: 18
+    spriteID: f583abe9b1a25ab4ba0cdf192fd246c8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 986, y: 111}
+    spritePosition: {x: 210, y: 104}
+  - name: doigt droite
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 952
+      y: 111
+      width: 26
+      height: 18
+    spriteID: 2e6cbddddaf4d394bbfbc37c20137770
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 952, y: 111}
+    spritePosition: {x: 238, y: 103}
+  - name: pied av
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 529
+      y: 265
+      width: 41
+      height: 47
+    spriteID: 27a086f3229cb0d478c6c912c9d1d068
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 529, y: 265}
+    spritePosition: {x: 220, y: 108}
+  - name: Cuisse arr
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 781
+      y: 4
+      width: 88
+      height: 82
+    spriteID: a04356ed6f013314d8acc01c4423d71a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 781, y: 4}
+    spritePosition: {x: 287, y: 124}
+  - name: Pied arr
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 189
+      y: 265
+      width: 58
+      height: 44
+    spriteID: 98956afb02f4b0c4e941a64d0eaf08ad
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 189, y: 265}
+    spritePosition: {x: 311, y: 101}
+  - name: doigt milieu
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 720
+      y: 104
+      width: 26
+      height: 19
+    spriteID: b067de52e612e5f4d85630faf731043f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 720, y: 104}
+    spritePosition: {x: 353, y: 104}
+  - name: doigt droite
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 255
+      y: 320
+      width: 28
+      height: 20
+    spriteID: d15c5d012af47254988625e6acf6bc4c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 255, y: 320}
+    spritePosition: {x: 366, y: 104}
+  - name: gant av arr
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 420
+      y: 316
+      width: 36
+      height: 33
+    spriteID: 32e7e7f32d87767479fbd37feb0a2b13
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 420, y: 316}
+    spritePosition: {x: 357, y: 190}
+  - name: Main arr
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 478
+      y: 320
+      width: 31
+      height: 29
+    spriteID: a61efdc8eecc21145864e47ada7616d8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 478, y: 320}
+    spritePosition: {x: 360, y: 193}
+  - name: epee
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 150
+      y: 144
+      width: 132
+      height: 89
+    spriteID: aae810f9c61858843b8d0fa25a041946
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 150, y: 144}
+    spritePosition: {x: 345, y: 186}
+  - name: gant arr arr
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 189
+      y: 317
+      width: 35
+      height: 32
+    spriteID: cf708d3f006955f44a8ad8b52be6ff76
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 188, y: 317}
+    spritePosition: {x: 351, y: 195}
+  - name: coude arr
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 877
+      y: 99
+      width: 44
+      height: 36
+    spriteID: 081ed50c27540d640b4e5645d9c0131d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 877, y: 99}
+    spritePosition: {x: 332, y: 212}
+  - name: bras arr
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 72
+      y: 265
+      width: 55
+      height: 68
+    spriteID: 5c03e770a59cd744a92cea21ed5f7645
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 72, y: 265}
+    spritePosition: {x: 316, y: 221}
+  - name: av bras arr
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 478
+      y: 265
+      width: 43
+      height: 47
+    spriteID: c807ecbc6864da746a63175b462376e0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 478, y: 265}
+    spritePosition: {x: 338, y: 201}
+  - name: epaule arr
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 420
+      y: 265
+      width: 50
+      height: 43
+    spriteID: df66dfdd17c0e2d4aad826d944cca8cc
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 420, y: 265}
+    spritePosition: {x: 320, y: 259}
+  - name: Bras arr
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 265
+      width: 60
+      height: 84
+    spriteID: ff0a74d7eaaa7c34e84b6e342a68f7b4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 265}
+    spritePosition: {x: 322, y: 200}
+  - name: sac
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 442
+      y: 4
+      width: 119
+      height: 131
+    spriteID: e922fb9ca0339e2479f8eae070b30bc9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 442, y: 4}
+    spritePosition: {x: 206, y: 204}
+  - name: Queue
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 531
+      y: 143
+      width: 257
+      height: 21
+    spriteID: 3dcc0399d7d66064cbe83aed7ffea4dc
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 531, y: 142}
+    spritePosition: {x: 34, y: 170}
+  spriteImportData: []
+  rigSpriteImportData: []
+  sharedRigSpriteImportData: []
+  mosaicSpriteImportData: []
+  sharedRigCharacterData:
+    bones: []
+    parts: []
+    dimension: {x: 0, y: 0}
+    characterGroups: []
+    pivot: {x: 0, y: 0}
+    boneReadOnly: 0
+  characterData:
+    bones: []
+    parts: []
+    dimension: {x: 0, y: 0}
+    characterGroups: []
+    pivot: {x: 0, y: 0}
+    boneReadOnly: 0
+  platformSettings:
+  - name: DefaultTexturePlatform
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  - name: Standalone
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  mosaicLayers: 1
+  characterMode: 0
+  documentPivot: {x: 0, y: 0}
+  documentAlignment: 7
+  importHiddenLayers: 0
+  layerMappingOption: 2
+  generatePhysicsShape: 0
+  paperDollMode: 0
+  keepDupilcateSpriteName: 1
+  padding: 4
+  spriteSizeExpand: 0
+  skeletonAssetReferenceID: 
+  pipeline: {instanceID: 0}
+  pipelineVersion: 
+  spriteCategoryList:
+    categories: []
+  spritePackingTag: 
+  resliceFromLayer: 0
+  pSDLayerImportSetting: []
+  psdLayers:
+  - name: Plan de travail 1
+    spriteName: 
+    isGroup: 1
+    parentIndex: -1
+    spriteID: 1ae9b4b68e93b324da520684c5b38003
+    layerID: 3
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: petit 1 normales
+    spriteName: 
+    isGroup: 1
+    parentIndex: 0
+    spriteID: 42553e2a793d4b3478f22f26f599f365
+    layerID: 478
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: bouclier
+    spriteName: bouclier
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 4058997512952c74eae582be15f42ef5
+    layerID: 622
+    mosaicPosition: {x: 302, y: 154}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: bouclier
+    spriteName: Calque 1
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 07b377eb252c0cc48a1091fc34704954
+    layerID: 621
+    mosaicPosition: {x: 302, y: 154}
+    flatten: 0
+    isImported: 0
+    isVisible: 0
+  - name: grigri oreille
+    spriteName: grigri oreille
+    isGroup: 0
+    parentIndex: 1
+    spriteID: f5ab7543770c619459ded607d71bfc32
+    layerID: 476
+    mosaicPosition: {x: 368, y: 322}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: oreille av
+    spriteName: oreille av
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 7930bef74cff6a941af7947286cb960d
+    layerID: 475
+    mosaicPosition: {x: 682, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: epaulette av
+    spriteName: epaulette av
+    isGroup: 0
+    parentIndex: 1
+    spriteID: df8979da8b4ba4943be65f8420d2bbdc
+    layerID: 474
+    mosaicPosition: {x: 255, y: 265}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: cou av
+    spriteName: cou av
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 42137e497d175de47ab82723fff9670f
+    layerID: 473
+    mosaicPosition: {x: 796, y: 143}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: couvre chef av
+    spriteName: couvre chef av
+    isGroup: 0
+    parentIndex: 1
+    spriteID: e6f4e4d4390cf144ba076b91c3cd8519
+    layerID: 472
+    mosaicPosition: {x: 150, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: oeil av
+    spriteName: oeil av
+    isGroup: 0
+    parentIndex: 1
+    spriteID: e1c81b52f9b626a46a069055cc0d83aa
+    layerID: 471
+    mosaicPosition: {x: 291, y: 320}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: oeil arr
+    spriteName: oeil arr
+    isGroup: 0
+    parentIndex: 1
+    spriteID: e8a5fb4864bf1c642a7854720b89dded
+    layerID: 470
+    mosaicPosition: {x: 232, y: 317}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: tete
+    spriteName: tete
+    isGroup: 0
+    parentIndex: 1
+    spriteID: bef6093e11f21ba4e9514e94fa6e1597
+    layerID: 469
+    mosaicPosition: {x: 569, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: couvre chef arr
+    spriteName: couvre chef arr
+    isGroup: 0
+    parentIndex: 1
+    spriteID: a733080bdc8673b42a370f47ee1740e4
+    layerID: 468
+    mosaicPosition: {x: 877, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: oreille arr
+    spriteName: oreille arr
+    isGroup: 0
+    parentIndex: 1
+    spriteID: c12466c4545bf6f42aecdc20b286a5ef
+    layerID: 467
+    mosaicPosition: {x: 135, y: 265}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: coude av
+    spriteName: coude av
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 4011a9ec0c5c6124496ef9c30bcd50e6
+    layerID: 466
+    mosaicPosition: {x: 781, y: 94}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: bras av
+    spriteName: bras av
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 612d921b6416780418b9f3cc3eb081a5
+    layerID: 465
+    mosaicPosition: {x: 442, y: 143}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: gant av
+    spriteName: gant av
+    isGroup: 0
+    parentIndex: 1
+    spriteID: f1dad069a426460439d2a6a67fb8d824
+    layerID: 464
+    mosaicPosition: {x: 652, y: 172}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: av bras av
+    spriteName: av bras av
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 38bad2d31f3099d47b6818ddf2e01ba4
+    layerID: 463
+    mosaicPosition: {x: 368, y: 265}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Bras avant
+    spriteName: Bras avant
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 2033dc54a9655bb4f9dba33fba88bf90
+    layerID: 462
+    mosaicPosition: {x: 952, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: grigri cou
+    spriteName: grigri cou
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 1d5a5529bbd360a43876e96b48e1be9d
+    layerID: 461
+    mosaicPosition: {x: 966, y: 143}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: objet ceinture
+    spriteName: objet ceinture
+    isGroup: 0
+    parentIndex: 1
+    spriteID: f2254eab348493e4ea73095da974ce61
+    layerID: 460
+    mosaicPosition: {x: 314, y: 265}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: boucle ceinture
+    spriteName: boucle ceinture
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 8fb984821d34f2c4190dd9a1f8d85ea2
+    layerID: 459
+    mosaicPosition: {x: 682, y: 104}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: ceinture
+    spriteName: ceinture
+    isGroup: 0
+    parentIndex: 1
+    spriteID: ed82fefb7f8db00489f52d031c16ed98
+    layerID: 458
+    mosaicPosition: {x: 531, y: 172}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: habit
+    spriteName: habit
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 358c7c73ef4e9e4478f6f82a6d75eb17
+    layerID: 457
+    mosaicPosition: {x: 302, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Bloc torse
+    spriteName: Bloc torse
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 0c70349de5f06d142b79ba04589f8d26
+    layerID: 456
+    mosaicPosition: {x: 4, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: cou arr
+    spriteName: cou arr
+    isGroup: 0
+    parentIndex: 1
+    spriteID: a7dc8c1a7f41f1244b7ec8cf3c497ab5
+    layerID: 455
+    mosaicPosition: {x: 889, y: 143}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Pied avant
+    spriteName: 
+    isGroup: 1
+    parentIndex: 1
+    spriteID: 91177efeb8cd1ea4a84142101aaf5b4b
+    layerID: 454
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: doigt milieu
+    spriteName: doigt milieu
+    isGroup: 0
+    parentIndex: 26
+    spriteID: 6f9c501967831134d9ce835c864ffd59
+    layerID: 453
+    mosaicPosition: {x: 314, y: 320}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: doigt gauche
+    spriteName: doigt gauche
+    isGroup: 0
+    parentIndex: 26
+    spriteID: f583abe9b1a25ab4ba0cdf192fd246c8
+    layerID: 452
+    mosaicPosition: {x: 986, y: 111}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: doigt droite
+    spriteName: doigt droite
+    isGroup: 0
+    parentIndex: 26
+    spriteID: 2e6cbddddaf4d394bbfbc37c20137770
+    layerID: 451
+    mosaicPosition: {x: 952, y: 111}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: pied av
+    spriteName: pied av
+    isGroup: 0
+    parentIndex: 26
+    spriteID: 27a086f3229cb0d478c6c912c9d1d068
+    layerID: 450
+    mosaicPosition: {x: 529, y: 265}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Cuisse arr
+    spriteName: Cuisse arr
+    isGroup: 0
+    parentIndex: 1
+    spriteID: a04356ed6f013314d8acc01c4423d71a
+    layerID: 448
+    mosaicPosition: {x: 781, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Pied arriere
+    spriteName: 
+    isGroup: 1
+    parentIndex: 1
+    spriteID: 6b6c46b5e22daed4f8d49ec5609c3120
+    layerID: 447
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Pied arr
+    spriteName: Pied arr
+    isGroup: 0
+    parentIndex: 32
+    spriteID: 98956afb02f4b0c4e941a64d0eaf08ad
+    layerID: 446
+    mosaicPosition: {x: 189, y: 265}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: doigt milieu
+    spriteName: doigt milieu
+    isGroup: 0
+    parentIndex: 32
+    spriteID: b067de52e612e5f4d85630faf731043f
+    layerID: 445
+    mosaicPosition: {x: 720, y: 104}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: doigt droite
+    spriteName: doigt droite
+    isGroup: 0
+    parentIndex: 32
+    spriteID: d15c5d012af47254988625e6acf6bc4c
+    layerID: 444
+    mosaicPosition: {x: 255, y: 320}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: gant av arr
+    spriteName: gant av arr
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 32e7e7f32d87767479fbd37feb0a2b13
+    layerID: 442
+    mosaicPosition: {x: 420, y: 316}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Main arr
+    spriteName: Main arr
+    isGroup: 0
+    parentIndex: 1
+    spriteID: a61efdc8eecc21145864e47ada7616d8
+    layerID: 441
+    mosaicPosition: {x: 478, y: 320}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: epee
+    spriteName: epee
+    isGroup: 0
+    parentIndex: 1
+    spriteID: aae810f9c61858843b8d0fa25a041946
+    layerID: 440
+    mosaicPosition: {x: 150, y: 144}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: gant arr arr
+    spriteName: gant arr arr
+    isGroup: 0
+    parentIndex: 1
+    spriteID: cf708d3f006955f44a8ad8b52be6ff76
+    layerID: 439
+    mosaicPosition: {x: 189, y: 317}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: coude arr
+    spriteName: coude arr
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 081ed50c27540d640b4e5645d9c0131d
+    layerID: 438
+    mosaicPosition: {x: 877, y: 99}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: bras arr
+    spriteName: bras arr
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 5c03e770a59cd744a92cea21ed5f7645
+    layerID: 437
+    mosaicPosition: {x: 72, y: 265}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: av bras arr
+    spriteName: av bras arr
+    isGroup: 0
+    parentIndex: 1
+    spriteID: c807ecbc6864da746a63175b462376e0
+    layerID: 436
+    mosaicPosition: {x: 478, y: 265}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: epaule arr
+    spriteName: epaule arr
+    isGroup: 0
+    parentIndex: 1
+    spriteID: df66dfdd17c0e2d4aad826d944cca8cc
+    layerID: 435
+    mosaicPosition: {x: 420, y: 265}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Bras arr
+    spriteName: Bras arr
+    isGroup: 0
+    parentIndex: 1
+    spriteID: ff0a74d7eaaa7c34e84b6e342a68f7b4
+    layerID: 434
+    mosaicPosition: {x: 4, y: 265}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: sac
+    spriteName: sac
+    isGroup: 0
+    parentIndex: 1
+    spriteID: e922fb9ca0339e2479f8eae070b30bc9
+    layerID: 433
+    mosaicPosition: {x: 442, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Queue
+    spriteName: Queue
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 3dcc0399d7d66064cbe83aed7ffea4dc
+    layerID: 432
+    mosaicPosition: {x: 531, y: 143}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  mosaicPSDLayers: []
+  rigPSDLayers: []
+  sharedRigPSDLayers: []
+  importFileNodeState: 1
+  platformSettingsDirtyTick: 0
+  spriteSizeExpandChanged: 0
+  generateGOHierarchy: 0
+  textureAssetName: 
+  prefabAssetName: 
+  spriteLibAssetName: 
+  skeletonAssetName: 
+  secondarySpriteTextures: []
