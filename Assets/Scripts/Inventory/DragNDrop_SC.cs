@@ -17,7 +17,22 @@ public class DragNDrop_SC : MonoBehaviour, IPointerDownHandler, IBeginDragHandle
 
     public void OnPointerDown(PointerEventData eventData)
     {
+        // Centre l’objet sur le pointeur de la souris au début du drag
         Debug.Log("Press");
+    }
+    
+    public void OnBeginDrag(PointerEventData eventData)
+    {
+        canvasGroup.alpha = 0.6f;
+        canvasGroup.blocksRaycasts = false;
+        
+        RectTransform parentRect = rectTransform.parent as RectTransform;
+        Vector2 localPoint;
+        if (RectTransformUtility.ScreenPointToLocalPointInRectangle(parentRect,eventData.position, canvas.worldCamera, out localPoint)) // canvas.worldCamera n'est nécéssaire qui si le canvas en screen space camera ou en world space
+        {
+            rectTransform.anchoredPosition = localPoint;
+        }
+        Debug.Log("BeginDrag");
     }
 
     public void OnDrag(PointerEventData eventData)
@@ -26,12 +41,6 @@ public class DragNDrop_SC : MonoBehaviour, IPointerDownHandler, IBeginDragHandle
         Debug.Log("Dragging");
     }
 
-    public void OnBeginDrag(PointerEventData eventData)
-    {
-        canvasGroup.alpha = 0.6f;
-        canvasGroup.blocksRaycasts = false;
-        Debug.Log("BeginDrag");
-    }
 
     public void OnEndDrag(PointerEventData eventData)
     {

@@ -77,8 +77,16 @@ public class Character_SC : Identity_SC
     
     [FoldoutGroup("Character/Inventory")] [Header("Inventory")]
     [FoldoutGroup("Character/Inventory")] public Inventory_SC inventory;
+    [FoldoutGroup("Character/Inventory")] public UI_Inventory_SC uiInventory;
+    
     
     #endregion
+
+    private void Awake()
+    {
+        inventory = new Inventory_SC();
+        uiInventory.SetInventory(inventory);
+    }
 
     // Recalcule toutes les valeurs de base du personnage
     #region First carac setup
@@ -92,8 +100,6 @@ public class Character_SC : Identity_SC
         CalculatePotentials();
         CalculateStatistics();
         CalculateLuckHungerAndMoney();
-        
-        inventory = new Inventory_SC();
     }
     
     private void CalculatePotentials()
