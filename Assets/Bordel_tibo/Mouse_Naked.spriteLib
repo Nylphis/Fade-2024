@@ -297,6 +297,127 @@ MonoBehaviour:
       m_SpriteOverride: {fileID: -1708576055205803566, guid: 4bc4a8cfae35d7940ad611bea1874bfa, type: 3}
     m_FromMain: 0
     m_EntryOverrideCount: 1
+  - m_Name: Earring
+    m_Hash: 628998298
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Earring
+      m_Hash: 628998298
+      m_Sprite: {fileID: 6951624831241702340, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 6951624831241702340, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 1
+  - m_Name: Scarf_Simple_front
+    m_Hash: 903345670
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Scarf_Simple_front
+      m_Hash: 903345670
+      m_Sprite: {fileID: -4549359666732190394, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -4549359666732190394, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 1
+  - m_Name: Sacrf_simple_decor
+    m_Hash: 806799628
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Sacrf_simple_decor
+      m_Hash: 806799628
+      m_Sprite: {fileID: -4349535971024616781, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -4349535971024616781, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 1
+  - m_Name: Belt_leaf
+    m_Hash: 257654615
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Belt_leaf
+      m_Hash: 257654615
+      m_Sprite: {fileID: -107752969686842180, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -107752969686842180, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 1
+  - m_Name: Torso_Medium_top
+    m_Hash: 610201055
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Torso_Medium_top
+      m_Hash: 610201055
+      m_Sprite: {fileID: 7667962349392911451, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 7667962349392911451, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 1
+  - m_Name: Scarf_Simple_back
+    m_Hash: 1071831917
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Scarf_Simple_back
+      m_Hash: 1071831917
+      m_Sprite: {fileID: -6455790101899881897, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -6455790101899881897, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 1
+  - m_Name: torso_medium_r
+    m_Hash: 598501183
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: torso_medium_r
+      m_Hash: 598501183
+      m_Sprite: {fileID: -8624951885249154313, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -8624951885249154313, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 1
+  - m_Name: torso_Medium_nuts
+    m_Hash: 698103808
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: torso_Medium_nuts
+      m_Hash: 698103808
+      m_Sprite: {fileID: 8777585720136450328, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 8777585720136450328, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 1
+  - m_Name: torso_medium_l
+    m_Hash: 430135900
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: torso_medium_l
+      m_Hash: 430135900
+      m_Sprite: {fileID: -6309768184885811405, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -6309768184885811405, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 1
+  - m_Name: bag_pouch
+    m_Hash: 1040230863
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: bag_pouch
+      m_Hash: 1040230863
+      m_Sprite: {fileID: -4231730200371021791, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -4231730200371021791, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 1
+  - m_Name: bag_small
+    m_Hash: 141805806
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: bag_small
+      m_Hash: 141805806
+      m_Sprite: {fileID: -7286549973641161359, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -7286549973641161359, guid: 9f0608dd5e974ff44a179e0a1848530d, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 1
   m_PrimaryLibraryGUID: 
-  m_ModificationHash: 638914892473368395
+  m_ModificationHash: 638925139392003545
   m_Version: 1
